@@ -1,0 +1,59 @@
+"""ComfyUI API graphs for each local model, taken from the official Comfy-Org workflow templates."""
+
+def _common(unet, clip, kind, vae, prompt):
+    return {
+        "unet": {"class_type": "UNETLoader", "inputs": {"unet_name": unet, "weight_dtype": "default"}},
+        "clip": {"class_type": "CLIPLoader", "inputs": {"clip_name": clip, "type": kind, "device": "default"}},
+        "vae": {"class_type": "VAELoader", "inputs": {"vae_name": vae}},
+        "pos": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["clip", 0], "text": prompt}},
+        "neg": {"class_type": "ConditioningZeroOut", "inputs": {"conditioning": ["pos", 0]}},
+    }
+
+def _finish(g, latent, name):
+    g["dec"] = {"class_type": "VAEDecode", "inputs": {"samples": latent, "vae": ["vae", 0]}}
+    g["save"] = {"class_type": "SaveImage", "inputs": {"images": ["dec", 0], "filename_prefix": name}}
+    return g
+
+def _ksampler(g, model, latent_type, sampler, seed, w, h):
+    g["lat"] = {"class_type": latent_type, "inputs": {"width": w, "height": h, "batch_size": 1}}
+    g["ks"] = {"class_type": "KSampler", "inputs": {
+        "model": model, "positive": ["pos", 0], "negative": ["neg", 0], "latent_image": ["lat", 0],
+        "seed": seed, "steps": 8, "cfg": 1.0, "sampler_name": sampler, "scheduler": "simple", "denoise": 1.0}}
+
+def zimage(prompt, seed, w, h, name):
+    g = _common("z_image_turbo_bf16.safetensors", "qwen_3_4b.safetensors", "lumina2", "ae.safetensors", prompt)
+    g["ms"] = {"class_type": "ModelSamplingAuraFlow", "inputs": {"model": ["unet", 0], "shift": 3.0}}
+    _ksampler(g, ["ms", 0], "EmptySD3LatentImage", "res_multistep", seed, w, h)
+    return _finish(g, ["ks", 0], name)
+
+def krea2(prompt, seed, w, h, name):
+    g = _common("krea2_turbo_fp8_scaled.safetensors", "qwen3vl_4b_fp8_scaled.safetensors", "krea2",
+                "qwen_image_vae.safetensors", prompt)
+    _ksampler(g, ["unet", 0], "EmptyLatentImage", "euler", seed, w, h)
+    return _finish(g, ["ks", 0], name)
+
+def klein4b(prompt, seed, w, h, name):
+    g = _common("flux-2-klein-4b-fp8.safetensors", "qwen_3_4b.safetensors", "flux2", "flux2-vae.safetensors", prompt)
+    g["lat"] = {"class_type": "EmptyFlux2LatentImage", "inputs": {"width": w, "height": h, "batch_size": 1}}
+    g["noise"] = {"class_type": "RandomNoise", "inputs": {"noise_seed": seed}}
+    g["samp"] = {"class_type": "KSamplerSelect", "inputs": {"sampler_name": "euler"}}
+    g["sig"] = {"class_type": "Flux2Scheduler", "inputs": {"steps": 4, "width": w, "height": h}}
+    g["guide"] = {"class_type": "CFGGuider", "inputs": {
+        "model": ["unet", 0], "positive": ["pos", 0], "negative": ["neg", 0], "cfg": 1.0}}
+    g["ks"] = {"class_type": "SamplerCustomAdvanced", "inputs": {
+        "noise": ["noise", 0], "guider": ["guide", 0], "sampler": ["samp", 0], "sigmas": ["sig", 0],
+        "latent_image": ["lat", 0]}}
+    return _finish(g, ["ks", 0], name)
+
+def klein4b_edit(prompt, seed, w, h, name, image):
+    """Draw a new picture of the character in `image` (a file already uploaded to ComfyUI)."""
+    g = klein4b(prompt, seed, w, h, name)
+    g["img"] = {"class_type": "LoadImage", "inputs": {"image": image}}
+    g["enc"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["img", 0], "vae": ["vae", 0]}}
+    for cond, ref in (("pos", "rpos"), ("neg", "rneg")):
+        g[ref] = {"class_type": "ReferenceLatent", "inputs": {"conditioning": [cond, 0], "latent": ["enc", 0]}}
+    g["guide"]["inputs"].update(positive=["rpos", 0], negative=["rneg", 0])
+    return g
+
+MODELS = {"zimage": zimage, "klein4b": klein4b, "krea2": krea2}
+EDITORS = {"klein4b-edit": klein4b_edit}

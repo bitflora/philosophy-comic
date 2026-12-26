@@ -1,0 +1,160 @@
+[
+ {
+  "name": "canon-edit1",
+  "model": "klein4b",
+  "prompt": "Keep the man from image 1 exactly as he is: same plain tired face, same drooping moustache, same dull-brown hair, same grey cloak held shut, same inked comic style and flat colours. Change only two things. The top of his pole ends in an empty blackened iron torch bracket: an open ring of iron held up by three short iron prongs, nothing in it. Slit goggles, a simple strip of carved white bone with two narrow horizontal slits and a leather cord, are pushed up on his forehead. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-body.png"
+  ]
+ },
+ {
+  "name": "canon-krea1",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The figure is a plain, forgettable man of about forty: soft oval face, limp dull-brown hair falling to his jaw, tired pale grey eyes with bags under them, deep lines on forehead and cheeks, a drooping brown moustache, only faint stubble on his chin, no beard. Not handsome. A coarse ash-grey wool cloak wraps him from chin to shin, held shut with one hand, frayed at the hem, worn leather shoes. He holds a tall wooden pole taller than himself. The top of his pole ends in an empty blackened iron torch bracket: an open ring of iron held up by three short iron prongs, nothing in it. Slit goggles, a simple strip of carved white bone with two narrow horizontal slits and a leather cord, are pushed up on his forehead. He stoops a little, right shoulder low, gaze averted, taking up less room than he needs. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   42,
+   77,
+   5
+  ],
+  "refs": []
+ },
+ {
+  "name": "canon-edit2",
+  "model": "klein4b",
+  "prompt": "Keep the man from image 1 exactly as he is: same plain tired face, same drooping moustache, same dull-brown hair, same grey cloak held shut, same inked comic style and flat colours. Change only two things. The top of his pole is capped by a heavy black iron cup like the empty socket of an old street torch, dented, open at the top, about the size of a fist. Slit goggles, a simple strip of carved white bone with two narrow horizontal slits and a leather cord, are pushed up on his forehead. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-body.png"
+  ]
+ },
+ {
+  "name": "canon-krea2",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The figure is a plain, forgettable man of about forty: soft oval face, limp dull-brown hair falling to his jaw, tired pale grey eyes with bags under them, deep lines on forehead and cheeks, a drooping brown moustache, only faint stubble on his chin, no beard. Not handsome. A coarse ash-grey wool cloak wraps him from chin to shin, held shut with one hand, frayed at the hem, worn leather shoes. He holds a tall wooden pole taller than himself. The top of his pole is capped by a heavy black iron cup like the empty socket of an old street torch, dented, open at the top, about the size of a fist. Slit goggles, a simple strip of carved white bone with two narrow horizontal slits and a leather cord, are pushed up on his forehead. He stoops a little, right shoulder low, gaze averted, taking up less room than he needs. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   42,
+   77,
+   5
+  ],
+  "refs": []
+ },
+ {
+  "name": "face-grin",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same long soft face, same drooping brown moustache, same bags under the eyes and forehead lines, same dull-brown hair, faint stubble but no beard, same inked comic style and flat colours. Close-up head and shoulders. Now his head is up and he is laughing with delight, showing his teeth, eyes creased and bright, hair blown back. Plain pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": [
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "face-smirk",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same long soft face, same drooping brown moustache, same bags under the eyes and forehead lines, same dull-brown hair, faint stubble but no beard, same inked comic style and flat colours. Close-up head and shoulders, three-quarter view. Chin raised, one corner of his mouth pulled up in a slow, cocky, knowing smile, one eyebrow lifted. Plain pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "guard",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The figure is a city guard standing at rigid attention, human hands and body, wearing smooth plain white armour, white cloth, long spears, and a smooth featureless white porcelain mask covering the whole face, shaped like a sleek dog's muzzle with pointed ears and two dark round eye holes. The masks are rigid and blank, with no fur, no teeth and no mouth. A small round silver disc on the breastbone. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p10-2",
+  "model": "klein4b",
+  "prompt": "Image 1 is the hero and image 2 is his face. Draw him again, clearly the same plain man with the same drooping moustache, no beard. A comic panel in a white stone city square at noon. He stands alone facing us, stooping a little, his grey cloak held shut with one hand, and holds out his other hand to us, palm forward, asking politely, anxious and gentle. The skin of his open palm is covered with old shiny pink burn scars, healed, no blood. In the foreground, seen from behind, a row of guards points long spears at him. The guards wear smooth plain white armour, white cloth, long spears, and a smooth featureless white porcelain mask covering the whole face, shaped like a sleek dog's muzzle with pointed ears and two dark round eye holes. The masks are rigid and blank, with no fur, no teeth and no mouth. No text, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-body.png",
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "p11-1",
+  "model": "klein4b",
+  "prompt": "Image 1 is the hero and image 2 is his face. Draw him again, clearly the same plain man with the same drooping moustache, dull-brown hair and lined face, no beard. A large dramatic comic panel in a white stone city square. He fights in the middle of a ring of guards, standing straight and tall, head up, laughing out loud, swinging a long wooden pole with one hand only, his other hand open and relaxed, his back turned to two spears as if they bored him. His grey cloak has flown wide open and shows a worn purple lining. White masks crack and fly to pieces around him, guards tumble. The guards wear smooth plain white armour, white cloth, long spears, and a smooth featureless white porcelain mask covering the whole face, shaped like a sleek dog's muzzle with pointed ears and two dark round eye holes. The masks are rigid and blank, with no fur, no teeth and no mouth. No text, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-body.png",
+   "refs/al-face.png"
+  ]
+ }
+]

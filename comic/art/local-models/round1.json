@@ -1,0 +1,71 @@
+{
+ "seeds": [
+  11,
+  42
+ ],
+ "size": [
+  832,
+  1216
+ ],
+ "style": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat colours with a few hatched shadows, pulpy and dramatic.",
+ "framing": "One single character shown once, full body from head to feet, standing on a plain pale cream background. No text, no lettering, no border.",
+ "items": [
+  {
+   "id": "alc-A-general",
+   "prompt": "The figure is a strikingly beautiful man of thirty-five gone to seed, a soldier's lean muscular body, tired clever eyes, old burn scars across both palms. A disgraced general: battered muscled bronze breastplate with a deep dent, torn crimson half-cloak, leather strips at the waist, bare scarred legs, broken-nosed profile, short dark curls going grey, three days of stubble. He stands with his weight on one hip and an arrogant half smile, one burnt palm open."
+  },
+  {
+   "id": "alc-B-exile",
+   "prompt": "The figure is a strikingly beautiful man of thirty-five gone to seed, a soldier's lean muscular body, tired clever eyes, old burn scars across both palms. A burnt exile: a huge coarse ash-grey wool cloak-coat that swings open to show a worn royal purple lining, slit goggles carved from white bone pushed up on his forehead, long dark hair with one white lock, bare feet in dust. He grips a very tall wooden pole topped with an empty black iron fire-socket."
+  },
+  {
+   "id": "alc-C-idol",
+   "prompt": "The figure is a strikingly beautiful man of thirty-five gone to seed, a soldier's lean muscular body, tired clever eyes, old burn scars across both palms. A fallen idol: long oiled honey-coloured curls to his shoulders, smudged black kohl around his eyes, heavy gold earrings, a ruined trailing robe of deep purple silk with a burnt ragged hem worn off one shoulder over his bare chest, gold sandals with one strap broken. He lounges like a singer after the show, chin raised."
+  },
+  {
+   "id": "alc-D-raider",
+   "prompt": "The figure is a strikingly beautiful man of thirty-five gone to seed, a soldier's lean muscular body, tired clever eyes, old burn scars across both palms. A sea raider: salt-bleached hair tied back, thick beard, pointed fox-fur cap, a sleeveless coat of blue-green sea-beast hide with bone toggles, patterned trousers, tall boots, rings on scarred fingers, a curved short sword at his belt and coiled rope on his shoulder. Wide confident stance as if on a ship's deck."
+  },
+  {
+   "id": "alc-E-star-hoplite",
+   "prompt": "The figure is a strikingly beautiful man of thirty-five gone to seed, a soldier's lean muscular body, tired clever eyes, old burn scars across both palms. A star hoplite: ancient Greek armour rebuilt as a retro-futuristic space suit, cracked cream ceramic plates with chipped gold trim, glowing amber seams, a tall crested helmet with a blue horsehair crest carried under one arm, a long spear with a dead lantern for a head, his handsome tired face bare."
+  },
+  {
+   "id": "alc-F-penitent",
+   "prompt": "The figure is a strikingly beautiful man of thirty-five gone to seed, a soldier's lean muscular body, tired clever eyes, old burn scars across both palms. A penitent: shaved head, clean-shaven, sharp cheekbones, a simple saffron-ochre robe tied with rope leaving one muscular shoulder bare, hands wrapped in loose linen bandages, and strapped to his back an enormous round object wrapped in dirty cloth and rope, a glint of gold showing through one tear."
+  },
+  {
+   "id": "thr-A-carrier",
+   "prompt": "The figure is a stocky, strong, sunburnt woman of forty with broad shoulders, a plain weathered face and sharp watchful eyes, not glamorous. A water carrier: undyed knee-length tunic belted with rope, a heavy wooden yoke across her shoulders with two dented copper buckets, a round iron disc hanging at her breastbone, brown hair tied in a faded blue headscarf, sandals, a small notebook tucked in her belt."
+  },
+  {
+   "id": "thr-B-chronicler",
+   "prompt": "The figure is a stocky, strong, sunburnt woman of forty with broad shoulders, a plain weathered face and sharp watchful eyes, not glamorous. A chronicler: ink-stained fingers and an ink smear on her cheek, a long mustard-yellow coat covered in dozens of stuffed pockets with rolled papers and pencils, a thick battered notebook strapped to her chest like armour, round spectacles, black hair in a messy knot, stout walking boots."
+  },
+  {
+   "id": "thr-C-tattooed",
+   "prompt": "The figure is a stocky, strong, sunburnt woman of forty with broad shoulders, a plain weathered face and sharp watchful eyes, not glamorous. A Thracian: thick copper-red hair in two heavy braids, dark blue tattoos of leaping deer and zigzags down both bare forearms and across her chin, a boldly striped geometric wool cloak in rust, cream and black, high fawn-skin boots, an iron bucket in one hand held like a weapon."
+  },
+  {
+   "id": "thr-D-mechanic",
+   "prompt": "The figure is a stocky, strong, sunburnt woman of forty with broad shoulders, a plain weathered face and sharp watchful eyes, not glamorous. A desert mechanic: patched teal canvas overalls with rolled sleeves, a leather tool harness full of hooks, wrenches and coiled rope, brass water tank on her back with a hose, dust goggles round her neck, cropped curly black hair under a red bandana, a big iron pipe wrench on her shoulder."
+  },
+  {
+   "id": "thr-E-caravan",
+   "prompt": "The figure is a stocky, strong, sunburnt woman of forty with broad shoulders, a plain weathered face and sharp watchful eyes, not glamorous. A caravan boss: an enormous flat straw hat casting shade on her face, layered shawls in vermilion, turquoise and ochre, many small bells and name tags on strings hanging from her belt, baggy trousers, a tall staff hung with water gourds, laughing loudly with her head back."
+  },
+  {
+   "id": "thr-F-witness",
+   "prompt": "The figure is a stocky, strong, sunburnt woman of forty with broad shoulders, a plain weathered face and sharp watchful eyes, not glamorous. A witness: cropped iron-grey hair, a blacksmith's thick bare arms, a plain sleeveless black leather apron-dress with rows of tiny names scratched into it in white, a heavy iron collar broken open and worn loose, fists on her hips, staring straight at us without any fear."
+  },
+  {
+   "id": "duo-fight",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel. On the left a lean, beautiful, worn man in a flying grey cloak with a purple lining swings a long wooden pole two-handed into the chest of a towering guard in smooth white armour and a blank bronze dog mask, who is knocked off his feet. On the right a stocky sunburnt woman in a rope-belted tunic hurls a copper bucket of water at a second dog-masked guard. Dust, flying water, strong diagonal poses.",
+   "framing": "Set on a white stone terrace high above an orange desert under a huge ringed planet in a teal sky. No lettering, no speech balloons, no border."
+  }
+ ]
+}

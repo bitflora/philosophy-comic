@@ -1,0 +1,71 @@
+[
+ {
+  "name": "p05-gate",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel, eye level. On the left two guards in plain white tunics, white breastplates and smooth blank white full-face masks with narrow eye slits, no ears bar a high plain white gate with crossed spears. One is a lean, quick young woman with a dark braid. The other is a huge broad young man, a head taller and twice as wide. Facing them on the right, smaller, shoulders down, humble, stands a lean man wrapped for the desert, strips of sand-coloured cloth wound round his arms, legs and head, a scarf over his mouth, small round goggles over his eyes, a short ragged brown poncho to his hips, dusty from the road, holding a long plain wooden pole in one hand, the other hand open and empty. A plain seamless white wall. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p06b-bite",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Extreme close-up filling the whole panel: a man sinks his teeth into a thick bare muscular forearm that is locked across his face from behind. His open jaws are clamped on the forearm, teeth biting deep into the skin, lips pulled back in a snarl. One wild bright blue-grey eye stares wide open above the arm. Plain sunburnt stubbled face, messy brown hair full of dust, a torn sand-coloured scarf below. Harsh black shadows, red background with radiating black action lines. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": []
+ },
+ {
+  "name": "p06b2-bite",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Extreme close-up, side view: a stubbled brown-haired man in profile bites a big man's bare arm like a dog biting a bone, the forearm held crosswise between his teeth. His eye is wide open, bright and fierce. Dust flying. Red background with radiating black action lines. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "fight-blood",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same clothes, same background, same inked comic style and colours. Image 2 shows the same man's plain face. Change only his face: he is laughing out loud with delight, mouth open, teeth showing, one eye bright and open, with a smear of red blood on his lips and chin. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-fight.png",
+   "../art-trials/round9b/plain-grin_s3.png"
+  ]
+ }
+]

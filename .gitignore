@@ -1,0 +1,40 @@
+# Images: all generated, so none are committed for now.
+# Later, to commit character reference images, add exceptions BELOW this list, e.g.
+#   !comic/art/characters/**/*.png
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.psd
+
+# Logs written by image runs
+log.jsonl
+
+# Model weights
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

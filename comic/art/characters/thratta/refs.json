@@ -1,0 +1,4 @@
+{"names":["thratta"],
+ "always":["three-quarter.png","head.png"],
+ "if":{"from behind|backs? to us":["back.png"],"side|profile":["side.png"]},
+ "max":4}

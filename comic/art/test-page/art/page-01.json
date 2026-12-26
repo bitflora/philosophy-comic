@@ -1,0 +1,105 @@
+{
+ "size": [
+  2064,
+  3132
+ ],
+ "folio": "1",
+ "panels": [
+  {
+   "id": "00.01.1",
+   "rect": [
+    84,
+    84,
+    1896,
+    778
+   ],
+   "image": "00.01.1.png",
+   "text": [
+    {
+     "kind": "caption",
+     "text": "I remember walking.",
+     "at": [
+      0.165,
+      0.13
+     ],
+     "size": 44
+    },
+    {
+     "kind": "caption",
+     "text": "Before the walking, nothing.",
+     "at": [
+      0.79,
+      0.13
+     ],
+     "size": 44
+    }
+   ]
+  },
+  {
+   "id": "00.01.2",
+   "rect": [
+    84,
+    886,
+    924,
+    681
+   ],
+   "image": "00.01.2.png",
+   "text": [
+    {
+     "kind": "caption",
+     "text": "Burns on both hands.\nI didn't know whose fire.",
+     "at": [
+      0.71,
+      0.86
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "id": "00.01.3",
+   "rect": [
+    1032,
+    886,
+    948,
+    681
+   ],
+   "image": "00.01.3.png",
+   "breakMask": "00.01.3.mask.png",
+   "bleedTop": 170,
+   "text": [
+    {
+     "kind": "caption",
+     "text": "The light hurt.\nI walked into it.",
+     "at": [
+      0.195,
+      0.17
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "id": "00.01.4",
+   "rect": [
+    84,
+    1591,
+    1896,
+    1457
+   ],
+   "image": "00.01.4.png",
+   "align": "xMidYMid",
+   "text": [
+    {
+     "kind": "caption",
+     "text": "I had never seen the world.\nOr I had forgotten it.",
+     "at": [
+      0.235,
+      0.74
+     ],
+     "size": 44
+    }
+   ]
+  }
+ ]
+}

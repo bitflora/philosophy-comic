@@ -1,0 +1,250 @@
+[
+ {
+  "name": "al2-humble",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same plain face, same short untidy brown hair, same light stubble, no moustache, round goggles pushed up on his forehead, same inked comic style and flat colours. Close-up head and shoulders. Eyes lowered, tired, modest, mouth closed. A sand-coloured scarf hangs loose around his neck, a ragged brown poncho on his shoulders. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/al2-face.png"
+  ]
+ },
+ {
+  "name": "al2-worried",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same plain face, same short untidy brown hair, same light stubble, no moustache, round goggles pushed up on his forehead, same inked comic style and flat colours. Close-up head and shoulders. Three-quarter view. Brows raised in worry, lips parted. A sand-coloured scarf hangs loose around his neck, a ragged brown poncho on his shoulders. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/al2-face.png"
+  ]
+ },
+ {
+  "name": "al2-grave",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same plain face, same short untidy brown hair, same light stubble, no moustache, round goggles pushed up on his forehead, same inked comic style and flat colours. Close-up head and shoulders. Side view. Grave and thoughtful. A sand-coloured scarf hangs loose around his neck, a ragged brown poncho on his shoulders. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/al2-face.png"
+  ]
+ },
+ {
+  "name": "al2-grin",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same plain face, same short untidy brown hair, same light stubble, no moustache, round goggles pushed up on his forehead, same inked comic style and flat colours. Close-up head and shoulders. Head up, laughing out loud with delight, showing his teeth, eyes creased and bright. His long scarf streams out behind him, royal purple on its inner side. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/al2-face.png"
+  ]
+ },
+ {
+  "name": "al2-smirk",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same plain face, same short untidy brown hair, same light stubble, no moustache, round goggles pushed up on his forehead, same inked comic style and flat colours. Close-up head and shoulders. Chin raised, a slow cocky smile at one corner of his mouth, one eyebrow lifted. His long scarf streams out behind him, royal purple on its inner side. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/al2-face.png"
+  ]
+ },
+ {
+  "name": "al2-bare",
+  "model": "klein4b",
+  "prompt": "Image 1 is the hero fully wrapped, image 2 is his face. Draw the hero of image 1 again, full body, standing quietly, same poncho, same wrapped arms and legs, same pole, but now the scarf is pulled down loose around his neck and the goggles are pushed up on his forehead, so his bare head and plain face from image 2 are visible. Eyes lowered, modest. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al2-wrapped.png",
+   "refs/al2-face.png"
+  ]
+ },
+ {
+  "name": "p01-cave",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall splash panel, an extremely wide and distant view. A towering black cliff on the left has one small dark cave mouth at its foot. A single tiny figure, a lean man wrapped for the desert, strips of sand-coloured cloth wound round his arms, legs and head, a scarf over his mouth, small round goggles over his eyes, a short ragged brown poncho to his hips, holding a long plain wooden pole, has just stepped out of it with one arm raised against the light; he is only a speck in the picture. Everything else is an immense empty plain of cracked rust-red ground reaching to the bottom of the page. No other people, no buildings. Deep teal sky, a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p02-stone-face",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A very wide panel, a vast desolate view. Half buried in a plain of cracked rust-red ground lies a colossal ancient broken stone face, as big as a hill, staring at the sky. One single small figure, a lean man wrapped for the desert, strips of sand-coloured cloth wound round his arms, legs and head, a scarf over his mouth, small round goggles over his eyes, a short ragged brown poncho to his hips, seen from behind, trudges past its lip leaning on a long plain wooden pole, his scarf blowing in the wind, walking away from us toward the horizon. On the far horizon, tiny, gleams a perfect white city of concentric rings. Blowing dust. Nobody else. Deep teal sky, a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   864
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p05-gate",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel, eye level. On the left two tall guards in plain white tunics and white breastplates and rigid smooth white dog masks with pointed ears bar a high plain white gate with crossed spears. One guard is slim and stands stiff and proud. The other is an enormous fat hulking man, a head taller, who shrinks back in fright, knees bent, clutching his spear with both hands against his chest. Facing them on the right stands a lean man wrapped for the desert, strips of sand-coloured cloth wound round his arms, legs and head, a scarf over his mouth, small round goggles over his eyes, a short ragged brown poncho to his hips, dusty from the road, holding a long plain wooden pole in one hand, the other hand open and empty. A plain seamless white wall. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p06-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A large action panel, low camera angle, strong diagonals. A lean, ordinary-looking man of thirty-five with a plain sunburnt face, short untidy brown hair and light stubble, no moustache, round goggles pushed up on his forehead, a long sand-coloured scarf pulled down loose around his neck, a short ragged brown poncho to his hips, strips of sand-coloured cloth wound round his arms and legs fights two guards at once, back straight, laughing out loud with his mouth wide open, sweeping a long plain wooden pole in a great circle with one hand. His long scarf flies out behind him, blazing royal purple on its inner side. Two guards in white tunics, white breastplates and rigid white dog masks are knocked off their feet and tumble backwards through the air, their spears spinning away. A tall plain white gate behind. Deep teal sky, a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p07-lens",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel in front of an open white gate. On the right, a confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus, leans in fascinated; one of the brass arms holds a round magnifying lens right in front of the face of a lean, ordinary-looking man of thirty-five with a plain sunburnt face, short untidy brown hair and light stubble, no moustache, round goggles pushed up on his forehead, a long sand-coloured scarf pulled down loose around his neck, a short ragged brown poncho to his hips, strips of sand-coloured cloth wound round his arms and legs, who stands stiff and uncomfortable in the middle. On the left a slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals has stopped dead, one hand half stretched out, staring at him with deep shock. Plain white stone walls. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p11-crack",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel inside a white city. A lean, ordinary-looking man of thirty-five with a plain sunburnt face, short untidy brown hair and light stubble, no moustache, round goggles pushed up on his forehead, a long sand-coloured scarf pulled down loose around his neck, a short ragged brown poncho to his hips, strips of sand-coloured cloth wound round his arms and legs, has stopped and stares down in worry at a long jagged black crack that runs down a perfect white wall from top to bottom and across the paving at his feet. Ahead of him, walking on, deep in argument and noticing nothing, are a slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals, and a confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus. Calm citizens in white tunics walk past. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p20-wheel",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A dramatic wide panel in a bare dark white-walled room lit by one low lamp. On a plain wooden table lies a great horizontal brass wheel as wide as the table, a machine with six small brass statuettes standing on its rim: a crowned king, a group of nobles, a fat man with a purse, a man with a whip, a crowd of tiny figures. A confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus turns the wheel with one ringed finger, his face lit from below, delighted. Across the table a slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals and a lean, ordinary-looking man of thirty-five with a plain sunburnt face, short untidy brown hair and light stubble, no moustache, round goggles pushed up on his forehead, a long sand-coloured scarf pulled down loose around his neck, a short ragged brown poncho to his hips, strips of sand-coloured cloth wound round his arms and legs watch gravely. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p25-stand-still",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall dramatic panel at night, seen from below. High on a broken white column stands a lean, ordinary-looking man of thirty-five with a plain sunburnt face, short untidy brown hair and light stubble, no moustache, round goggles pushed up on his forehead, a long sand-coloured scarf pulled down loose around his neck, a short ragged brown poncho to his hips, strips of sand-coloured cloth wound round his arms and legs, suddenly magnificent, back straight, laughing, one arm flung out over the crowd, his very long scarf streaming behind him like a banner, blazing royal purple. Below him thousands of people with torches stand silent and still in a broken white square, holding hands, all their faces turned up to him. Behind, cracked white buildings and a dark sky with a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p32-horizon",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A very wide final panel at sunrise. Seen from behind, small, a lean man wrapped for the desert, strips of sand-coloured cloth wound round his arms, legs and head, a scarf over his mouth, small round goggles over his eyes, a short ragged brown poncho to his hips, walks away from us across a cracked dark plain, a long plain wooden pole laid across his shoulder, his scarf blowing. All along the far horizon from edge to edge, distant, stand many new strange cities, each a different shape, each with its own glow and a column of dust: a library on legs, a giant crowned figure, a green forest, smoking red chimneys, brass clockwork, a white tower, two peaks joined by a rope, a black upside-down cathedral, a hill of glass, a neon terrace. Golden light, teal sky, a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   864
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "name": "h14.1",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: calm, watching with interest, mouth closed. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-14.1.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h15.1",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: uneasy and reluctant, brows raised. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-15.1.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h15.3",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: he is laughing out loud with fierce joy, mouth wide open, teeth showing, eyes blazing. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-15.3.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h15.4",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: he is grinning with fierce joy, teeth showing, eyes bright; the woman on the left also grins. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-15.4.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h16.3",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: shocked and ashamed, looking down. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-16.3.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h22.4",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: teeth clenched with effort, grim and furious, not smiling. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-22.4.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h30.1",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: straining, shouting, desperate. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-30.1.png",
+   "refs/wanderer-humble.png"
+  ]
+ },
+ {
+  "name": "h31.1",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same hair, same clothes, same background, same inked comic style and colours. Change only this: the man's goggles are no longer over his eyes; they are pushed up on top of his hair, and both his bare eyes are clearly visible. His plain, long, narrow, stubbled face is the face of the man in image 2. His expression: tired and sad, looking down at someone on the left. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/ch01h/crop-31.1.png",
+   "refs/wanderer-humble.png"
+  ]
+ }
+]

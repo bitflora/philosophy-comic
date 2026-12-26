@@ -1,0 +1,85 @@
+[
+ {
+  "name": "fight1-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same guards, same background, same inked comic style. Change only the head of the man with the grey cloak: give him the face from image 2, laughing, with the same drooping brown moustache, jaw-length dull-brown hair, long lined face and faint stubble, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": [
+   "../art-trials/round3b/fight1-base_s{seed}.png",
+   "refs/al-grin.png"
+  ]
+ },
+ {
+  "name": "fight2-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same guards, same background, same inked comic style. Change only the head of the man with the grey cloak: give him the face from image 2, laughing, with the same drooping brown moustache, jaw-length dull-brown hair, long lined face and faint stubble, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": [
+   "../art-trials/round3b/fight2-base_s{seed}.png",
+   "refs/al-grin.png"
+  ]
+ },
+ {
+  "name": "ask-final",
+  "model": "klein4b",
+  "prompt": "Image 1 is the hero, image 2 is his face, image 3 is one of the guards. A new comic panel, same inked style. The hero stands facing us on broad white steps, stooping a little, humble and anxious. One hand holds his pole upright, with its empty black iron cup at the top. He holds out his other hand to us, palm up, asking politely. The skin of that palm is one smooth patch of old healed burn scar, slightly pinker than the rest of his skin. His grey cloak hangs closed. In the near foreground, seen from behind and cut off by the edge of the picture, guards like the one in image 3 level their long spears at him. The setting is an ideal city of smooth plain white stone under a hard noon light: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": [
+   "refs/al-plain.png",
+   "refs/al-face.png",
+   "refs/guard.png"
+  ]
+ },
+ {
+  "name": "turnaround",
+  "model": "klein4b",
+  "prompt": "Character reference sheet of the man in image 1, whose face is image 2. The same man drawn four times in a row at the same size, full body: front view, three-quarter view, side view, back view. Same grey cloak, same pole with the empty black iron cup, same drooping moustache, no beard. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-plain.png",
+   "refs/al-face.png"
+  ]
+ }
+]

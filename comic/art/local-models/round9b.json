@@ -1,0 +1,188 @@
+[
+ {
+  "name": "fight",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same clothes, same background, same inked comic style and colours. Image 2 shows the same man's plain face. Change only his face: his goggles are pushed up into his hair so that both eyes can be seen, and he is laughing out loud with delight, mouth open, teeth showing, eyes creased. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-fight.png",
+   "../art-trials/round9b/crop-face.png"
+  ]
+ },
+ {
+  "name": "column",
+  "model": "klein4b",
+  "prompt": "Image 1 is a detail of a comic panel. Keep it exactly as it is: same head position and size, same direction, same clothes, same background, same inked comic style and colours. Image 2 shows the same man's plain face. Change only his face: his goggles are pushed up into his hair so that both eyes can be seen, and he is laughing out loud with delight, mouth open, teeth showing, eyes creased. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-column.png",
+   "../art-trials/round9b/crop-face.png"
+  ]
+ },
+ {
+  "name": "plain-humble",
+  "model": "klein4b",
+  "prompt": "Redraw the man in the reference image as a clean, sharp close-up portrait, head and shoulders, clearly the same person: same plain, ordinary, long narrow sunburnt face, same short untidy brown hair, same light stubble, no moustache, goggles pushed up on his forehead, sand-coloured scarf loose around his neck, ragged brown poncho. Same inked comic style and flat colours. Only him, nobody else, no magnifying glass. Plain pale cream background. Three-quarter view, eyes lowered, tired and modest. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-face.png"
+  ]
+ },
+ {
+  "name": "plain-worried",
+  "model": "klein4b",
+  "prompt": "Redraw the man in the reference image as a clean, sharp close-up portrait, head and shoulders, clearly the same person: same plain, ordinary, long narrow sunburnt face, same short untidy brown hair, same light stubble, no moustache, goggles pushed up on his forehead, sand-coloured scarf loose around his neck, ragged brown poncho. Same inked comic style and flat colours. Only him, nobody else, no magnifying glass. Plain pale cream background. Three-quarter view, worried, brows raised, lips parted. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-face.png"
+  ]
+ },
+ {
+  "name": "plain-grin",
+  "model": "klein4b",
+  "prompt": "Redraw the man in the reference image as a clean, sharp close-up portrait, head and shoulders, clearly the same person: same plain, ordinary, long narrow sunburnt face, same short untidy brown hair, same light stubble, no moustache, goggles pushed up on his forehead, sand-coloured scarf loose around his neck, ragged brown poncho. Same inked comic style and flat colours. Only him, nobody else, no magnifying glass. Plain pale cream background. Head up, laughing out loud with delight, teeth showing, eyes creased and bright. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-face.png"
+  ]
+ },
+ {
+  "name": "plain-smirk",
+  "model": "klein4b",
+  "prompt": "Redraw the man in the reference image as a clean, sharp close-up portrait, head and shoulders, clearly the same person: same plain, ordinary, long narrow sunburnt face, same short untidy brown hair, same light stubble, no moustache, goggles pushed up on his forehead, sand-coloured scarf loose around his neck, ragged brown poncho. Same inked comic style and flat colours. Only him, nobody else, no magnifying glass. Plain pale cream background. Chin raised, slow cocky smile at one corner of his mouth, one eyebrow lifted. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round9b/crop-face.png"
+  ]
+ },
+ {
+  "name": "p11-crack",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel inside a white city. On the right a long jagged black crack, wide and deep, splits a perfect tall white wall from top to bottom and runs on across the white paving through the middle of the picture like black lightning. Beside it a lean, ordinary-looking man of thirty-five with a plain sunburnt face, short untidy brown hair and light stubble, no moustache, round goggles pushed up into his hair, a long sand-coloured scarf pulled down loose around his neck, a short ragged brown poncho to his hips, strips of sand-coloured cloth wound round his arms and legs, has stopped and crouches, staring at the black crack. On the left, walking away, deep in argument and noticing nothing, are a slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals, and a confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus. Calm citizens in white tunics walk past. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p06a-beaten",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A dramatic low-angle panel in front of a plain white gate, dusty ground. Two big guards in white tunics, white breastplates and rigid white dog masks have beaten a lean man: one guard kneels on his back and pins him face down in the dust, twisting his arm behind him, the other stands over him with a spear. The beaten man on the ground, in the foreground, has a plain sunburnt face, short untidy brown hair, light stubble, a short ragged brown poncho, strips of sand-coloured cloth wound round his arms and legs, a long sand-coloured scarf torn loose in the dust. His wooden pole lies out of reach. He grits his teeth. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p06b-bite",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A close, violent, pulpy action panel. A lean wild-eyed man with a plain sunburnt face, short untidy brown hair and light stubble, a ragged brown poncho and a scarf that whips loose showing a royal purple inner side, bites hard into the bare forearm of a big guard who had him in a stranglehold from behind. The guard, in a white breastplate and a rigid white dog mask, throws back his head and howls in pain. A second masked guard behind recoils in shock. Plain white wall, deep teal sky. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p28-pulls-apart",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A gigantic double-page spread. A great round white city of concentric rings is tearing open like a flower: huge wedges of rock carrying plain white streets, steps, square colonnades and towers rip loose and rise into the morning sky, flying apart in a ring around a blazing hole of golden light in the middle, dust and broken paving streaming from their undersides, tiny people clinging to the edges. Every wedge is a piece of the same plain white city, but some are already twisting into odd new outlines. In the foreground, small, seen from behind on the last broken piece of white paving, two men look up: one an old man in an off-white hooded mantle, and one with short brown hair in a ragged brown poncho with a long sand-coloured scarf blowing. Teal sky. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   864
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p32-horizon",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A very wide final panel at sunrise. Seen from behind, small, a lean man with short untidy brown hair, bare-headed, in a short ragged brown poncho, strips of sand-coloured cloth wound round his arms and legs, a long scarf blowing with a flash of royal purple on its inner side, walks away from us across a cracked dark plain, a long plain wooden pole laid across his shoulder. All along the far horizon from edge to edge, very distant, small and hazy, stand about a dozen strange dark silhouettes of new cities, each a mysterious different outline half hidden in tall columns of dust, no details visible. Golden light, teal sky, a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   864
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ }
+]

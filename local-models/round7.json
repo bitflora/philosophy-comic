@@ -1,0 +1,114 @@
+[
+ {
+  "name": "p1-out-of-the-cave",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall splash panel, very wide view. A lone man, a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, steps out of a small black cave mouth in a cliff, one forearm raised against the light, the other hand holding a long wooden pole with a black iron socket like a short open pipe on its top end. He is small in the picture. Below and before him lies an immense empty wasteland of cracked rust-red ground, wind-carved rocks and dust. Deep teal sky, huge pale ringed planet, low orange sun. No other people, no buildings. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p2-the-wasteland",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel. A lone man, a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, trudges with bowed head through an immense wasteland of cracked rust-red ground and blowing dust, leaning on a long wooden pole with a black iron socket like a short open pipe on its top end. A long line of his own footprints stretches behind him. Very far away on the horizon, tiny and gleaming, a perfect white city climbs a mountain. Deep teal sky, huge pale ringed planet, low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p3-the-gate",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel. Before the tall plain white gate of a city, two guards in plain white tunics and breastplates, their faces hidden by rigid smooth white dog masks with pointed ears and round black eye holes, carrying long spears, cross their spears to bar the way. In front of them stands a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, dusty from the road, holding a long wooden pole with a black iron socket like a short open pipe on its top end upright in one hand and holding out the other hand open and empty, asking politely to be let in. Plain white stone walls, deep teal sky, a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p4-they-know-him",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel at the open white gate of a city. A slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals walks out with both hands stretched out in astonished welcome toward a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak. Beside the old man stands a confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus, one eyebrow raised, studying the newcomer. At the sides two guards in plain white tunics and breastplates, their faces hidden by rigid smooth white dog masks with pointed ears and round black eye holes, carrying long spears, lift their spears out of the way. The man in the grey cloak looks down, embarrassed at being recognised. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p5-the-crack",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel inside a white city. Three men walk through a bright white square. In front, deep in argument with each other and noticing nothing, walk a slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals, and a confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus. Behind them a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak has stopped and stares at a long jagged black crack that runs down a perfect white wall from top to bottom and on across the paving at his feet. Calm citizens in white tunics walk past it. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p6-the-city-pulls-apart",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A huge wide panel. A white city is being torn into dozens of enormous pieces of rock and white buildings that rise into the evening sky and drift apart in every direction, and each piece is turning into a different strange city: one a mass of brass cogs, one a wild green garden, one a tower of glass, one a curling blue wave, one a crowned giant made of tiny people, one a dark castle. Long cracks of light run between the pieces and people leap across the gaps. In the middle, small, on the last bit of white terrace, stand a slight, thin, dignified elderly man of ordinary adult proportions, a head shorter than the others, with a kind tired face, a short white beard, a big plain off-white woollen mantle that falls to his ankles and is drawn up over his head as a hood, a blue-grey ankle-length tunic under it, and simple sandals and a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, looking up. Teal sky, huge pale ringed planet, low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "p7-new-cities",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A very wide panel at dusk. In the foreground, seen from behind, a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak stands on the last broken white steps, holding a long wooden pole with a black iron socket like a short open pipe on its top end. Before him stretches a dark wasteland. All along the far horizon huge pieces of rock have crashed down and stand planted in the ground, trailing dust, and each has become a different strange city glowing its own colour: a red city of chimneys, a golden city of cogs, a green forest city, a blue city like a frozen wave, a violet glass tower. Deep teal sky with a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ }
+]

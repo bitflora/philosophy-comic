@@ -1,0 +1,212 @@
+[
+ {
+  "name": "a1-out-of-the-cave",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall splash panel. In the small foreground, at the dark mouth of a rock cave, a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak is doubled over covering his eyes with his forearm against the light, while a very small elderly man with a white beard in a white mantle waits patiently beside him. On the white cliff next to them the old man's shadow is an enormous flat black silhouette as tall as a tower with very broad shoulders. Beyond and above them a whole white city climbs a mountain in terraces, cubes, domes and colonnades. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "a2-the-small-door",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A quiet, tense wide panel in a bare white corridor. At the far end is one very small, knee-high black iron door in the white wall. On the left, a very small elderly man with a white beard in a white mantle and a neat, broad, dark-bearded man of thirty-seven in an amber coat with rings on his fingers and a wooden specimen box on a strap stand side by side in the same pose, hands clasped behind their backs, both turning their faces away from the small door. On the right in the foreground a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak stares at the little door, pale and horrified, one hand half raised. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "a3-he-asks",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel seen from behind and below a crowd. Thousands of people in plain white tunics fill a huge square at dusk, all their faces turned up toward a high white terrace. At the edge of the terrace stands one small humble figure, a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, holding his cloak shut with one hand and holding out the other hand, open, asking them a question. Lamps are being lit. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "a4-the-city-breaks",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A huge wide panel. A white city is breaking into dozens of floating pieces that rise into the evening sky and drift apart, and each piece is turning into a different strange city: one a mass of brass cogs, one a wild green garden, one a tower of glass, one a curling blue wave, one a crowned giant made of tiny people. People leap across the gaps between the pieces and reach out for each other. In the middle, tiny on the last bit of white terrace, stand a very small elderly man with a white beard in a white mantle and a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, looking up. Teal sky, huge pale ringed planet, low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "b1-behind-them",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel of a very long white stair. High up the stair, small in the distance, three men walk away from us deep in conversation: a very small elderly man with a white beard in a white mantle, a neat, broad, dark-bearded man of thirty-seven in an amber coat with rings on his fingers and a wooden specimen box on a strap and a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak. Close to us in the foreground, large, seen from the side and ignored by everyone, climbs a sturdy, sunburnt working woman of forty with thick red braids and a rough brown dress, a wooden yoke across her shoulders with a covered bucket hanging from each end. A small white chalk mark is on one bucket lid. She leads a scruffy, glaring nine-year-old girl with short roughly cut dark hair and a sooty grey smock by the hand. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "b2-everyone-drinks",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A silent wide panel from high above. Every street, stair, balcony and flat roof of a white city is full of people in plain white tunics standing in rows, and every single person raises a small white cup to their lips at the same moment. Long evening shadows, hundreds of figures, eerie calm. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "b3-who-are-you",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall dramatic panel, low camera angle. In the centre, towering over everyone, stands a sturdy, sunburnt working woman of forty with thick red braids and a rough brown dress, a wooden yoke across her shoulders with a covered bucket hanging from each end, sleeves rolled up, looking straight out at us with a calm hard stare. Beside her stands a scruffy, glaring nine-year-old girl with short roughly cut dark hair and a sooty grey smock. In front of her at the bottom of the picture, much smaller, three men turn and look up at her in shock: a very small elderly man with a white beard in a white mantle, a neat, broad, dark-bearded man of thirty-seven in an amber coat with rings on his fingers and a wooden specimen box on a strap, and a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak. Behind her the white city is in uproar, people running in the streets and dropped white cups everywhere. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "b4-the-spilt-cup",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A close-up panel at night, at ground level. A small plain white cup lies on its side on bare dark rock, with a little water spilt from it in a shining puddle. In the puddle are reflected many tiny coloured lights, red, green, gold, blue and violet, strung along a horizon. Far behind, out of focus, the dark horizon itself carries the same row of small coloured lights. Three tiny figures walk away toward them, one of them carrying two buckets. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "c1-falling",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall splash panel with violent diagonals. A whole white city street is tilted on end and falling through an amber sky, with broken columns, loaves of bread, laundry and white stones tumbling around it. In the middle a young woman soldier in a plain white tunic and breastplate, her face hidden by a smooth rigid white dog mask with pointed ears and round black eye holes, the mask cracked across, hangs by one hand from a long spear jammed across a doorway. With her other hand she grips the grey cloak of an unconscious man with limp brown hair and a drooping brown moustache. A scruffy, glaring nine-year-old girl with short roughly cut dark hair and a sooty grey smock clings to the soldier's neck. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "c2-the-pillars",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall splash panel. Fifty colossal white stone statues of men and women, eyes closed and patient, each as tall as a tower, hold up the enormous flat white roofs of a city on their shoulders. Far below, tiny, a very small elderly man with a white beard in a white mantle, a neat, broad, dark-bearded man of thirty-seven in an amber coat with rings on his fingers and a wooden specimen box on a strap and a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak look up at them, with a young woman soldier in a plain white tunic and breastplate, her face hidden by a smooth rigid white dog mask with pointed ears and round black eye holes following three paces behind. On every stair a person in white stands perfectly still on their own spot. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "c3-nobody-moves",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A very tense wide panel. A narrow white stone bridge without a rail crosses a mile of empty air. A scruffy, glaring nine-year-old girl with short roughly cut dark hair and a sooty grey smock hangs from the edge of the bridge by her fingers. Very close to her on the bridge, a young woman soldier in a plain white tunic and breastplate, her face hidden by a smooth rigid white dog mask with pointed ears and round black eye holes stands rigidly at attention with her spear, both feet on two footprints carved in the stone, not moving. Farther along the bridge a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, his cloak flung open on a purple lining, turns round in horror. On the white stairs beyond, rows of people in white stand still and watch. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "c4-the-pillars-walk",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A huge wide panel at sunset. Colossal white stone statues as tall as mountains have woken and are walking away in different directions, each still carrying a piece of white city roof on its shoulders. The white stone cracks off them like plaster and shows something different underneath each one: green scales, brass machinery, a night sky full of stars, brown fur and antlers, blue water. Their eyes are open. Between their feet white buildings collapse in dust and tiny people run. Deep teal and orange sky with a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "d1-the-good-guide",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. An unsettling wide panel. In a white corridor a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, standing very straight with a warm, smooth, calm smile, rests one hand on the shoulder of a scruffy, glaring nine-year-old girl with short roughly cut dark hair and a sooty grey smock, who looks up at him with suspicion. Behind them is a very small knee-high black iron door. On the white wall behind him is his shadow, an enormous flat black silhouette with hugely broad shoulders and two raised open hands, much bigger than he is and not matching his pose. A very small elderly man with a white beard in a white mantle watches from the side, writing on a scroll. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "d2-the-tour-backwards",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide action panel full of speed. A tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak runs down broad white steps toward us at full tilt, his cloak streaming open on a purple lining, shouting, one arm flung out at the city, the other hand pulling along a scruffy, glaring nine-year-old girl with short roughly cut dark hair and a sooty grey smock. Behind them a great crowd of people in white tunics pours down the steps after him, some furious, some weeping. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ }
+]

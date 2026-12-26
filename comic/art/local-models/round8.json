@@ -1,0 +1,182 @@
+[
+ {
+  "name": "1-porter-rest",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, sunburnt, ordinary-looking man of thirty-five, clean-shaven with a plain honest face and very short cropped brown hair, dressed as a dock porter in a short undyed tunic pinned on one shoulder that leaves the other shoulder and his wiry arms bare, a coil of rope across his chest, rag-wrapped feet, old burn scars on his palms. He stands quietly, shoulders a little rounded, eyes lowered, modest and easy to overlook, holding a long wooden carrying pole upright.  One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "1-porter-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, sunburnt, ordinary-looking man of thirty-five, clean-shaven with a plain honest face and very short cropped brown hair, dressed as a dock porter in a short undyed tunic pinned on one shoulder that leaves the other shoulder and his wiry arms bare, a coil of rope across his chest, rag-wrapped feet, old burn scars on his palms. He is fighting with delight: back straight, head high, laughing out loud, whirling a long wooden carrying pole one-handed. A long royal purple sash, usually hidden under the tunic, has come loose and flies around him. A dynamic action pose from a low angle, one single character shown once, full body, plain pale cream background with a few speed lines. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "2-hat-rest",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a plain friendly face and light brown stubble, wearing a very wide flat round straw traveller's hat hanging low over his eyes, a short dust-coloured ancient Greek travelling cloak pinned at one shoulder over a plain knee-length tunic, bare shins, strapped sandals, a bedroll and gourd on his back. He stands quietly, shoulders a little rounded, eyes lowered, modest and easy to overlook, holding a long wooden carrying pole upright.  One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "2-hat-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a plain friendly face and light brown stubble, wearing a very wide flat round straw traveller's hat, a short dust-coloured ancient Greek travelling cloak pinned at one shoulder over a plain knee-length tunic, bare shins, strapped sandals, a bedroll and gourd on his back. He is fighting with delight: back straight, head high, laughing out loud, whirling a long wooden carrying pole one-handed. The wide hat is flung back on its cord behind his head like a halo, its underside painted royal purple, and the short cloak shows a royal purple lining. A dynamic action pose from a low angle, one single character shown once, full body, plain pale cream background with a few speed lines. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "3-patches-rest",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a plain tired face, messy short brown hair and a broken nose, clean-shaven, wearing a knee-length coat sewn together from dozens of mismatched faded patches of cloth from many countries, rope belt, loose trousers, rag-wrapped feet. He stands quietly, shoulders a little rounded, eyes lowered, modest and easy to overlook, holding a long wooden carrying pole upright.  One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "3-patches-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a plain tired face, messy short brown hair and a broken nose, clean-shaven, wearing a knee-length coat sewn together from dozens of mismatched faded patches of cloth from many countries, rope belt, loose trousers, rag-wrapped feet. He is fighting with delight: back straight, head high, laughing out loud, whirling a long wooden carrying pole one-handed. The coat has swung open and its whole inside is one single magnificent piece of old royal purple cloth with a worn gold border. A dynamic action pose from a low angle, one single character shown once, full body, plain pale cream background with a few speed lines. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "4-desert-rest",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean ordinary-looking man of thirty-five wrapped for the desert in layers of sand-coloured cloth strips around arms, legs and head, a long scarf wound over his mouth and hair, narrow carved white bone slit goggles covering his eyes, a short ragged poncho, only a strip of plain sunburnt face showing. He stands quietly, shoulders a little rounded, eyes lowered, modest and easy to overlook, holding a long wooden carrying pole upright.  One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "4-desert-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean ordinary-looking man of thirty-five wrapped for the desert in layers of sand-coloured cloth strips around arms, legs, a short ragged poncho. He is fighting with delight: back straight, head high, laughing out loud, whirling a long wooden carrying pole one-handed. The scarf and goggles have been pulled down, showing a plain, open, laughing face with short brown hair and light stubble, and the long scarf streams behind him, royal purple on its inner side. A dynamic action pose from a low angle, one single character shown once, full body, plain pale cream background with a few speed lines. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "5-shield-rest",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a plain weathered clean-shaven face and short untidy brown hair, in a plain rust-brown sleeveless tunic, one old dented bronze greave on his left shin, strapped sandals, scarred forearms. On his back he carries a big round shield completely wrapped in dirty sackcloth and tied with string, like a turtle's shell. He stands quietly, shoulders a little rounded, eyes lowered, modest and easy to overlook, holding a long wooden carrying pole upright.  One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "5-shield-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a plain weathered clean-shaven face and short untidy brown hair, in a plain rust-brown sleeveless tunic, one old dented bronze greave on his left shin, strapped sandals, scarred forearms. He carries a big round golden shield on one arm. He is fighting with delight: back straight, head high, laughing out loud, whirling a long wooden carrying pole one-handed. The sackcloth has torn away from the big round shield on his arm, which blazes gold with a picture of a winged boy hurling a thunderbolt, and a royal purple cloth streams from its rim. A dynamic action pose from a low angle, one single character shown once, full body, plain pale cream background with a few speed lines. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "6-sharper-rest",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a long plain weathered face, a drooping brown moustache and brown hair tied back in a short knot, wearing a short, torn, asymmetric charcoal cloak that hangs off one shoulder and leaves his right arm bare, wrapped forearms, a rust-red tunic, a wide worn belt, bare shins and strapped sandals. He stands quietly, shoulders a little rounded, eyes lowered, modest and easy to overlook, holding a long wooden carrying pole upright.  One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "6-sharper-fight",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a lean, ordinary-looking man of thirty-five with a long plain weathered face, a drooping brown moustache and brown hair tied back in a short knot, wearing a short, torn, asymmetric charcoal cloak that hangs off one shoulder and leaves his right arm bare, wrapped forearms, a rust-red tunic, a wide worn belt, bare shins and strapped sandals. He is fighting with delight: back straight, head high, laughing out loud, whirling a long wooden carrying pole one-handed. The torn cloak flies out like a wing, royal purple inside. A dynamic action pose from a low angle, one single character shown once, full body, plain pale cream background with a few speed lines. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ }
+]

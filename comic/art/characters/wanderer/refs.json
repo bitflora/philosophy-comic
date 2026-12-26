@@ -1,0 +1,4 @@
+{"names":["wanderer"],
+ "always":["three-quarter.png","head-goggles-on.png"],
+ "if":{"from behind|backs? to us":["back.png"],"side|profile":["side.png"],"palm":["palm.png"],"pole|socket":["pole-socket.png"],"goggles up|goggles pushed|bare eyes":["head-goggles-up.png"]},
+ "max":4}

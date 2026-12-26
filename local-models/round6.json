@@ -1,0 +1,240 @@
+[
+ {
+  "name": "plato-warm",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same short white beard, same tired kind eyes, same off-white hood, same inked comic style and flat colours. Close-up head and shoulders. Three-quarter view. A small warm amused smile, eyes on someone beside him. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/plato-face.png"
+  ]
+ },
+ {
+  "name": "plato-grave",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same short white beard, same tired kind eyes, same off-white hood, same inked comic style and flat colours. Close-up head and shoulders. Front view. Grave and sorrowful, looking down, mouth closed. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/plato-face.png"
+  ]
+ },
+ {
+  "name": "plato-afraid",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same short white beard, same tired kind eyes, same off-white hood, same inked comic style and flat colours. Close-up head and shoulders. Three-quarter view. Suddenly afraid, eyes wide, lips parted. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/plato-face.png"
+  ]
+ },
+ {
+  "name": "aristotle-curious",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same short trimmed black beard, same short dark hair, same strong brows, same inked comic style and flat colours. Close-up head and shoulders. Three-quarter view. One eyebrow raised, leaning in, fascinated, as if at a rare beetle. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/aristotle-face.png"
+  ]
+ },
+ {
+  "name": "aristotle-scorn",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same short trimmed black beard, same short dark hair, same strong brows, same inked comic style and flat colours. Close-up head and shoulders. Three-quarter view. Sceptical, chin up, mouth tight, unimpressed. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/aristotle-face.png"
+  ]
+ },
+ {
+  "name": "aristotle-angry",
+  "model": "klein4b",
+  "prompt": "Draw the same man as in the reference image, clearly the same person: same short trimmed black beard, same short dark hair, same strong brows, same inked comic style and flat colours. Close-up head and shoulders. Front view. Shouting in outrage, teeth showing. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/aristotle-face.png"
+  ]
+ },
+ {
+  "name": "plato-turn",
+  "model": "klein4b",
+  "prompt": "Character reference sheet of the old man in image 1, whose face is image 2. The same man drawn four times in a row at the same size, full body: front view, three-quarter view, side view, back view. Same off-white hooded mantle, blue-grey tunic, sandals, white beard. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/plato-body.png",
+   "refs/plato-face.png"
+  ]
+ },
+ {
+  "name": "aristotle-turn",
+  "model": "klein4b",
+  "prompt": "Character reference sheet of the man in image 1, whose face is image 2. The same man drawn three times in a row at the same size, full body: front view, side view, back view showing the harness. Same four long jointed brass mechanical arms, parchment tunic, trousers and boots. Plain pale cream background. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "refs/aristotle-body.png",
+   "refs/aristotle-face.png"
+  ]
+ },
+ {
+  "name": "trio-refs",
+  "model": "klein4b",
+  "prompt": "Image 1 is the hero, image 2 is the philosopher Plato, image 3 is Aristotle. A new wide comic panel, same inked style. The three men walk side by side toward us down broad white steps, talking: on the left Plato, very small, reaching only to the hero's elbow, one hand raised as he explains; in the middle the tall stooping hero in his grey cloak, listening; on the right Aristotle, his four brass mechanical arms spread around him. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/al-plain.png",
+   "refs/plato-body.png",
+   "refs/aristotle-body.png"
+  ]
+ },
+ {
+  "name": "trio-words",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel. Three men walk side by side toward us down broad white steps, talking. On the left a very small, short elderly man with a kind tired face and a short white beard, a big plain off-white woollen mantle drawn up over his head as a hood, a blue-grey tunic under it, and simple sandals, one open hand raised as he explains. In the middle a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak, listening. On the right a confident dark-haired man of thirty-seven with a short trimmed black beard, gold rings, a parchment-coloured tunic with rolled sleeves, and a leather harness on his back carrying four long jointed brass mechanical arms that spread around him holding a scroll, a pen, a magnifying lens and a glass jar with a small octopus. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "shadow",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall panel. A very small, short elderly man with a kind tired face and a short white beard, a big plain off-white woollen mantle drawn up over his head as a hood, a blue-grey tunic under it, and simple sandals stands tiny at the foot of a colossal blank white wall that fills almost the whole picture, both open hands raised, trying to get the crowd's attention, his face sad. Behind him on the wall is an enormous flat pure-black shadow forty times his height, with immensely broad shoulders and two huge raised open hands, in exactly the same pose as his. A crowd of tiny people in white tunics looks up at the shadow, and nobody looks at the old man. Low orange sunlight. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "way-out",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall panel inside a dark rock tunnel, seen from below. A very small, short elderly man with a kind tired face and a short white beard, a big plain off-white woollen mantle drawn up over his head as a hood, a blue-grey tunic under it, and simple sandals climbs a steep rock stair toward a blazing opening of white daylight at the top, leading a tall, stooping, plain man of thirty-five with limp jaw-length brown hair and a drooping brown moustache, no beard, wrapped in a long coarse grey cloak by the hand. The tall man shields his eyes with his other arm and hangs back. Deep black shadows below, brilliant light above. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "form-of-light",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A tall panel at dusk in a white stone square. A very small, short elderly man with a kind tired face and a short white beard, a big plain off-white woollen mantle drawn up over his head as a hood, a blue-grey tunic under it, and simple sandals stands small in the foreground, one open hand raised as he explains something to a few listeners sitting on the steps. Behind him, as tall as a tower, stands a gigantic flawless sword made of pure white light, simple and perfect, glowing against the dark teal sky. In the foreground a listener holds an ordinary chipped bronze sword and compares them. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ },
+ {
+  "name": "story-by-lamp",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel at night in a huge white square. Thousands of people in plain white tunics sit in neat rows with their backs to us, all facing a gigantic white wall. On the wall is an enormous flat pure-black shadow of a hooded man with very broad shoulders and two raised open hands. At the foot of the wall, tiny, a very small, short elderly man with a kind tired face and a short white beard, a big plain off-white woollen mantle drawn up over his head as a hood, a blue-grey tunic under it, and simple sandals stands in front of a single burning lamp on the ground with both open hands raised in the same pose, telling them a story. Everyone looks up at the shadow. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ }
+]

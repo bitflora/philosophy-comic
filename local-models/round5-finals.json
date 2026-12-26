@@ -1,0 +1,110 @@
+[
+ {
+  "name": "a2-the-small-door-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same other people, same background, same inked comic style. Change only the head of the man with the grey cloak and the brown moustache: give him the face from image 2, pale and horrified, looking the same way as before, with the same drooping brown moustache, limp jaw-length dull-brown hair, long lined face, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round5/a2-the-small-door_s{seed}.png",
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "b3-who-are-you-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same other people, same background, same inked comic style. Change only the head of the man with the grey cloak and the brown moustache: give him the face from image 2, shocked, looking the same way as before, with the same drooping brown moustache, limp jaw-length dull-brown hair, long lined face, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round5/b3-who-are-you_s{seed}.png",
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "c1-falling-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same other people, same background, same inked comic style. Change only the head of the man with the grey cloak and the brown moustache: give him the face from image 2, unconscious, eyes closed, with the same drooping brown moustache, limp jaw-length dull-brown hair, long lined face, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round5/c1-falling_s{seed}.png",
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "c3-nobody-moves-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same other people, same background, same inked comic style. Change only the head of the man with the grey cloak and the brown moustache: give him the face from image 2, horrified, mouth open, with the same drooping brown moustache, limp jaw-length dull-brown hair, long lined face, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round5/c3-nobody-moves_s{seed}.png",
+   "refs/al-face.png"
+  ]
+ },
+ {
+  "name": "d1-the-good-guide-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same other people, same background, same inked comic style. Change only the head of the man with the grey cloak and the brown moustache: give him the face from image 2, with a warm smooth smile, with the same drooping brown moustache, limp jaw-length dull-brown hair, long lined face, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round5/d1-the-good-guide_s{seed}.png",
+   "refs/al-smirk.png"
+  ]
+ },
+ {
+  "name": "d2-the-tour-backwards-final",
+  "model": "klein4b",
+  "prompt": "Keep image 1 exactly as it is: same composition, same poses, same other people, same background, same inked comic style. Change only the head of the man with the grey cloak and the brown moustache: give him the face from image 2, shouting, with the same drooping brown moustache, limp jaw-length dull-brown hair, long lined face, no beard. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../art-trials/round5/d2-the-tour-backwards_s{seed}.png",
+   "refs/al-face.png"
+  ]
+ }
+]

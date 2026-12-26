@@ -1,0 +1,38 @@
+[
+ {
+  "name": "fight1-base",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A large action panel. A lean man stands tall in the middle of a ring of guards and swings a very long wooden pole in a wide circle with one hand, laughing with his head thrown back. The pole has just struck two guards who are flung backwards off their feet, their white masks bursting into pieces. His long coarse grey cloak whirls wide open around him, showing its worn purple lining, over a brown tunic and trousers. Low camera angle looking up at him, strong diagonals. The man has a long soft plain face, jaw-length dull-brown hair, a drooping brown moustache, no beard. The guards wear rigid smooth white dog masks with pointed ears and round black eye holes, plain white tunics and breastplates, and carry long spears. The setting is an ideal city of smooth plain white stone under a hard noon light: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": []
+ },
+ {
+  "name": "fight2-base",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A large action panel. Seen from a low angle, a lean man strides forward laughing, head high, spinning a very long wooden pole overhead with one hand, the other hand relaxed on his hip. Behind his back two guards thrust spears that miss him. In front a guard tumbles upside down through the air, white mask cracking apart. His long coarse grey cloak flies wide open like a banner, showing its worn purple lining, over a brown tunic and trousers. The man has a long soft plain face, jaw-length dull-brown hair, a drooping brown moustache, no beard. The guards wear rigid smooth white dog masks with pointed ears and round black eye holes, plain white tunics and breastplates, and carry long spears. The setting is an ideal city of smooth plain white stone under a hard noon light: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1024,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "refs": []
+ }
+]

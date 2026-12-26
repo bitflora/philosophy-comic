@@ -1,0 +1,106 @@
+{
+ "seeds": [
+  11,
+  42,
+  77
+ ],
+ "size": [
+  832,
+  1216
+ ],
+ "style": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat colours with a few hatched shadows, pulpy and dramatic.",
+ "edit_style": "Draw the man from the reference image again, in the same inked comic style, as the hero of a different picture.",
+ "framing": "One single character shown once, full body from head to feet, standing on a plain pale cream background. No text, no lettering, no border.",
+ "items": [
+  {
+   "id": "al-1-porter-rest",
+   "prompt": "The figure is a plain, big-boned man of about thirty-five with a round honest face, a thick crooked nose, short mousy brown hair, a patchy brown beard and small kind eyes. Not handsome, not glamorous, an ordinary face. He wears a coarse ash-grey wool travelling cloak with the hood down over a patched undyed tunic, rope belt, worn sandals, carrying a tall wooden pole tipped with a small empty open iron basket. He stoops a little under the pole like a hired porter, eyes lowered, shoulders rounded, a shy apologetic half smile."
+  },
+  {
+   "id": "al-1-porter-fight",
+   "ref": "al-1-porter-rest_krea2",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel, full figure. The hero is a plain, big-boned man of about thirty-five with a round honest face, a thick crooked nose, short mousy brown hair, a patchy brown beard and small kind eyes. He wears a coarse ash-grey wool travelling cloak with the hood down over a patched undyed tunic, rope belt, worn sandals, carrying a tall wooden pole tipped with a small empty open iron basket. The worn purple silk lining of his grey cloak flashes open. He plants one foot on a fallen dog-masked guard and spins the pole one-handed above his head, laughing out loud with his chin up, chest out, eyes blazing. The guards wear smooth white armour and blank bronze dog masks.",
+   "edit": "Same face, same hair, same beard, same clothes. New scene, a wide action panel, full figure: The worn purple silk lining of his grey cloak flashes open. He plants one foot on a fallen dog-masked guard and spins the pole one-handed above his head, laughing out loud with his chin up, chest out, eyes blazing. The guards wear smooth white armour and blank bronze dog masks.",
+   "framing": "Set on a white stone terrace above an orange desert, a huge ringed planet in a teal sky. Strong diagonal composition, dust and hard shadows. No text, no lettering, no speech balloons, no border."
+  },
+  {
+   "id": "al-2-herdsman-rest",
+   "prompt": "The figure is a plain, tall lanky man of about thirty-five with a long weathered horse-like face, a big hooked nose, large ears, straw-coloured stubble and thinning sandy hair. Not handsome, not glamorous, an ordinary face. He wears a wide flat-brimmed ancient Greek traveller's felt hat, a coarse ash-grey wool travelling cloak pinned at one shoulder over a short brown tunic, bare dusty shins, laced sandals, a tall plain herdsman's staff. He leans on his staff with both hands, polite and tired, looking down at the ground."
+  },
+  {
+   "id": "al-2-herdsman-fight",
+   "ref": "al-2-herdsman-rest_krea2",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel, full figure. The hero is a plain, tall lanky man of about thirty-five with a long weathered horse-like face, a big hooked nose, large ears, straw-coloured stubble and thinning sandy hair. He wears a wide flat-brimmed ancient Greek traveller's felt hat, a coarse ash-grey wool travelling cloak pinned at one shoulder over a short brown tunic, bare dusty shins, laced sandals, a tall plain herdsman's staff. The worn purple silk lining of his grey cloak flashes open. His hat is flying off as he leans back lazily out of the way of a guard's spear and hooks the guard's ankle with his staff, one eyebrow raised, a slow arrogant grin. The guards wear smooth white armour and blank bronze dog masks.",
+   "edit": "Same face, same hair, same beard, same clothes. New scene, a wide action panel, full figure: The worn purple silk lining of his grey cloak flashes open. His hat is flying off as he leans back lazily out of the way of a guard's spear and hooks the guard's ankle with his staff, one eyebrow raised, a slow arrogant grin. The guards wear smooth white armour and blank bronze dog masks.",
+   "framing": "Set on a white stone terrace above an orange desert, a huge ringed planet in a teal sky. Strong diagonal composition, dust and hard shadows. No text, no lettering, no speech balloons, no border."
+  },
+  {
+   "id": "al-3-pilgrim-rest",
+   "prompt": "The figure is a plain, wiry man of about thirty-five with closely cropped dark hair, ears that stick out, a gap between his front teeth, a small chin and clean-shaven hollow cheeks. Not handsome, not glamorous, an ordinary face. He wears a coarse ash-grey wool travelling cloak much too large for him, sleeves hanging past his fingers, over a simple ochre tunic, bare feet, slit goggles of white bone hanging at his neck, a tall wooden pole. He stands with his head bowed and one hand held flat over his heart, making himself small."
+  },
+  {
+   "id": "al-3-pilgrim-fight",
+   "ref": "al-3-pilgrim-rest_krea2",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel, full figure. The hero is a plain, wiry man of about thirty-five with closely cropped dark hair, ears that stick out, a gap between his front teeth, a small chin and clean-shaven hollow cheeks. He wears a coarse ash-grey wool travelling cloak much too large for him, sleeves hanging past his fingers, over a simple ochre tunic, bare feet, slit goggles of white bone hanging at his neck, a tall wooden pole. The worn purple silk lining of his grey cloak flashes open. He leaps high through the air, cloak spread like wings, pole swinging down at a cowering dog-masked guard, a wild gap-toothed grin of pure delight. The guards wear smooth white armour and blank bronze dog masks.",
+   "edit": "Same face, same hair, same beard, same clothes. New scene, a wide action panel, full figure: The worn purple silk lining of his grey cloak flashes open. He leaps high through the air, cloak spread like wings, pole swinging down at a cowering dog-masked guard, a wild gap-toothed grin of pure delight. The guards wear smooth white armour and blank bronze dog masks.",
+   "framing": "Set on a white stone terrace above an orange desert, a huge ringed planet in a teal sky. Strong diagonal composition, dust and hard shadows. No text, no lettering, no speech balloons, no border."
+  },
+  {
+   "id": "al-4-old-soldier-rest",
+   "prompt": "The figure is a plain, stocky man of about forty with a receding hairline, a flattened broken nose, heavy eyebrows, a short grey-flecked black beard and a scar through one eyebrow. Not handsome, not glamorous, an ordinary face. He wears a coarse ash-grey wool travelling cloak worn short over a faded, mended linen tunic with a wide leather belt, old army boots, a tall wooden pole used as a walking stick, a small bundle on his back. He waits patiently with feet together like an old soldier no one has noticed, a mild humble look."
+  },
+  {
+   "id": "al-4-old-soldier-fight",
+   "ref": "al-4-old-soldier-rest_krea2",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel, full figure. The hero is a plain, stocky man of about forty with a receding hairline, a flattened broken nose, heavy eyebrows, a short grey-flecked black beard and a scar through one eyebrow. He wears a coarse ash-grey wool travelling cloak worn short over a faded, mended linen tunic with a wide leather belt, old army boots, a tall wooden pole used as a walking stick, a small bundle on his back. The worn purple silk lining of his grey cloak flashes open. Two dog-masked guards lie sprawled behind him. He strides straight towards us swinging the pole up on to his shoulder, beckoning the next enemy with two fingers and a crooked, knowing smirk. The guards wear smooth white armour and blank bronze dog masks.",
+   "edit": "Same face, same hair, same beard, same clothes. New scene, a wide action panel, full figure: The worn purple silk lining of his grey cloak flashes open. Two dog-masked guards lie sprawled behind him. He strides straight towards us swinging the pole up on to his shoulder, beckoning the next enemy with two fingers and a crooked, knowing smirk. The guards wear smooth white armour and blank bronze dog masks.",
+   "framing": "Set on a white stone terrace above an orange desert, a huge ringed planet in a teal sky. Strong diagonal composition, dust and hard shadows. No text, no lettering, no speech balloons, no border."
+  },
+  {
+   "id": "al-5-dockhand-rest",
+   "prompt": "The figure is a plain, sun-browned man of about thirty-five with a square jaw, tight curly black hair, a close black beard, a wide flat nose and deep lines around his eyes. Not handsome, not glamorous, an ordinary face. He wears a coarse ash-grey wool travelling cloak rolled and slung over one shoulder, a sleeveless work tunic the colour of mud, knee-length trousers, rope sandals, a tall wooden pole across his shoulders. He pauses from work, sweating, glancing aside modestly, as ordinary as any labourer on a dock."
+  },
+  {
+   "id": "al-5-dockhand-fight",
+   "ref": "al-5-dockhand-rest_krea2",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel, full figure. The hero is a plain, sun-browned man of about thirty-five with a square jaw, tight curly black hair, a close black beard, a wide flat nose and deep lines around his eyes. He wears a coarse ash-grey wool travelling cloak rolled and slung over one shoulder, a sleeveless work tunic the colour of mud, knee-length trousers, rope sandals, a tall wooden pole across his shoulders. The worn purple silk lining of his grey cloak flashes open. He drives the butt of his pole into a dog-masked guard's chest and lifts the guard clean off his feet, teeth bared in a huge cocky grin. The guards wear smooth white armour and blank bronze dog masks.",
+   "edit": "Same face, same hair, same beard, same clothes. New scene, a wide action panel, full figure: The worn purple silk lining of his grey cloak flashes open. He drives the butt of his pole into a dog-masked guard's chest and lifts the guard clean off his feet, teeth bared in a huge cocky grin. The guards wear smooth white armour and blank bronze dog masks.",
+   "framing": "Set on a white stone terrace above an orange desert, a huge ringed planet in a teal sky. Strong diagonal composition, dust and hard shadows. No text, no lettering, no speech balloons, no border."
+  },
+  {
+   "id": "al-6-nobody-rest",
+   "prompt": "The figure is a plain, forgettable man of about thirty-five with a soft oval face, limp brown hair falling across tired grey eyes, a thin moustache and beard, and a mole on his left cheek. Not handsome, not glamorous, an ordinary face. He wears a coarse ash-grey wool travelling cloak that wraps him from chin to shin like a blanket, frayed at the hem, worn leather shoes, a tall wooden pole in one hand. He stands quietly as if at the back of a crowd, gaze averted, an ordinary man you would forget at once."
+  },
+  {
+   "id": "al-6-nobody-fight",
+   "ref": "al-6-nobody-rest_krea2",
+   "size": [
+    1216,
+    832
+   ],
+   "prompt": "A wide action panel, full figure. The hero is a plain, forgettable man of about thirty-five with a soft oval face, limp brown hair falling across tired grey eyes, a thin moustache and beard, and a mole on his left cheek. He wears a coarse ash-grey wool travelling cloak that wraps him from chin to shin like a blanket, frayed at the hem, worn leather shoes, a tall wooden pole in one hand. The worn purple silk lining of his grey cloak flashes open. His hair is blown back from his face. He stands perfectly at ease among three toppled dog-masked guards, pole behind his neck with both wrists draped over it, hip cocked, smiling like a man who has always been adored. The guards wear smooth white armour and blank bronze dog masks.",
+   "edit": "Same face, same hair, same beard, same clothes. New scene, a wide action panel, full figure: The worn purple silk lining of his grey cloak flashes open. His hair is blown back from his face. He stands perfectly at ease among three toppled dog-masked guards, pole behind his neck with both wrists draped over it, hip cocked, smiling like a man who has always been adored. The guards wear smooth white armour and blank bronze dog masks.",
+   "framing": "Set on a white stone terrace above an orange desert, a huge ringed planet in a teal sky. Strong diagonal composition, dust and hard shadows. No text, no lettering, no speech balloons, no border."
+  }
+ ]
+}

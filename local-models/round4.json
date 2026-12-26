@@ -1,0 +1,201 @@
+[
+ {
+  "name": "plato-1-teacher",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is an elderly man in his late seventies, noticeably short and small, with a kind, very tired, intelligent face and a white beard. The cuffs of his clothes are scorched black by fire. Bald on top with a short white beard, thin and slightly bent, wrapped in a big plain white woollen Greek mantle that leaves one arm free, simple sandals, both open hands raised gently in front of him as if shaping an idea in the air. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "plato-2-wrestler",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is an elderly man in his late seventies, noticeably short and small, with a kind, very tired, intelligent face and a white beard. The cuffs of his clothes are scorched black by fire. Once a wrestler: although short he has enormously broad square shoulders, a thick neck, a broken nose and swollen ears, a square-cut white beard. A white mantle hangs from one shoulder and shows an old, strong chest. He stands solid as a block, his hands clasped behind his back. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "plato-3-geometer",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is an elderly man in his late seventies, noticeably short and small, with a kind, very tired, intelligent face and a white beard. The cuffs of his clothes are scorched black by fire. His stiff white robe falls in perfect geometric pleats and makes his body one clean cone from neck to floor, with a wide flat circular white collar around his neck. Smooth bald head, small pointed white beard. He balances a glowing orange glass dodecahedron on his fingertips. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "plato-4-firekeeper",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is an elderly man in his late seventies, noticeably short and small, with a kind, very tired, intelligent face and a white beard. The cuffs of his clothes are scorched black by fire. He wears a hooded black mantle lined with fire orange. Fixed upright to his back is a large thin round disc of polished brass, wider than his shoulders, which stands behind his head like a perfect sun. He carries a small clay lamp in cupped hands. Long white beard. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "plato-5-shadowmaker",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is an elderly man in his late seventies, noticeably short and small, with a kind, very tired, intelligent face and a white beard. The cuffs of his clothes are scorched black by fire. Thin as a reed, with a white beard down to his belt and very long, wide, scorched white sleeves that hang almost to the ground, and long elegant hands. From his belt hang many small flat wooden cut-out shapes on strings: a horse, a tree, a ship, a man. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "plato-6-host",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is an elderly man in his late seventies, noticeably short and small, with a kind, very tired, intelligent face and a white beard. The cuffs of his clothes are scorched black by fire. Barefoot, with long loose white hair and a rumpled cream blanket-shawl over a plain tunic. He carries an empty wooden chair strapped upside down on his back, its four legs sticking up over his shoulders, and a loaf of bread under one arm. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "aristotle-1-dandy",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a man of thirty-seven, neat, confident and well-fed, with a short dark trimmed beard, heavy gold rings on almost every finger, sleeves rolled above the elbow, and bright appraising eyes that look at us as if at a specimen. Slim and elegant, short oiled curls, a beautifully cut knee-length parchment-coloured coat with a bright green lining, soft leather boots. A flat polished wooden specimen box hangs at his hip from a strap. In two fingers he holds up a live beetle. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "aristotle-2-cabinet",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a man of thirty-seven, neat, confident and well-fed, with a short dark trimmed beard, heavy gold rings on almost every finger, sleeves rolled above the elbow, and bright appraising eyes that look at us as if at a specimen. On his back he carries a huge wooden cabinet, taller than his head and wider than his shoulders, made of dozens of small labelled drawers, with glass specimen jars and a butterfly net hanging from its sides. Ochre tunic, stout legs, strong boots. He leans forward cheerfully under the load. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "aristotle-3-eagle",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a man of thirty-seven, neat, confident and well-fed, with a short dark trimmed beard, heavy gold rings on almost every finger, sleeves rolled above the elbow, and bright appraising eyes that look at us as if at a specimen. Very tall and lean with a hooked nose and pale eagle eyes, a high-collared amber coat with a mantle of long brown eagle feathers that widens his shoulders. A brass arm on his collar holds a round magnifying lens in front of one eye. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "aristotle-4-surgeon",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a man of thirty-seven, neat, confident and well-fed, with a short dark trimmed beard, heavy gold rings on almost every finger, sleeves rolled above the elbow, and bright appraising eyes that look at us as if at a specimen. Barrel-chested and thick-armed, in a long stained leather apron over a sepia tunic. Bandoliers across his chest hold rows of pins, scalpels and small glass jars with preserved creatures. Little blank paper labels on strings are tied all over him. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "aristotle-5-hides",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a man of thirty-seven, neat, confident and well-fed, with a short dark trimmed beard, heavy gold rings on almost every finger, sleeves rolled above the elbow, and bright appraising eyes that look at us as if at a specimen. He wears a magnificent long coat stitched together from pieces of many animals: a lion's mane for a collar, one sleeve cut from spotted leopard, one from green snakeskin, panels of octopus leather with suckers, fish scales and black feathers, joined with neat visible stitches. A few live bees crawl in his beard. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "aristotle-6-manyarms",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The figure is a man of thirty-seven, neat, confident and well-fed, with a short dark trimmed beard, heavy gold rings on almost every finger, sleeves rolled above the elbow, and bright appraising eyes that look at us as if at a specimen. A brass and leather harness on his back carries four long jointed mechanical arms like an insect's legs, spread wide around him, holding an open scroll, a pen, a magnifying lens and a glass jar with a small octopus. His own arms are folded. A parchment-coloured tunic, neat dark hair. One single character shown once, full body from head to feet, plain pale cream background. No text, no lettering, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   11,
+   42
+  ],
+  "refs": []
+ },
+ {
+  "name": "test-shadow",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel. A very small, elderly, white-bearded man in a white mantle with scorched cuffs walks calmly along the foot of a gigantic blank white wall, tiny in the picture. On the wall behind him the low sun throws his shadow: an enormous flat pure-black silhouette as tall as a tower, with immensely broad shoulders and two raised open hands, far larger and mightier than the man himself. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": []
+ },
+ {
+  "name": "test-trio",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel. Three men walk side by side towards us down broad white steps, arguing. On the left a very small elderly man with a white beard and a white mantle, both hands raised as he explains. In the middle a tall, stooping, plain man with limp brown hair and a drooping brown moustache, wrapped in a long coarse grey cloak, carrying a tall pole topped with an empty black iron cup, listening. On the right a neat, broad, dark-bearded man of thirty-seven in an amber coat, rings on his fingers, a wooden specimen box on a strap, holding up a beetle and frowning at it. An ideal city of smooth plain white stone: broad steps, square colonnades with no ornament, pure geometric shapes, a deep teal sky with a huge pale ringed planet, a low orange sun. No text, no speech balloons, no border.",
+  "size": [
+   1216,
+   832
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": []
+ }
+]
