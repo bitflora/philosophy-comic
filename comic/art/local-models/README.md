@@ -1,6 +1,6 @@
 # Local image models (the author's PC, tried 2026-12-26)
 
-Status: round 1 is done and the author has not picked a design or a route yet. Consistency across panels is not tested.
+**The author has chosen this route (D30).** Which model and method is still open (Q21). Rounds are in the order they were done, so later ones overrule earlier ones.
 
 - `round1/alcibiades-options.jpg`, `round1/thratta-options.jpg`: best picture for each direction. `round1/model-comparison.jpg`: same prompts on all three. `round1/full/`: all 78 pictures and timings.
 - Run: start ComfyUI (`%USERPROFILE%\tools\ComfyUI`, v0.50.0, own `.venv`, `main.py --listen 127.0.0.1 --port 8188 --disable-all-custom-nodes`), then `python run_trial.py round1.json OUTDIR`. `fetch_models.py` downloads the models; `models.py` holds the node graphs.

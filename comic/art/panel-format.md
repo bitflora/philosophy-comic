@@ -1,5 +1,7 @@
 # Panel format
 
+**Partly the old route.** `comic_render.py` and `layouts.json` belong to code-drawn art. For image models, the panel instructions of chapter 1 are in `../chapters/ch01/pages/plan.py`. The advice on writing and checking a panel still holds.
+
 One `### ` block per panel in `chapters/chNN/panels.md`. Id is chapter.page.panel. Whoever draws it may see **only this block**, so it must stand alone: no "same as before", no plot.
 
 ```

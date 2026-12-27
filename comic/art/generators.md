@@ -2,7 +2,7 @@
 
 Checked 26 Dec 2026. Prices move: check again before a big run.
 
-**Decision:** on 26 Dec 2026 the author chose the free code-drawn art. This page is kept in case he wants to change that.
+**Decided (D30):** image models on the author's own PC. This page compares the paid services and is kept for reference. It was written before the local tests, which are in [local-models/README.md](local-models/README.md).
 
 **What I had recommended: Google's Nano Banana 3, by API.** Use the code-drawn figures as its reference images. Do a one-page trial before a chapter.
 

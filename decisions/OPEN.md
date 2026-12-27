@@ -20,7 +20,7 @@ Q1 to Q14 are the old guesses G1 to G14 with the same numbers. Old notes that sa
 | Q16 | **In what order, and with what turn in each volume?** | The outlines: Hobbes second, Marx last | assumed | bible 04, 08, outlines |
 | Q17 | **What stance does the comic take on each ruler?** The verdicts are the author's (D21) | The ENEMY, RIVAL, TEMPTER and ALLY labels, and "The comic's verdict" in each ruler's file. All drafts | assumed | philosophers, bible 06, outlines |
 | Q3 | **When does the comic say who the Seeker is, and does it say it outright?** Take it together with Q12 | No chapter, caption or back matter says his real name | assumed | bible 02, 04, templates |
-| Q18 | **How is the comic drawn?** The art docs say that the author chose code-drawn art. Chapter 1 has since been drawn with image models on his PC, and he hasn't said which route is final, or which model | None. The docs and the pages disagree | open | everything in art |
+| Q21 | **Which image model and method, and is the look right?** All run on the author's PC (D30). The drawn chapter 1 was made mostly with Krea 2 from words alone, and costumes drifted. Later tests with reference pictures held better | None. The newest test uses Krea 2 to design people and places, then FLUX 3 Klein with those pictures as references for the panels. The author hasn't approved it, or the style guide | open | everything in art |
 
 ## The Seeker
 | # | Question | Working answer | Status | Affects |
@@ -52,7 +52,7 @@ Q1 to Q14 are the old guesses G1 to G14 with the same numbers. Old notes that sa
 Who the last enemy is, how it ends, and what Marx turns out to be (D15). They're listed under **Open on purpose** in [threads.md](../comic/bible/threads.md). If a brainstorm gives you a good idea for one of them, add a line there and move on.
 
 ## Adding a question
-Take the next free number, starting at Q21. Say what the working answer is, if there is one. Small choices inside one chapter don't belong here: put them under **Choices I made** in the chapter's file.
+Take the next free number, starting at Q22. Say what the working answer is, if there is one. Small choices inside one chapter don't belong here: put them under **Choices I made** in the chapter's file.
 
 ## Closing a question
 When the author has answered:
@@ -64,3 +64,4 @@ When the author has answered:
 ## Closed
 | # | Question | Closed by |
 |---|---|---|
+| Q18 | How is the comic drawn: in code, or with image models? | D30: image models on his PC |

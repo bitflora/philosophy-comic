@@ -54,6 +54,11 @@ All of these date from 26 Dec 2026 or just before, unless a line says otherwise.
 | D27 | Chapter 1 is about Plato's idea. It doesn't introduce the later philosophers | ch01 |
 | D28 | The Captain is a man, and so is the young guard at the gate | ch01 |
 
+## Art
+| # | Decision | Files |
+|---|---|---|
+| D30 | The comic is drawn with image models running on his own PC. This replaces his earlier choice of code-drawn art. (Which model and method is Q21) | everything in art |
+
 ## How we work
 | # | Decision | Files |
 |---|---|---|

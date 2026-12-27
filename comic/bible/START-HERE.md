@@ -22,7 +22,7 @@ Run `python3 bible/tools/comic.py status`, or read `STATUS.md`. A chapter goes t
 | `outline` | `outline.md` and `continuity.md` | the entry in `outline/vol-N.md` (volumes 1 to 3). Past ch15, see **Planning a new volume** |
 | `script` | `script.md` and update `continuity.md` | an outline |
 | `panels` | `panels.md`, the drawing instructions for each panel | a script |
-| `art` | scene files in `scenes/`, drawn into `art/` | panels, and `../art/README.md`. Art is drawn in code, not by an image generator |
+| `art` | the pages, in `pages/` | a script, and `../art/README.md` (`comic.py` still asks for panels first). Art is drawn by image models on the author's PC (D30) |
 
 Do the chunk you were given. If you weren't given one, ask. Any chapter can be outlined at any time once the author asks for it. Script in order where you can, because injuries, promises and powers carry forward. If you script ahead, list your assumptions in `continuity.md`.
 

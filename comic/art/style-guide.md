@@ -1,6 +1,6 @@
 # Style guide
 
-Version 2. The author chose code-drawn art on 26 Dec 2026. He has not yet approved the designs. The ink, hatching and flat colour below are built into `tools/ink.glsl`, so scenes get them for free.
+**State: working answer (Q21).** The author hasn't approved this style. It was written for code-drawn art, and the comic is now drawn with image models (D30). The idea, line, light, page and lettering rules are still the aim. Where it names a file in `tools/`, or a character's set of numbers, that's the old route: use the reference pictures in `local-models/refs/` instead. The Seeker now wears desert wraps (D12), not a mustard cowl.
 
 ## The idea
 A clear, sunlit, enormous world drawn with total confidence, so the strange things in it look like facts. European science-fiction album art: strong contour, flat colour, deep space, small people. Never name a living artist in a prompt.

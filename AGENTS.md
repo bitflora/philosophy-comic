@@ -24,7 +24,7 @@ Everything is in one of three states. Say which when you rely on it.
 |---|---|
 | Brainstorm, critique or sum up | [`brainstorm/README.md`](brainstorm/README.md), then the question's `brief.md` |
 | Work on a chapter that the author has asked for | [`comic/bible/START-HERE.md`](comic/bible/START-HERE.md) |
-| Draw | [`comic/art/README.md`](comic/art/README.md), and Q18 in `OPEN.md` |
+| Draw | [`comic/art/README.md`](comic/art/README.md), and Q21 in `OPEN.md` |
 | Record something the author just decided | **Closing a question** in [`OPEN.md`](decisions/OPEN.md) |
 
 If nobody gave you a job, ask. Don't start a new chapter on your own.

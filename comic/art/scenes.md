@@ -1,5 +1,7 @@
 # Drawing a panel in code
 
+**Old route, not in use.** The author chose image models on his PC (D30). Start from [README.md](README.md).
+
 A scene is one small file, `chapters/chNN/scenes/<panel id>.js`. It places people, a camera and a sun, and describes the place as solid shapes. The renderer adds ink, hatching and colour. A panel takes 10 to 60 seconds.
 
 **Fastest start:** copy the nearest example from `tools/scenes/`, fix the `require` paths, and change it.

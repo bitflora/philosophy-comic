@@ -36,5 +36,5 @@ At most 1,500 words, in words only. No pictures in this round.
 - It gives him something to do in a fight that nobody else in the series can do.
 
 ## Out of bounds
-- The order of the cities (Q16), the stances (Q17), how it's drawn (Q18), and the last enemy (D15).
+- The order of the cities (Q16), the stances (Q17), which image model draws it (Q21), and the last enemy (D15).
 - If a new look would need a different power or city, say so in a line. Don't redesign them here.
