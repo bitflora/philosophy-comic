@@ -42,3 +42,19 @@ Q1 to Q14 are the old guesses G1 to G14 with the same numbers. Old notes that sa
 
 ## Parked
 Who the last enemy is, how it ends, and what Marx turns out to be (D15). They're listed under **Open on purpose** in [threads.md](comic/bible/threads.md). If a brainstorm gives you a good idea for one of them, add a line there and move on.
+
+## Old decisions that no longer hold
+This draft was built on them, and its files still mention some.
+| # | It said | What the author has said since |
+|---|---|---|
+| D10 | The Seeker is plain-looking and humble at first, and cocky in fights | Dropped |
+| D23 | Guards bar his way, Plato and Aristotle let him in and show him round, cracks appear | Dropped as a rule for every version |
+| D25 | The guards get the best of him until he bites one | Dropped as a rule for every version |
+| D4 | Flashbacks reveal his past | Open |
+| D26 | Plato's city has no luxuries, only plain food | Open |
+| D12 | The Seeker wears desert wraps | Open again: P1 |
+| D16 | Plato is Plato 1, Aristotle is Aristotle 6 | Open again: P3 and P4. The robot arms are decided (D32) |
+| D7 | 15 philosophers in all | Under 15, not counting Plato and Aristotle (D40) |
+| D9 | He's determined to get it right | Replaced by D35 and D39 |
+| D28 | The Captain and the young guard are men | A note on this script. It still holds here |
+| D1, D6, D8, D29 | Premise, tone, awesomer rulers, how we work | Restated in D31 to D33 and D37 |

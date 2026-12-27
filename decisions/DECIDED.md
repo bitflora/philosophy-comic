@@ -2,8 +2,9 @@
 
 Only the author decides. This page outranks every other file in the repo. Everything is from 26 Dec 2026, and quotation marks are his own words.
 
-Earlier notes that he hasn't confirmed again are in [TO-CONFIRM.md](TO-CONFIRM.md). What's open is in [OPEN.md](OPEN.md).
+What's open is in [OPEN.md](OPEN.md).
 
+## The author's list
 | # | Decision |
 |---|---|
 | **D31. The premise** | "In this comic, our main character travels the surface of an alien planet where he encounters cities ruled by various famous philosophers, reincarnated in new and strange forms. Exploring the city explores that philosophy, showing the advantages and problems. Where the philosopher has known problems in their personal lives, we do not shy away from that; this reflects on their philosophy. Sometimes this climaxes in an over-the-top battle with our hero, sometimes the city collapses on its own, perhaps sometimes it is conquered by another." |
@@ -15,9 +16,46 @@ Earlier notes that he hasn't confirmed again are in [TO-CONFIRM.md](TO-CONFIRM.m
 | **D30. The art route** | The comic is drawn with image models running on his own PC: "Yes, local models" |
 | **D37. How we work** | Every contributor has its own space and tags its work. Everything made before this page counts as a brainstorm by Opus5.6. There are two kinds of brainstorming, Initial and Review: see [`brainstorm/README.md`](../brainstorm/README.md) |
 
-**Unfinished:** his list ended with "The first city will". Don't guess the rest.
+## Confirmed point by point
+He was asked about each of these and said yes. Words in quotation marks are his, and the rest is the wording that he confirmed.
+
+**The story**
+| # | Decision |
+|---|---|
+| D2 | The comic takes sides, and some rulers are clearly evil |
+| D21 | "Each philosopher's cities must be judged on their own terms or by me." The verdict on each ruler is his. Agents don't add their own |
+| D3 | Even when the Seeker rejects a philosopher, he salvages a power or an idea from them. "This is the assumed default, but the story may violate it in some cases when called for" |
+| D13 | Plato isn't the long-term enemy. He's upstream of everyone, and perhaps often neutral |
+| D14 | The long-term enemies gather around Marx and the streams that grew out of the French Revolution. So Marx is one of the philosophers |
+| D15 | The final villain and the ending stay open. "Perhaps we should wait to see what emerges." Agents don't settle either |
+| D5 | It's a very long series that agents can extend in chunks with little supervision |
+| D40 | The list of other philosophers is under 15, not counting Plato and Aristotle |
+
+**The people**
+| # | Decision |
+|---|---|
+| D39 | Whether the Seeker still has his old flaws is kept ambiguous. Neither the reader nor the agents should be sure whether he has changed. (Read with D35) |
+| D11 | Plato and Aristotle don't particularly trust him, but think that maybe things could go differently this time |
+| D19 | The Seeker doesn't speak for modern viewpoints. He wouldn't, for example, object to slavery |
+| D22 | No "girl-bosses", and no woman beating an experienced fighter like the Seeker hand to hand. This is for ordinary people: a reborn woman philosopher with powers may beat him |
+
+**Telling it**
+| # | Decision |
+|---|---|
+| D20 | Let the setting breathe, "so we can show some of the implications instead of telling about them" |
+
+**Chapter 1, in every version**
+| # | Decision |
+|---|---|
+| D38 | The first city is Plato's, with Aristotle there too |
+| D17 | The Seeker walks out of a cave at the start. After that the cave plays no part in the plot |
+| D24 | The city's fall is inevitable, part of the cycle of governments that Aristotle describes. It pulls apart, and the pieces become the later cities |
+| D27 | The chapter is about Plato's idea. It doesn't introduce the later philosophers |
+| D18 | The child Wick, the companion Thratta and the evening cup, from the earliest drafts, stay out |
+
+**A number that isn't here** was dropped, replaced or left open. Where each one went is at the end of [`assumptions.md`](../brainstorm/Opus5.6/assumptions.md), in Opus5.6's space.
 
 ## Keeping this page
-- Add a line only when he has said it in chat, in his words, with the next number (D38 is next).
+- Add a line only when he has said it in chat, in his words, with the next number (D41 is next).
 - Numbers are permanent. If he changes his mind, write the new one and mark the old one "Replaced by D…".
 - Agents agreeing with each other isn't a decision.

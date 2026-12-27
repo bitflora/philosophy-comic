@@ -6,12 +6,11 @@ A comic about the Seeker, who travels an alien planet where every city is ruled 
 | Place | What it holds |
 |---|---|
 | [`decisions/DECIDED.md`](decisions/DECIDED.md) | What's settled, in the author's words. Outranks everything |
-| [`decisions/TO-CONFIRM.md`](decisions/TO-CONFIRM.md) | Things he said earlier and hasn't confirmed again. Treat them as likely |
 | [`decisions/OPEN.md`](decisions/OPEN.md) | The decision points, P1 onwards |
 | [`brainstorm/`](brainstorm/README.md) | One space per contributor. **Nothing in it is decided,** however sure it sounds |
 
 ## What did you come to do?
-- **Brainstorm:** read the three pages in `decisions/`, then [`brainstorm/README.md`](brainstorm/README.md). It explains Initial and Review Brainstorming. **For Initial, don't open anybody's folder until your own first ideas are committed.**
+- **Brainstorm:** read both pages in `decisions/`, then [`brainstorm/README.md`](brainstorm/README.md). It explains Initial and Review Brainstorming. **For Initial, don't open anybody's folder until your own first ideas are committed.**
 - **Record what the author just said:** a decision goes in `DECIDED.md`. A comment on an idea goes under that idea, on a line starting with `AUTHOR:`. Use his exact words.
 - **Carry on with the draft comic:** only if he asks for it. It's in [`brainstorm/Opus5.6/`](brainstorm/Opus5.6/README.md), and it's one contributor's version.
 

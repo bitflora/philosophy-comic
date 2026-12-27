@@ -31,7 +31,7 @@ Every item has a tag that never changes: **contributor, point, number**. `Opus5.
 ## Initial Brainstorming
 Two parts, in this order.
 
-**Part A: 2 or 3 items of your own.** Read only `AGENTS.md`, the three pages in `decisions/`, and this one. **Don't open any other contributor's folder, or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file.
+**Part A: 2 or 3 items of your own.** Read only `AGENTS.md`, the two pages in `decisions/`, and this one. **Don't open any other contributor's folder, or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file.
 
 **Part B: 2 or 3 items that differ from what's already in the repo.** Now look at what every contributor has on this point. Each new item must be a really different idea, not a variation. Say what it differs from, by tag.
 

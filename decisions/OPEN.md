@@ -18,8 +18,14 @@ Status goes *initial*, *review*, *waiting for the author*, *decided (D…)*. Onl
 |---|---|
 | P1, P3, P4 | The look in one sentence. At least one full-figure picture. Why it fits this person's life and ideas. How it changes in a fight |
 | P2 | Her name and why. The look in one sentence, and a picture. What she turns into in combat, and a picture of that. What sets it off, and what it costs |
-| P5 | A whole list of fewer than 15, not one philosopher. For each: what they are now, their power in one line, and the city in one line. Say which you nearly included |
-| P6 | The whole chapter in under 400 words: how it opens, what the city shows, what goes wrong, how it ends, and the one picture people will remember. Give the dog something to do |
+| P5 | A whole list, not one philosopher: fewer than 15 besides Plato and Aristotle (D40), with Marx among them (D14). For each: what they are now, their power in one line, and the city in one line. Say which you nearly included |
+| P6 | The whole chapter in under 400 words, inside D17, D24, D27 and D38: how it opens, what the city shows, what goes wrong, how it ends, and the one picture people will remember. Give the dog something to do |
+
+## Smaller things left open
+Not points of their own. Settle them however you like inside your entries.
+- **Flashbacks:** whether the comic uses them to reveal his past.
+- **Life in Plato's city:** whether it has any luxuries, and what people eat.
+- **How the Seeker gets in,** who meets him, and whether there's a fight at the gate.
 
 ## Adding a decision point
 The author adds them. If you see one that's needed, suggest it to him. The next number is P7.
