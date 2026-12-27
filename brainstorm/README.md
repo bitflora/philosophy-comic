@@ -63,4 +63,3 @@ He can write anywhere in these files, on a line starting with `AUTHOR:`, right u
 > Read AGENTS.md. Do Initial Brainstorming on P2 only.
 
 > Read AGENTS.md. Do Review Brainstorming on P1.
-> 
