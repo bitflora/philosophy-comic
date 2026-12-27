@@ -69,5 +69,78 @@ Prompt: Full-body manga-style character illustration on a clean warm-parchment b
 Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
 Prompt: Full-body dramatic manga-style monster illustration on a clean warm-parchment background. An eerie, towering combat transformation of a compact black-and-tan street terrier: silhouette stretched unnaturally tall and thin like torn ink on parchment, limbs lengthened into jagged scythe-like obsidian shadows, sharp angular snout with glowing pale slit eyes, and a chest opened into a silent, bottomless geometric triangular void pulling wisps of shattered light and ink inward. Serious seinen manga action linework, stark high-contrast black ink with obsidian shadow and faint parchment streaks, no text, no speech bubbles.
 
-## My favourite (Part A)
-`Gemini-P2-1` (Lysis) — a gaunt sighthound fits an ancient-Greek-rooted wanderer cleanly, and the sudden burst into a bronze-armored three-headed chimera nails the "rule of cool" manga scale jump (D32) while the blindness/exhaustion cost forces real quiet scenes between fights.
+## Part B: different from what's here
+**Read for this:** `Instinct/initial/P2-dog.md`, `Instinct/review/P2-dog.md`, `MuseSpark1.3/initial/P2-dog.md`, `MuseSpark1.3/review/P2-dog.md`, `Opus5.6-b/initial/P2-dog.md`, and `Opus5.6-b/review/P2-dog.md`. (Opus5.6 has no P2 entry.) Every Part B idea below keeps a bobbed stump tail in both forms.
+
+### Gemini-P2-4: Kynikos
+
+**Differs from:** Every noble/elegant hound (`Instinct-P2-2`, `MuseSpark1.3-P2-3`, `Opus5.6-b-P2-R1`) and every fame, rumour, or reputation engine (`Instinct-P2-1`, `Instinct-P2-R1`, `MuseSpark1.3-P2-1`, `MuseSpark1.3-P2-R1`, `Opus5.6-b-P2-1`, `Opus5.6-b-P2-R1`). Instead of prestige or gossip, she embodies shameless, stripped-down Cynic honesty—despising comfort, titles, and city walls alike.
+
+**Name and why:** *Kynikos* (Greek *κυνικός*, "dog-like," root of *Cynic*†), the insult Diogenes turned into a badge of honor.
+
+**In one sentence:** A sleek, sun-bleached pariah hound with a short bobbed stump, tattered scarred ears, dust-coated paws, and a cracked clay water bowl slung on a hemp cord around her neck.
+
+**Combat transformation:** *The Iron Lantern-Barrel.* She snaps into a colossal, rolling skeletal bronze-hooped barrel ribcage of jagged bone-like ribs and cracked timber staves; her head and bobbed rump peer out from the spinning cage while a blinding pale-white sun-lamp blazes inside the ribs, casting stark shadows behind every hypocrite in the street.
+
+**What sets it off:** Someone offering the Seeker a luxury, a title, or a throne—or refusing to step out of the sun.
+
+**What it costs:** She destroys *his* shelter, supplies, and money along with the enemy's. After every fight he is poorer and has nowhere to sleep.
+
+![Gemini-P2-4](images/P2-4.jpg)
+Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
+Prompt: Full-body manga-style character illustration on a clean warm-parchment background. A sleek, sun-bleached female pariah hound dog standing alert in three-quarter profile, smooth tucked female underbelly, short bobbed stump tail with NO long tail, tattered scarred ears, dust-coated paws, sharp calm eyes, wearing a hemp cord collar with a single small cracked clay water bowl hanging against her chest. Crisp black ink linework, muted sand, clay, and sepia cel shading, serious seinen manga tone, no text, no speech bubbles.
+
+![Gemini-P2-4 combat](images/P2-4-combat.jpg)
+Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
+Prompt: Full-body dramatic manga-style monster illustration on a clean warm-parchment background. A wild combat transformation of a sun-bleached pariah hound inside a colossal rolling skeletal bronze-hooped barrel ribcage made of jagged bone-like ribs and cracked timber staves. Her lean head and bobbed rump peer fiercely out from the spinning cage while a blinding pale-white sun-lamp blazes inside the ribs, casting stark ink rays outward. Dynamic serious seinen manga action linework, high-contrast black ink with bronze, clay, and blinding white washes, no text, no speech bubbles.
+
+---
+
+### Gemini-P2-5: Elenchus
+
+**Differs from:** Every solid-body brawler (`Gemini-P2-1`, `Gemini-P2-2`, `MuseSpark1.3-P2-2`, `Opus5.6-b-P2-4`) and every attack-tail weapon (`Opus5.6-b-P2-1`, `Opus5.6-b-P2-R1`, `Instinct-P2-1`). Rather than growing colossal or swinging a tail, she fractures into a geometric mirror-shard pack that turns an opponent's own attack back at a contradictory angle.
+
+**Name and why:** *Elenchus* (Greek *ἔλεγχος*, "refutation" or "cross-examination"†), Socrates' method of testing a claim until it breaks under its own weight.
+
+**In one sentence:** An elegant, lean silver-white Saluki-like sighthound with a neat bobbed stump, dark kohl-like markings around pale mirror-reflective eyes, silky feathered ears, and three thin tarnished-brass rings drifting above her shoulders.
+
+**Combat transformation:** *The Shattered Prism Pack.* She fractures into dozens of sharp floating triangular and diamond panes of mirror-glass suspended in midair in the silhouette of a leaping hound—her stump still bobbed—encircled by cracked brass rings, each pane reflecting the enemy's strike back at a slightly wrong angle so they fight and wound their own image.
+
+**What sets it off:** An enemy making a confident boast or absolute decree right before striking.
+
+**What it costs:** She mirrors the Seeker's own contradictions too. If he relies on a lie or cheap feint while she is shattered, one shard turns inward and cuts him instead.
+
+![Gemini-P2-5](images/P2-5.jpg)
+Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
+Prompt: Full-body manga-style character illustration on a clean warm-parchment background. An elegant, lean female silver-white Saluki-like sighthound standing gracefully in three-quarter profile, smooth tucked female underbelly, neat bobbed stump tail with NO long tail, dark kohl-like markings around pale mirror-reflective eyes, silky feathered ears, with three thin floating tarnished-brass rings drifting silently above her shoulders. Crisp black ink linework, cool silver, slate, and warm brass accents, serious seinen manga tone, no text, no speech bubbles.
+
+![Gemini-P2-5 combat](images/P2-5-combat.jpg)
+Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
+Prompt: Full-body dramatic manga-style illustration on a clean warm-parchment background. An extraordinary combat transformation of an elegant silver-white sighthound fractured into dozens of sharp floating triangular and diamond panes of mirror-glass suspended in midair, still forming the agile silhouette of a leaping hound with a bobbed stump tail. Each floating mirror shard catches stark white light, razor edges gleaming, encircled by spinning cracked brass rings. Serious seinen manga action linework, high-contrast ink with silver, glass, and pale-gold flashes, no text, no speech bubbles.
+
+---
+
+### Gemini-P2-6: Phobos
+
+**Differs from:** Every flesh, metal, stone, pottery, shadow, or plant hound (`MuseSpark1.3-P2-2`, `MuseSpark1.3-P2-3`, `MuseSpark1.3-P2-5`, `MuseSpark1.3-P2-6`, `Opus5.6-b-P2-3`, `Gemini-P2-1`, `Gemini-P2-2`). She is light, flat, and architectural—layered white prayer-paper and black calligraphy ink with a crimson cord—bringing a silent, uncanny origami-exorcism visual language completely distinct from Greco-Roman statues or biological monsters.
+
+**Name and why:** *Phobos* (Greek *φόβος*, "fear" or "flight/rout"†), fitting cities held together by keeping their citizens afraid of the wrong things.
+
+**In one sentence:** A graceful, whip-thin ivory sighthound with a clean bobbed stump whose coat looks like layered, crisp calligraphy-inked rice paper drifting softly at the edges, wearing a knotted crimson cord around her throat.
+
+**Combat transformation:** *The Folding Origami Leviathan.* Her bobbed stump stays tucked as her body unfolds along sharp geometric creases into a towering, razor-edged winged hound of white prayer-paper and sweeping black ink brushwork—silent as falling ash—whose massive paper-ribbon flanks billow like angelic wings or snap shut like blades.
+
+**What sets it off:** The moment an entire street goes dead silent with dread.
+
+**What it costs:** Every fold tears her edges slightly; after a major fight the Seeker has to sit quietly by a fire and mend her coat strip by strip with paste and ink before she can walk straight again.
+
+![Gemini-P2-6](images/P2-6.jpg)
+Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
+Prompt: Full-body manga-style character illustration on a clean warm-parchment background. A graceful, whip-thin female ivory sighthound standing still in three-quarter profile, smooth tucked female underbelly, clean bobbed stump tail with NO long tail. Her coat looks like layered, crisp off-white rice paper edged with delicate black calligraphy ink strokes drifting softly at the fringes, calm dark eyes, wearing a knotted crimson cord around her throat. Crisp black ink linework, muted ivory, charcoal, and crimson accent, serious seinen manga tone, no text, no speech bubbles.
+
+![Gemini-P2-6 combat](images/P2-6-combat.jpg)
+Model: Gemini image generation (`image_gen:generate_image`, 1:1, 1024×1024, compressed to JPEG q=85).
+Prompt: Full-body dramatic manga-style monster illustration on a clean warm-parchment background. A colossal, razor-edged combat transformation of a white paper sighthound unfolded along crisp geometric origami creases: towering winged hound built entirely of layered white prayer-paper and sweeping black ink calligraphy brushwork, bobbed stump tail tucked tight, two massive paper-ribbon flanks billowing like angelic wings edged like blades, crimson cord streaming from its throat, glowing dark slit eyes. Serious seinen manga action linework, stark black ink, ivory paper, and crimson accents, no text, no speech bubbles.
+
+## My favourite
+`Gemini-P2-5` (Elenchus) for the sheer originality of the mirror-shard silhouette and brass rings—plus the built-in D39 tension that she turns inward on the Seeker's own lies. If the series keeps the Pheme direction the author liked in `Opus5.6-b-P2-R1`, `Gemini-P2-6` (Phobos)'s crisp paper-and-ink wing silhouette could lend a memorable texture to the "angelic" side.
