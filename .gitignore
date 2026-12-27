@@ -13,6 +13,9 @@
 !brainstorm/*/initial/images/*.jpg
 !brainstorm/*/review/images/*.jpg
 
+# Lettered pages, proofs and books, rebuilt by page.py
+brainstorm/*/comic/chapters/*/pages/out/
+
 # Logs written by image runs
 log.jsonl
 
