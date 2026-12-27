@@ -135,6 +135,7 @@ dialog::backdrop { background: rgb(10 10 16 / .6); }
 .prose .author { border-left: 4px solid var(--purple); background: var(--purple-wash); padding: .5rem .8rem; }
 .prose .author::before { content: "You said: "; font-weight: 600; color: var(--purple); }
 .prose img { max-width: 100%; }
+.prose .rest { margin-top: 2rem; border-top: 1px solid var(--line); }
 .note { font-size: .85rem; color: var(--quiet); }
 .note summary { cursor: pointer; }
 .doc { margin: 1.5rem auto; background: var(--panel); border: 2px solid var(--frame); max-width: 58rem; }

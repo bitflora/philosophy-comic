@@ -9,7 +9,7 @@ import urllib.request
 from pathlib import Path
 
 import desk
-from ideas import Ideas
+from ideas import Ideas, covered
 from records import Problem, Records
 
 OPEN = '''# Decision points
@@ -63,16 +63,28 @@ BOB = '''# P2
 Both are good.
 '''
 BOB_REVIEW = '''# P2
+**By:** Bob. **Review Brainstorming.**
+
+## What the author has said
+AUTHOR: "Smaller."
+
+I take: small.
+
 ## Comments on the others
 | Item | What works | What doesn't |
 |---|---|---|
 | Ann-P2-1 | Big | Loud |
+| Ann-P2-2/3 | Small | |
+| Ann | No cats | |
 
 ## My new attempt: Bob-P2-R1, the new dog
 A new dog.
 
 ## Second attempt, at the author's request: Bob-P2-R2 — Wrestler dog
 A masked dog.
+
+## What I've dropped
+Spot, who *bites*.
 '''
 ANN_REFINED = '''# P2
 ## Ann-P2-F1: Rex with spots
@@ -147,7 +159,29 @@ class TestIdeas(Base):
         self.assertNotIn('masked', self.ideas.items['Bob-P2-R1']['html'])
 
     def test_comment_on_the_whole_point(self):
-        self.assertEqual([c['text'] for c in self.ideas.comments], ['"More dogs."'])
+        self.assertEqual([c['text'] for c in self.ideas.comments], ['"More dogs."', '"Smaller."'])
+
+    def test_what_no_idea_shows(self):
+        rest = self.ideas.rest['brainstorm/Bob/review/P2-dog.md']
+        self.assertEqual([part['name'] for part in rest],
+                         ['What the author has said', 'Comments on the others', "What I've dropped"])
+        self.assertEqual(rest[0]['html'], '<p>I take: small.</p>')        # his own words are shown on the point
+        self.assertIn('No cats', rest[1]['html'])
+        self.assertNotIn('Loud', rest[1]['html'])                         # that one is under Ann-P2-1
+        self.assertIn('<em>bites</em>', rest[2]['html'])
+        self.assertNotIn('brainstorm/Ann/initial/P2-dog.md', self.ideas.rest)
+        self.assertNotIn('brainstorm/Bob/initial/P2-dog.md', self.ideas.rest)
+
+    def test_comment_on_several_ideas(self):
+        for tag, shared in (('Ann-P2-1', None), ('Ann-P2-2', 'Ann-P2-2/3'), ('Ann-P2-3', 'Ann-P2-2/3')):
+            self.assertEqual([r['shared'] for r in self.ideas.items[tag]['reviews']], [shared])
+        self.assertEqual(self.ideas.items['Ann-P2-4']['reviews'], [])
+        for text, numbers in {
+            'A-P1-2': '2', 'A-P1-2 to 5': '2 3 4 5', 'A-P1-2 to P1-4': '2 3 4', 'A-P1-2` to `P1-4`': '2 3 4',
+            'A-P1-2, 3 and 5': '2 3 5', 'A-P1-6 / P1-12 Nobody': '6 12', 'A-P1-1 Dandy / P1-3 Eagle': '1 3',
+            'A-P1-R1 and R2': 'R1 R2', 'A-P1-1, the wrong number': '1', 'A-P1-1 Rex and 3 pups': '1',
+        }.items():
+            self.assertEqual(sorted(covered(text)), sorted(f'A-P1-{n}' for n in numbers.split()), text)
 
     def test_warnings(self):
         self.assertEqual([w for w in self.ideas.warnings if 'has no name' not in w[1]], [])

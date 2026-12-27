@@ -36,7 +36,7 @@ def state(records, ideas):
     for p in points:
         p['ideas'] = ideas.for_point(p['id'])
         p['comments'] = [c for c in ideas.comments if c['point'] == p['id']]
-    return dict(points=points, votes=records.votes(), decisions=records.decisions(),
+    return dict(points=points, rest=ideas.rest, votes=records.votes(), decisions=records.decisions(),
                 next=f'D{records.next_number()}', uncommitted=records.uncommitted(),
                 warnings=[f'{who}: {text}' for who, text in ideas.warnings])
 

@@ -13,6 +13,8 @@ import md
 STAGES = ('initial', 'review', 'refinement')
 NUMBER = r'[RF]?\d+'
 ANY_TAG = re.compile(rf'(?<![\w.-])([A-Za-z][\w.-]*?)-(P\d+)-({NUMBER})(?![\w-])')
+MORE_TAGS = re.compile(rf'(\bto\b|\band\b|[–/,&])\s*`?(?:(?:([A-Za-z][\w.-]*?)-)?(P\d+)-)?({NUMBER})(?![\w-])')
+BYLINE = re.compile(r'\*\*By:\*\* \S+ \*\*[^*]+\*\*(?: \[What one item contains\]\([^)]*\))?')
 
 
 def natural(text):
@@ -26,6 +28,7 @@ class Ideas:
         self.root = Path(root)
         self.items = {}        # tag -> idea
         self.comments = []     # the author's AUTHOR: lines that aren't under one idea
+        self.rest = {}         # file -> its sections that no idea shows: [{name, html}]
         self.warnings = []     # (contributor, text)
         reviews = []
         sheets = self.root / 'review-desk' / 'sheets.json'
@@ -35,10 +38,10 @@ class Ideas:
                 for stage in STAGES:
                     for path in sorted((folder / stage).glob('P*.md')):
                         self._read(path, folder.name, stage, reviews)
-        for tag, review in reviews:
+        for tag, sure, review in reviews:
             if tag in self.items:
                 self.items[tag]['reviews'].append(review)
-            else:
+            elif sure:
                 self._warn(review['by'], f"{review['file']}: comments on {tag}, which doesn't exist")
 
     def _warn(self, who, text):
@@ -61,34 +64,52 @@ class Ideas:
                 self._add(tag, name, lines, folder, context, own)
             if tags:
                 continue
+            left = dict(enumerate(lines))     # the lines that nothing else on the page shows
             for i, line in enumerate(lines):
                 if m := md.AUTHOR.match(line):
                     self.comments.append(dict(context, text=m.group(1)))
+                    left.pop(i, None)
                 if not md.is_table(lines, i):
                     continue
                 head = md.cells(line)
                 end = i + 2
                 while end < len(lines) and lines[end].lstrip().startswith('|'):
                     end += 1
-                rows = [md.cells(row) for row in lines[i + 2:end]]
-                pictures = [p for p in lines[:i] if md.IMAGE.search(p)][-1:]
-                notes = [p for p in lines[end:] if not md.IMAGE.search(p) and not md.AUTHOR.match(p)]
-                for row in rows:
+                above = [n for n in range(i) if md.IMAGE.search(lines[n])][-1:]
+                below = [n for n in range(end, len(lines))
+                         if not md.IMAGE.search(lines[n]) and not md.AUTHOR.match(lines[n])]
+                pictures, notes = [lines[n] for n in above], [lines[n] for n in below]
+                for at in range(i + 2, end):
+                    row = md.cells(lines[at])
                     first = row[0].strip('*` ')
                     if own.fullmatch(first):
+                        for n in (at, *above, *below):
+                            left.pop(n, None)
                         if first not in self.items:
                             title = re.sub(r'^\d+\s+', '', md.plain(row[1])) if len(row) > 2 else ''
                             look = '. '.join(c.rstrip('.') for c in row[2 if len(row) > 2 else 1:] if c)
                             self._add(first, title, pictures + ['', look, ''] + notes, folder, context, own)
                     elif m := ANY_TAG.match(first):
                         found_comments = True
+                        left.pop(at, None)
                         said = [dict(head=h, html=md.inline(c, folder)) for h, c in zip(head[1:], row[1:]) if c]
-                        reviews.append((m.group(0), dict(by=who, stage=stage, file=file, said=said)))
+                        about = covered(first)
+                        shared = md.plain(row[0]) if len(about) > 1 else None
+                        for tag, sure in about.items():
+                            reviews.append((tag, sure, dict(by=who, stage=stage, file=file, shared=shared, said=said)))
+                if not any(n in left for n in range(i + 2, end)):
+                    left.pop(i, None)
+                    left.pop(i + 1, None)
             if re.search(r'\bmy favourite\b', name, re.I):
                 text = ' '.join(lines).strip()
                 m = own.match(text.lstrip('*` '))
                 if m and m.group(0) in self.items:
                     self.items[m.group(0)]['favourite'] = md.inline(text, folder)
+                    left = {}
+            text = [p for _, p in sorted(left.items()) if not BYLINE.fullmatch(p.strip()) and p.strip() != '---']
+            if any(p.strip() for p in text):
+                title = 'From the top of the file' if re.match(rf'{point}\b', name) or not name else md.plain(name)
+                self.rest.setdefault(file, []).append(dict(name=title, html=md.render(text, folder, pictures=True)))
 
         if len(self.items) == before and not found_comments:
             self._warn(who, f'{file}: no ideas found. Start each one with a heading like "### {who}-{point}-1: a short name"')
@@ -162,6 +183,27 @@ def heading_tags(title, own):
     stem = tag[:-len(m.group(2))]
     tags = [tag] + ([stem + n for n in re.findall(NUMBER, more.group(1))] if more else [])
     return tags, (rest[more.end():] if more else rest).strip(' ,:.`*—–')
+
+
+def covered(text):
+    """The tags that a comment is about, and whether each one is named: 'X-P6-2/3/4', 'X-P1-1 to 6', 'X-P1-6 / P1-12 Nobody'.
+
+    A number without its point only counts right after another tag, so that a number in a name isn't taken for one.
+    The ones in the middle of a range aren't named, so it's no mistake if one of them doesn't exist.
+    """
+    m = ANY_TAG.match(text)
+    who, point, number = m.groups()
+    tags, end = {m.group(0): True}, m.end()
+    for m in MORE_TAGS.finditer(text, end):
+        word, other, its_point, last = m.groups()
+        if not its_point and text[end:m.start()].strip('` '):
+            continue
+        same = (other or who, its_point or point) == (who, point)
+        if word in ('to', '–') and same and number.isdigit() and last.isdigit():
+            tags.update({f'{who}-{point}-{n}': False for n in range(int(number) + 1, int(last))})
+        who, point, number, end = other or who, its_point or point, last, m.end()
+        tags[f'{who}-{point}-{number}'] = True
+    return tags
 
 
 def summary(lines):

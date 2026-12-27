@@ -269,8 +269,10 @@ function read(idea) {
         el('div', { className: 'prose-body', html: idea.html }),
         idea.favourite ? el('div', {}, el('h3', {}, `★ ${idea.contributor}'s favourite`), el('p', { html: idea.favourite })) : null,
         idea.reviews.length ? el('div', {}, el('h3', {}, 'What the other agents say'), idea.reviews.map(r =>
-          el('div', {}, el('p', {}, el('strong', {}, r.by)),
+          el('div', {}, el('p', {}, el('strong', {}, r.by), r.shared ? ` on ${r.shared}, together` : ''),
             el('ul', {}, r.said.map(s => el('li', {}, el('em', {}, s.head + ': '), el('span', { html: s.html }))))))) : null,
+        S.rest[idea.file] ? el('section', { className: 'rest' }, el('h3', {}, `Also in ${idea.contributor}'s file`),
+          S.rest[idea.file].map(part => el('div', {}, el('h4', {}, part.name), el('div', { className: 'prose-body', html: part.html })))) : null,
         el('p', {}, el('a', { href: '/doc/' + idea.file, target: '_blank' }, `Open ${idea.contributor}'s whole file`)))),
     el('footer', {},
       voteButtons(idea.tag),

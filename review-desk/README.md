@@ -34,7 +34,7 @@ It opens at http://localhost:8765/, on this computer only. It needs Python and n
 | [`decisions/OPEN.md`](../decisions/OPEN.md) | The stage of each point |
 | [`decisions/DECIDED.md`](../decisions/DECIDED.md) | The decisions, under "The decision points" |
 
-The ideas stay in [`brainstorm/`](../brainstorm/README.md). The desk only reads them.
+The ideas stay in [`brainstorm/`](../brainstorm/README.md). The desk only reads them. Whatever a file says outside its ideas, such as what its contributor dropped and why, is in the reader under each of its ideas, at the bottom.
 
 ## For agents
 Use these only to write down what the author has just told you, in his exact words. Then commit the files that the command names.
