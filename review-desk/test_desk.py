@@ -281,7 +281,22 @@ class TestServer(Base):
         self.assertEqual(self.ask('/api/vote', vote, Origin='https://example.com')[0], 403)
         self.assertEqual(self.ask('/api/vote', vote, Content_Type='text/plain')[0], 403)
         self.assertEqual(self.ask('/api/state', Host='example.com')[0], 403)
+        port = self.server.server_address[1]
+        self.assertEqual(self.ask('/api/state', Host=f'192.168.7.7:{port}')[0], 403)      # not the address it came in on
         self.assertEqual(self.records.votes(), {})
+
+    def test_from_another_device(self):
+        there = desk.network_address()
+        if not there:
+            self.skipTest('no network')
+        server = desk.Server((there, 0), self.server.RequestHandlerClass)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        self.address = f'http://{there}:{server.server_address[1]}'
+        vote = dict(key='Ann-P2-1', vote='up')
+        self.assertEqual(self.ask('/api/vote', vote, Origin='https://example.com')[0], 403)
+        self.assertEqual(self.ask('/api/vote', vote, Origin=self.address)[0], 200)
 
     def test_serves_only_what_it_should(self):
         self.assertEqual(self.ask('/img/brainstorm/Ann/initial/images/P2-1.jpg')[0], 200)

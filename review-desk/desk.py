@@ -1,6 +1,7 @@
 """The review desk: one page where the author votes on every idea and makes the final decisions.
 
   python review-desk/desk.py                              open the desk in a browser
+  python review-desk/desk.py --network                    the same, and let other devices on the network use it
   python review-desk/desk.py check [contributor]          are my ideas readable by the desk?
   python review-desk/desk.py vote TAG up|down|none ["his words"]
   python review-desk/desk.py stage P2 refinement
@@ -13,6 +14,7 @@ import argparse
 import html
 import json
 import mimetypes
+import socket
 import sys
 import threading
 import webbrowser
@@ -86,9 +88,13 @@ class Handler(BaseHTTPRequestHandler):
         self.reply(json.dumps(dict(problem=text)), status=status)
 
     def local(self):
-        """Only this computer's own page may use the desk, not another site that is open in the browser."""
+        """Only the desk's own page may use it, not another site that is open in the browser.
+
+        The desk is known by the address that the request came in on, and by this computer's name.
+        """
         port = self.server.server_address[1]
-        hosts = (f'localhost:{port}', f'127.0.0.1:{port}')
+        name = socket.gethostname().lower()
+        hosts = [f'{h}:{port}' for h in ('localhost', '127.0.0.1', self.connection.getsockname()[0], name, name + '.local')]
         origin = self.headers.get('Origin')
         return self.headers.get('Host') in hosts and (not origin or origin in [f'http://{h}' for h in hosts])
 
@@ -150,16 +156,31 @@ class Server(ThreadingHTTPServer):
     allow_reuse_address = sys.platform != 'win32'
 
 
-def serve(port, browser):
+def network_address():
+    """This computer's address on its network. Nothing is sent: it only asks which way out it would take."""
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        try:
+            s.connect(('192.0.2.1', 9))
+            return s.getsockname()[0]
+        except OSError:
+            return None
+
+
+def serve(port, browser, network=False):
     address = f'http://localhost:{port}/'
     try:
-        server = Server(('127.0.0.1', port), Handler)
+        server = Server(('0.0.0.0' if network else '127.0.0.1', port), Handler)
     except OSError:
         print(f'Port {port} is in use, probably by a desk that is already open: {address}')
         if browser:
             webbrowser.open(address)
         return
-    print(f'The review desk is at {address}\nClose this window, or press Ctrl+C, to stop it.', flush=True)
+    print(f'The review desk is at {address}')
+    if network:
+        there = network_address()
+        print(f'On other devices: http://{there}:{port}/' if there else "This computer isn't on a network.")
+        print('It has no password: anyone on this network can read it, vote and decide.')
+    print('Close this window, or press Ctrl+C, to stop it.', flush=True)
     if browser:
         webbrowser.open(address)
     try:
@@ -190,6 +211,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--port', type=int, default=8765)
     parser.add_argument('--no-browser', action='store_true', help="don't open a browser")
+    parser.add_argument('--network', action='store_true', help='let other devices on the network use the desk')
     commands = parser.add_subparsers(dest='command')
     c = commands.add_parser('check')
     c.add_argument('contributor', nargs='?')
@@ -209,7 +231,7 @@ def main():
     records = Records(ROOT)
     try:
         if args.command is None:
-            return serve(args.port, not args.no_browser)
+            return serve(args.port, not args.no_browser, args.network)
         if args.command == 'check':
             return check(args.contributor)
         if args.command == 'vote':

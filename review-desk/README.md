@@ -10,6 +10,14 @@ python review-desk/desk.py
 
 It opens at http://localhost:8765/, on this computer only. It needs Python and nothing else.
 
+**To use it from a phone or another computer** on the same network, run this. It prints the address to open there:
+
+```
+.\review-desk.cmd --network
+```
+
+There is no password, so anyone on the network can read, vote and decide while it runs. Use it only on a network you trust.
+
 ## What you can do there
 | | |
 |---|---|
