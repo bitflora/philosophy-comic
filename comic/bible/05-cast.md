@@ -15,8 +15,8 @@ Neat, ringed, tireless, four brass arms. The Seeker's guide in ch1 and his enemy
 
 ## People who stayed at Kallipolis
 Use them when the story goes back there.
-- **The Captain.** Forty, scarred, the best fighter in the city. She beat the Seeker to the truth about himself ("Why did you look at *them?*"), and she took the city for one morning and regrets it.
-- **The old woman from behind the door.** Twisted back, no patience, practical. She ran a hidden village of forty people for thirty years, and she's better at governing than anyone in the book.
+- **The Captain.** Forty, scarred, the best fighter in the city. A man. He lost to the Seeker in the yard and saw something about him ("Why did you look at *them?*"). He took the city for one morning and regrets it.
+- **The old woman from behind the door.** Twisted back, no patience, practical. She ran a hidden village of forty people for thirty years.
 - **Daos,** a hauler, fifty, wiry, with a broken nose. He gave the Seeker half his bread. His foot was crushed on the ramp, he was put behind the door for it, and the Seeker broke the wall to pay him back. Bad foot for life. He thinks that justice is paying what you owe.
 - **The hauler,** broad and grey-haired, third on the rope, next to Daos. She asked Aristotle what a library was, and he told somebody else. She was the first to see that the discs all have the same nick.
 - **The big guard,** about nineteen, with a ring of toothmarks on his arm. He's rather proud of it now.

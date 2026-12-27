@@ -35,6 +35,11 @@
 - Older teen and up (G9).
 
 ## Taking sides
+**The author's decision (26 Dec 2026):** "Each philosopher's cities must be judged on their own terms or by me." So:
+- **An agent doesn't add verdicts.** The stances, and "The comic's verdict" in each ruler's file, are drafts until the author confirms them. Don't add to them, and don't slip one in through a picture, a prop or a wise bystander.
+- **On its own terms** means by what the philosopher said the city was for, and by the objections made by people of his own world. In ch1 Plato argues for training women with the dogs, and Aristotle answers him about the household. Nobody from our time joins in.
+- **No characters put in to correct the ruler or the Seeker by example,** such as a woman who outfights trained soldiers to make a point.
+
 The comic has opinions. It does not do "both had a point" unless that is really the verdict. Every ruler gets a **stance**:
 
 | Stance | Meaning |

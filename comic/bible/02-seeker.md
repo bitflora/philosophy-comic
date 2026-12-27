@@ -18,15 +18,15 @@ People who know him say "him", or "you". Plato and Aristotle know him from ch1, 
 |---|---|
 | Slaves. He owned plenty, and he's kind to them as you're kind to a good servant | A debt. He's eaten the man's bread, so they're guest and host |
 | Rank by birth. A mason's boy who rises astonishes him | A wounded man left behind |
-| Women at home. A woman who commands is a joke until she hits him | Courage, in anybody at all. He honours it at once |
+| Women at home. Plato's training them as guardians astonishes him | Courage, in anybody at all. He honours it at once |
 | Unwanted babies left on a hillside | A promise, an oath, a name, a grave |
 | Lying to a crowd for its own good. He admires it when it's well done | Being asked something by a person he'd looked straight past |
 
-- **The reader should be ahead of him.** Put the wrong thing in the picture, let him walk past it, and don't have anybody remark on it.
-- **The objection belongs to the person it was done to** (`06`, rule 4), or to nobody. If a line of his would fit in a modern newspaper, cut it or give it to them.
+- **Show each city plainly.** Draw what its rules do, for good and ill, let him take it as he would, and leave the judging to the reader and the author. Don't rig a picture to score a point off the ruler (`06`).
+- **If a line of his would fit in a modern newspaper, cut it.** Don't hand it to somebody else either. A citizen who objects does it as a person of that city, for reasons of their own.
 - **He changes slowly, by particular people, and he can't explain it.** At the end of ch1 he knows that the door was wrong, and he doesn't know why.
-- **Our guess (G13):** he starts to see slavery in ch8, when Doule 44 asks how many he owned, and in ch9. Until then he doesn't question it.
-- The "not that" lines planned for ch3, ch7 and ch10 were written before this rule. Check who should say them before you script those.
+- **Whether he ever comes to question slavery is open** (G13). It's the author's to decide. Don't steer him toward it.
+- The "not that" lines in the volume outlines were written before this rule. Check each one before you script it, ch3, ch7, ch8, ch9 and ch10 above all.
 
 ## Two men in one scarf
 **The author's decision:** he starts out fairly plain-looking and humble. His cockiness can come out in a fight.

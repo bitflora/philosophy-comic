@@ -31,6 +31,7 @@ A crowd voted to kill the best man he ever knew. If the good can be known at all
 - He has his own best city fall. Whatever has a beginning has an end, says Book VIII (546), and it goes down through four worse kinds of rule.†
 - The Republic proposes telling citizens a founding falsehood, the myth of the metals, so that they accept their class.
 - It also arranges breeding among the guardians by lots that are secretly rigged, so that the unlucky blame chance, and has some of the newborn put away in a "mysterious, unknown place" (Book V, Jowett).
+- Women share the guardians' work, as female dogs hunt and keep watch with the males. "The only difference between them is that the males are stronger" (Book V, Jowett).
 - Mothers are brought in to nurse, with the greatest care taken that none recognises her own child (Book V).
 - A workman who can't work has no use for a long cure, and the city's doctors will leave to die those "diseased in their bodies" (Book III, about 406 to 410).
 - The best-ordered city is the one where people say "mine" and "not mine" of the same things (Book V).
@@ -55,7 +56,7 @@ He does not take a side, and he does not fight for one. If anybody forces him, h
 - **Clause:** open.
 
 ## Supporting cast (INVENTED unless named above)
-The Captain of the Guardians, a scarred woman of forty. Daos, the hauler who gives his bread away. The Woman with the folded ear, and her child. The girl who found out why the solid has twenty sides. The old woman behind the door. (All from the chapter 1 script.)
+The Captain of the Guardians, a scarred man of forty. Daos, the hauler who gives his bread away. The Woman with the folded ear, and her child. The girl who found out why the solid has twenty sides. The old woman behind the door. (All from the chapter 1 script.)
 
 ## Sample lines (INVENTED)
 "I looked for a true thing that would make people content to stay where they are put. I could not find one."

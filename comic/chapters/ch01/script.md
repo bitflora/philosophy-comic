@@ -4,7 +4,7 @@
 
 **Who he is.** He's called the Seeker. The reader isn't told who he was, and nothing in the chapter says anything about his past life except that Plato and Aristotle know him the moment they've seen what he did to the guard, and don't much trust him. Agents: see `../../bible/02-seeker.md`.
 
-**He isn't us.** He's a well-born man of the ancient world, humbled but not modern. Slaves, ranks, women kept at home and babies left on a hillside are all ordinary to him. He objects to none of it on this tour. He admires the lie, he appreciates the rigged lots, and he steps aside politely for the basket. **The pictures see more than he does.** What moves him in the end is something his own world held sacred: he has eaten a man's bread, and the man is gone.
+**He isn't us.** He's a well-born man of the ancient world, humbled but not modern. Slaves, ranks, women kept at home and babies left on a hillside are all ordinary to him. He objects to none of it on this tour. He admires the lie, he appreciates the rigged lots, and he steps aside politely for the basket. The pictures show it plainly and don't argue with it. What moves him in the end is something his own world held sacred: he has eaten a man's bread, and the man is gone.
 
 **The spine.** One day in the city, from dawn to dawn, run by a bell. DAOS, a hauler, gives him half his bread (p. 12). Everybody here has the same bread, so nobody ever gives anyone any. Everything that happens afterwards comes out of that gift.
 
@@ -312,50 +312,48 @@ PLATO: Come. You haven't seen the yard.
 
 ## PAGE 19 (5 panels)
 
-**01.19.1** Biggest panel. The training yard. Guardians fight in pairs, men and women alike, fast and very good. In the middle the CAPTAIN, a scarred woman of forty, has just thrown a man twice her size.
-SEEKER: Who's the woman?
-PLATO: The Captain.
+**01.19.1** Biggest panel. The training yard. Guardians are drilling, the men in one half and the women in the other, all of them fit and serious. In the middle the CAPTAIN, a scarred man of forty, has just thrown a man twice his size.
+SEEKER: You train the *women?*
 
-**01.19.2** The Seeker, smiling politely, as you'd smile at your host's little joke.
-SEEKER: Whose captain?
-PLATO: Theirs.
+**01.19.2** Plato has been asked this before and likes the question.
+PLATO: Do you leave your she-dogs at home because they have pups? They hunt with the pack. The males are stronger. That's the only difference.
 
-**01.19.3** An old SCOREKEEPER has chalked a stroke on her slate for the throw. With her thumb, as a matter of routine, she's rubbing off the top of it. There's a long row of strokes on the Captain's line, and every one is a little short.
+**01.19.3** Aristotle, crisply. He thinks that this settles it.
+ARISTOTLE: Dogs have no household to run.
 
-**01.19.4** Plato is explaining it with his back to the yard. Behind him the Captain is hauling the big man to his feet by one hand. He's holding his ribs.
-PLATO: She may do everything that a man does. She'll be a little weaker in all of it.
+**01.19.4** The Seeker, between the two of them, is looking from one to the other. He's enjoying himself. Behind him a line of women is going through a spear drill in good order.
 
-**01.19.5** She's heard. She's heard it every day for twenty years. She throws the Seeker a wooden sword.
+**01.19.5** The Captain has seen him, and throws him a wooden sword.
 CAPTAIN: You bit one of mine. Let's see if you can do anything else.
 
 ---
 
 ## PAGE 20 (5 panels)
 
-**01.20.1** He's holding the sword low and loose, and bowing a little, gallant and kindly, the way you would to somebody's daughter.
-SEEKER: I'll be careful.
+**01.20.1** He's caught the sword, and he's holding it as if it were somebody else's.
+SEEKER: I'd rather not. I'm not good company when I fight.
 
-**01.20.2** She hits him across the mouth.
+**01.20.2** The Captain hits him across the mouth.
 
 **01.20.3** Big. The scarf whips loose, purple side out, and he's *there,* all speed and joy, and the whole yard is turning to look.
 SEEKER: *THERE you are!* Don't be kind to me! AGAIN!
 
-**01.20.4** They're flying at each other. She's as good as he is, and she's begun to grin.
+**01.20.4** They're flying at each other. The Captain's as good as he is, and has begun to grin.
 CAPTAIN: Who *taught* you?
 SEEKER: Everyone who ever beat me! There were four!
 
-**01.20.5** From above. He's got her sword and she's on one knee, and he has turned away from her with his arms spread wide to the crowd, drinking it in. This quiet city is roaring.
+**01.20.5** From above. He's got the Captain's sword, and the Captain's on one knee, and he has turned away with his arms spread wide to the crowd, drinking it in. This quiet city is roaring.
 
 ---
 
 ## PAGE 21 (4 panels)
 
-**01.21.1** The Captain, still on her knee, looks up at him. She isn't angry. She's worked something out.
+**01.21.1** The Captain, still on one knee, looks up at him. He isn't angry. He's worked something out.
 CAPTAIN: You'd won. Why did you look at *them?*
 
 **01.21.2** The Seeker, arms still half raised. It's gone in.
 
-**01.21.3** A long crack runs clean across the yard, between his feet and hers. The roaring has stopped. Everyone looks at the ground and then, together, looks away.
+**01.21.3** A long crack runs clean across the yard, between his feet and the Captain's. The roaring has stopped. Everyone looks at the ground and then, together, looks away.
 CAPTAIN: It's nothing. It does that.
 
 **01.21.4** The Seeker has pulled the scarf up over his face. He's crouching, with his whole hand down inside the crack. Behind him Plato is watching, and he knows.
@@ -614,7 +612,7 @@ SFX: TINGTINGTINGTING
 
 **01.35.2** The urn is on its side. The young man, with six tiles in one hand, is holding up the clerk's empty sleeve in the other. The young woman is on her knees among the tiles, reading them one by one.
 
-**01.35.3** The scorekeeper has held out her slate to the Captain. For the first time she's looking up. The Captain's reading twenty years of short strokes.
+**01.35.3** The Captain, with his silver disc in one hand and a blank one in the other. His Guardians have gathered round him, and they're waiting for him to say something.
 
 **01.35.4** At the granary door a big soft STOREKEEPER with a bronze disc has just taken it off. He's looking at the keys in his other hand.
 
@@ -627,7 +625,7 @@ PLATO: Listen to me. Please.
 
 *The panels are wedges of one great circle across both pages, read clockwise from the top. At the hub is Aristotle's brass wheel, spinning by itself. In each wedge the light is later, the ground is lower and the crack is wider.*
 
-**01.36.1** Morning. The Captain and her Guardians have thrown off their masks and taken the steps. The slate is broken at her feet.
+**01.36.1** Morning. The Captain and his Guardians have thrown off their masks and taken the steps.
 CAPTAIN: The philosophers lied. *We'll* keep order.
 
 **01.36.2** Noon. Men with keys stand in the granary door, and there's a queue. On a shelf behind them, for the first time in this city, there are jars of honey with a price on them.
@@ -680,7 +678,7 @@ ARISTOTLE: There. It always comes round to him.
 **01.40.3** Plato, looking up. He isn't angry. He's been here before.
 PLATO: It will hold, for as long as you stay up there.
 
-**01.40.4** The crowd again, from above. One face isn't like the others. The Captain is holding the hands of a hauler and a storekeeper, and she's looking at him exactly as she looked at him from her knee in the yard.
+**01.40.4** The crowd again, from above. One face isn't like the others. The Captain is holding the hands of a hauler and a storekeeper, and he's looking at the Seeker exactly as he looked at him from the ground in the yard.
 
 **01.40.5** The Seeker. The grin's gone.
 SEEKER: He asked me a question once, and I ran away from it.
@@ -816,7 +814,8 @@ PLATO: Ask me when you've seen what they've made. You'll understand it better. A
 
 ## What's true (back matter, one page)
 
-- **The city.** The metals and the lie about them, the rigged marriage lots, children held in common, and women as guardians who are "a little weaker" in everything are all in Plato's *Republic*, books III to V. He meant the shared children and the lots for the guardians only. In the comic they're for everybody.
+- **The city.** The metals and the lie about them, the rigged marriage lots, children held in common, and women trained as guardians are all in Plato's *Republic*, books III to V. He meant the shared children and the lots for the guardians only. In the comic they're for everybody.
+- **The dogs.** Plato argues in *Republic* V that women should share the guardians' work, as female dogs hunt and keep watch with the males, who are only stronger. Aristotle answers that animals have no household to manage (*Politics* II.5).
 - **The nursing mothers.** *Republic* V has them brought in when they're full of milk, with the greatest care taken that none of them recognises her own child.
 - **The basket.** The same passage has some of the newborn put away in a "mysterious, unknown place". Aristotle wanted a law that no deformed child should live (*Politics* VII.16). Leaving unwanted babies out of doors was a known practice in the Greek world, and most writers who mention it aren't shocked.
 - **Daos.** *Republic* III says that a workman who can't do his work has no use for a long cure, and that the city's doctors will leave to die those who are diseased in their bodies.
@@ -832,9 +831,10 @@ PLATO: Ask me when you've seen what they've made. You'll understand it better. A
 
 ## Choices I made
 - **He never speaks for us.** Every place in the last version where he did is gone: "Those are people", "Sorted", "Those are horses", "That isn't just", "You let them think it would last", "Nobody gets put behind the door". He now goes along with all of it, and what he goes along with is in the picture.
+- **The yard is Plato's argument and Aristotle's answer,** both out of their own books, and the picture doesn't take a side. The Captain is a man (the author's note, 26 Dec 2026). The scorekeeper is gone.
 - **He opens the door over a debt, not a principle.** A guest who has eaten a man's bread is bound to him. That was sacred to Greeks, and it's something he'd risk a city for. He expected to find a dead man, or nothing.
 - **What he ends with is a doubt.** He knows that the door was wrong and can't say why, and he knows that he'd have used it. "But not that" is all he's got. The rest of the series is the why.
-- **He stays blind to slavery.** He's kind to Daos as you're kind to a good servant. He doesn't notice the hauler's question. Ch8 and ch9 are where that's called in.
+- **He takes slavery for granted.** He's kind to Daos as you're kind to a good servant, and he doesn't notice the hauler's question. Whether that ever changes is the author's to decide.
 - **The Woman never speaks,** and nobody explains her. Her child is now about two, not ten, so that looking in cradles makes sense.
 - **The mason is gone,** and Daos and the hauler do his part. The musician and the clerk have no lines.
 - **48 pages, up from 32.** The extra ones went to the tunnel, the city, the ramp, the school, the nursery, the evening, the night at the door and the morning after, not to talk.
@@ -850,12 +850,12 @@ The first version was drawn in full (`pages/`). Its words are in `backups/ch01-s
 |---|---|---|
 | 1 to 8 | 1 to 8 | as they are |
 | 16.1, 17.1, 17.2, 17.6 | 12.1, 12.3, 12.4, 12.5 | 16.1 without the two men |
-| 19.5, 20.2 to 20.5, 21.1 to 21.4 | 15.1 to 15.5, 16.1 to 16.4 | as they are |
+| 20.1 to 20.5, 21.1 to 21.4 | 15.1 to 15.5, 16.1 to 16.4 | 20.2, 20.3, 21.2 and 21.4 as they are. The Captain has to be redrawn as a man in the rest |
 | 24.4 | 18.3 | as it is |
 | 26.4, 26.5, 27.1, 27.2 | 20.3, 20.4, 21.3, 21.4 | check the crop |
 | 31.1, 33.1, 34.5 | 22.4, 23.1, 23.5 | as they are |
 | 38.3, 38.4, 39.1 | 25.2, 25.3, 25.4 | 39.1 is much bigger now |
 | 40.2, 40.3, 40.5, 40.6 | 26.3 to 26.6 | as they are |
-| 41.2 to 41.5, 41.8, 41.9 | 27.2 to 27.5, 27.8, 27.9 | as they are |
+| 41.2 to 41.5, 41.8, 41.9 | 27.2 to 27.5, 27.8, 27.9 | redraw the Captain in 41.5 |
 | 42.1, 44.2, 44.3 | 28.1, 30.2, 30.3 | 28.1 still needs its fourteen different pieces |
 | 47.4, 47.5, 48.1 | 31.5, 31.6, 32.1 | as they are |

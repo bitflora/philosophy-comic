@@ -31,6 +31,7 @@ Look before you theorise. A good life is an activity practised over years, not a
 - He names six kinds of government, three good and three spoiled,† and gives a sequence: kings came first, then a commonwealth of equals, then "riches became the path to honor, and so oligarchies naturally grew up", and "these passed into tyrannies and tyrannies into democracies" (Politics, Book III, part XV, Jowett). **He does not say that it goes round in a circle.** That is Polybius, later.†
 - He puts most revolutions down to one cause: "Everywhere inequality is a cause of revolution" (Politics, Book V, part I).
 - He wanted a law that no deformed child should live (Politics, Book VII, part XVI, Jowett).
+- Against Plato on women guardians: animals prove nothing, since they have no household to manage (Politics, Book II, part V, Jowett).
 - Against Plato: where all children are shared, love is as thin as a drop of wine in a lot of water, it's better to be somebody's real cousin than a son of that kind, and where all goods are shared nobody can be generous (Politics, Book II, parts III to V, Jowett).
 - He calls the law "reason unaffected by desire" (Politics, Book III, 16, 1287a; Jowett).
 - He conceded that natural and legal slavery do not always match, and did not draw the conclusion.

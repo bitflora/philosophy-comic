@@ -6,7 +6,7 @@
 **Wow picture:** the city comes open like a flower, each piece already turning into another city (pp. 42-43).
 
 ## How it works
-The Seeker isn't a modern visitor. He finds nearly everything here normal or admirable, and he'd like to stay. The reader sees what he walks past. What finally moves him is a debt to one man, which is a thing his own world held sacred.
+The Seeker isn't a modern visitor. He finds nearly everything here normal or admirable, and he'd like to stay. The pictures show it plainly, with no comment. What finally moves him is a debt to one man, which is a thing his own world held sacred.
 
 ## Beats
 1. **The waste** (1-3): out of the cave and across the dry seabed.
@@ -19,7 +19,7 @@ The Seeker isn't a modern visitor. He finds nearly everything here normal or adm
 | 12-13 | Daos gives him water and half his bread | A good servant | Nobody here gives things. Aristotle doesn't hear the hauler | 28, 30, 44, 46 |
 | 14-15 | The block slips and Daos's foot is crushed | "I'd have used sixty." He lends his pole | The line closes up. The litter isn't hurrying | 28, 29 |
 | 16-18 | The school, and the girl's solid | The finest thing he's ever seen | She's passed over, and he says nothing | 41, 45 |
-| 19-21 | The Captain | A joke, until she hits him | Her strokes are rubbed short | 35, 36, 40 |
+| 19-21 | The yard. Plato and Aristotle dispute about training women, then he fights the Captain | Astonished at the women. Happy in the fight | He wins, and turns to the crowd | 35, 36, 40 |
 | 22-23 | The nursery | He steps aside for the basket | A woman looks at the babies' ears | 32, 33 |
 | 24 | The wedding lots | One craftsman to another | Five old tiles on a string | 35, 42 |
 | 25 | The iron disc | "Good." | Every disc has the same nick | 30, 34, 46 |

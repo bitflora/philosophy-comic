@@ -34,6 +34,7 @@ When he answers something, change it here first, then in the files listed, then 
 - "Good first try", but it's "lacking in some ways, and doesn't really flow well."
 - **The Seeker doesn't stand in for modern viewpoints.** Even a chastened Alcibiades wouldn't object to slavery (`02`).
 - **Let the setting breathe,** "so we can show some of the implications instead of telling about them" (`06`). He likes the woman searching for her baby, and wanted it subtler.
+- **Cities are judged on their own terms, or by the author.** Agents don't put modern views in through the back door, and there are no "girl-bosses" (`06`). A woman beating a fighter like the Seeker hand to hand isn't believable, so the Captain is a man.
 
 ## Our current picks (guesses)
 | # | Guess | If the author changes it, edit |
@@ -42,7 +43,7 @@ When he answers something, change it here first, then in the files listed, then 
 | G2 | **No narrator and no companion.** Captions give place names only. Each city supplies its own people for him to talk to | 05, templates |
 | G3 | **No chapter says his real name,** and no caption or back matter either. When the comic says who he is, and whether it says it outright, is the author's to decide | 02, 04, templates |
 | G12 | **"Several chapters" means volume 1.** Nothing about who he was before ch6 at the earliest. The Showings in ch2 to ch5 happen, but the reader sees only the faces of the people watching, never the wall | 02, 04, 07, START-HERE, outline/vol-1 |
-| G13 | **When he starts to see slavery:** ch8 and ch9, because of the people who ask him. Not in ch1 | 02, outline/vol-2 |
+| G13 | **Open: whether he ever comes to question slavery.** The author's to decide | 02, outline/vol-2 |
 | G14 | **Ch1 is 48 pages,** up from 32, so that it can be quieter | ch1 |
 | G4 | Each new power throws one true memory of his on the nearest wall, for everyone there to see (the **Showing**). These are the flashbacks | 04, 07 |
 | G5 | He died before Socrates and doesn't know what became of him. Plato won't say in ch1. He finds out in ch15 | 04, ch15 |
