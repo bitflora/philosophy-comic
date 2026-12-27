@@ -88,3 +88,17 @@ The Nobody look needs improvement: the long closed cloak makes him a grey block.
 - Krea will not draw a bite (0 of 14 show teeth in the arm). The usable version hides the mouth behind the forearm with one bright eye above it.
 - Naming the later thinkers' cities in the prompt draws all of them. For the vague version: "strange dark silhouettes, half hidden in dust, no details visible".
 - Not right yet: no spears in the gate panel; the guards' masks differ between panels and need one reference; purple on the scarf is inside only, but `wanderer-bare` shows it all purple.
+
+## Round 10: whole-figure references (2026-12-26)
+
+`round10/comparison.jpg` puts five chapter 1 panels side by side: as they are now, klein 4B with references, and Krea 2 with a reference add-on. Prompts in `round10.json`, every picture in `art-trials/round10`. Two tries per setting, judged by eye. The author has not picked a route yet.
+
+- **Costume drift, not faces, is the main fault in the chapter 1 pages**: Aristotle's arms change from hands to pistons to claws, and the wanderer's wrapped legs become trousers. Words cannot hold a costume; a picture of the whole figure can.
+- **Krea 2 + Identity Edit v1.2** (`"model": "krea2-edit"` in a job, one or two `refs`): the known characters' costume and props held in 10 of 10, in an ink line close to the present pages (cleaner, less grain). Watch for an invented belt pouch in the fight. About 15 s a picture. Use `"place": "beside (right of target)", "boost": 1.0`. "aligned" copied the reference's pose outright (tried on one panel). Boost 4 looked much the same as 1 and took about 20 s.
+- **klein 4B with the same references:** 3 to 7 s, freer poses and the only one that drew the grin. Flatter line. With three separate references it merged the wanderer and Aristotle in 1 of 2.
+- For three people, give krea2-edit one picture with all of them side by side: `refs/lineup.png`. Nobody was mixed up in 2 of 2.
+- Still wrong with Krea: poses lean towards the reference (Aristotle's crossed arms, the pole when told "empty hands", the trio standing and not walking), and no grin.
+- **It also edits references well:** "Recolor the purple scarf..." changed only the scarf. `refs/wanderer-sand.png` is the result; use it for `wanderer-bare`. Its headband is still purple.
+- **Licence:** use v1.2, which is under Krea's own licence. V2 of the add-on may not be used for anything sold.
+- **Setup:** needs `custom_nodes/comfyui-krea2edit` (commit 13ef60f, code read before installing) and `models/loras/krea2_identity_edit_v1_2.safetensors`. Start ComfyUI with `--disable-all-custom-nodes --whitelist-custom-nodes comfyui-krea2edit`.
+- Not tested yet: FLUX 3 Klein (the author must accept its licence on Hugging Face first), and a LoRA trained per character.

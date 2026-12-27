@@ -1,10 +1,10 @@
 """Draw a list of pictures with a running ComfyUI, each from words and up to a few reference pictures.
 Usage: python draw_jobs.py jobs.json OUTDIR
-Each job: {"name", "model": krea2|zimage|klein4b, "prompt", "size": [w, h], "seeds": [..], "refs": [paths from this folder; {seed} is filled in]}
-References work with klein4b only. Existing files are skipped. Standard library only; uses models.py and run_trial.py.
+Each job: {"name", "model": krea2|zimage|klein4b|krea2-edit, "prompt", "size": [w, h], "seeds": [..], "refs": [paths from this folder; {seed} is filled in]}
+References work with klein4b (any number) and krea2-edit (one or two; optional "boost" and "place"). Existing files are skipped. Standard library only; uses models.py and run_trial.py.
 """
 import json, os, sys, urllib.error, urllib.request
-from models import MODELS
+from models import MODELS, krea2_edit
 from run_trial import API, render
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -23,6 +23,9 @@ def upload(path):
 
 def graph(job, seed, name):
     w, h = job["size"]
+    if job["model"] == "krea2-edit":
+        files = [upload(os.path.join(HERE, r.replace("{seed}", str(seed)))) for r in job["refs"]]
+        return krea2_edit(job["prompt"], seed, w, h, name, files, **{k: job[k] for k in ("boost", "place") if k in job})
     g = MODELS[job["model"]](job["prompt"], seed, w, h, name)
     if job.get("refs") and job["model"] != "klein4b":
         raise ValueError("references need klein4b")

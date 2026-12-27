@@ -55,5 +55,24 @@ def klein4b_edit(prompt, seed, w, h, name, image):
     g["guide"]["inputs"].update(positive=["rpos", 0], negative=["rneg", 0])
     return g
 
+def krea2_edit(prompt, seed, w, h, name, images, boost=4.0, place="aligned (trained)"):
+    """Krea 2 with one or two reference pictures (names already in ComfyUI's input folder; with two: scene, then person).
+    Needs the comfyui-krea2edit nodes and krea2_identity_edit_v1_2 (v1.2 is under Krea's own licence; V2 may not be sold)."""
+    g = krea2(prompt, seed, w, h, name)
+    g["lora"] = {"class_type": "LoraLoaderModelOnly", "inputs": {
+        "model": ["unet", 0], "lora_name": "krea2_identity_edit_v1_2.safetensors", "strength_model": 1.0}}
+    g["pos"] = {"class_type": "Krea2EditGroundedEncode", "inputs": {
+        "clip": ["clip", 0], "prompt": prompt, "grounding_px": 768, "system_prompt": ""}}
+    g["patch"] = {"class_type": "Krea2EditModelPatch", "inputs": {
+        "model": ["lora", 0], "vae": ["vae", 0], "target_latent": ["lat", 0], "fit_mode": "fit",
+        "ref_boost": boost, "ref_boost_a": boost, "ref_position": place, "ref_position_a": place}}
+    for i, (image, tail) in enumerate(zip(images, ("", "_b"))):
+        g[f"img{i}"] = {"class_type": "LoadImage", "inputs": {"image": image}}
+        g[f"enc{i}"] = {"class_type": "VAEEncode", "inputs": {"pixels": [f"img{i}", 0], "vae": ["vae", 0]}}
+        g["pos"]["inputs"]["image" + tail] = [f"img{i}", 0]
+        g["patch"]["inputs"].update({"source_latent" + tail: [f"enc{i}", 0], "source_image" + tail: [f"img{i}", 0]})
+    g["ks"]["inputs"]["model"] = ["patch", 0]
+    return g
+
 MODELS = {"zimage": zimage, "klein4b": klein4b, "krea2": krea2}
 EDITORS = {"klein4b-edit": klein4b_edit}

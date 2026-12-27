@@ -1,0 +1,344 @@
+[
+ {
+  "name": "11.4_klein4b",
+  "model": "klein4b",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Draw the man from the reference picture from the chest up, facing us, his own hands folded in front of him, his face stiff, he has nothing to say. His four thin jointed brass claw arms hang frozen in mid-gesture round him. Plain pale green background. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   816,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/aristotle-body.png"
+  ]
+ },
+ {
+  "name": "08.1_klein4b",
+  "model": "klein4b",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel outside a white gate. The man in the ragged brown poncho from the first picture stands still in the middle, looking at the ground, uneasy, empty hands. On the right, once only, the black-bearded man with four thin jointed brass claw arms from the second picture leans in toward him, seen from the side and slightly from behind, fascinated; one brass claw writes with a pen on a scroll. White wall, rust-red dust. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1552,
+   640
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png",
+   "refs/aristotle-body.png"
+  ]
+ },
+ {
+  "name": "16.1_klein4b",
+  "model": "klein4b",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The man from the reference picture stands in the foreground on the right, seen from behind, his back to us, from the waist up: the back of his short untidy brown hair, the goggle strap round his head, the sand-coloured scarf, the ragged brown poncho. No pole. In front of him on the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic, down on one knee in the sand, breathing hard, looks up at him, puzzled and thoughtful. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1104,
+   912
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png"
+  ]
+ },
+ {
+  "name": "10.1_klein4b",
+  "model": "klein4b",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The three men from the reference picture walk toward us along a broad white street, full figures. In front the hooded old man in the off-white mantle walks beside the man in the ragged brown poncho, talking to him. A few steps behind them, the black-bearded man with four thin jointed brass claw arms on his back. Calm people in plain white tunics pass by, each with a small round metal disc on the breast. A plain white stone city: broad steps, square colonnades with no ornament, pure geometric shapes, deep teal sky. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1360,
+   736
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/plato-body.png",
+   "refs/wanderer-sand.png",
+   "refs/aristotle-body.png"
+  ]
+ },
+ {
+  "name": "15.4_klein4b",
+  "model": "klein4b",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Fierce action panel. On the right the man from the reference picture leaps forward with a wooden sword, his purple scarf streaming behind him, grinning with joy, no pole. On the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic. Their wooden swords are locked together, faces close, both grinning. Dust flying. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   992,
+   1008
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-bare.png"
+  ]
+ },
+ {
+  "name": "11.4_krea-be-low",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Draw the man from the reference picture from the chest up, facing us, his own hands folded in front of him, his face stiff, he has nothing to say. His four thin jointed brass claw arms hang frozen in mid-gesture round him. Plain pale green background. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   816,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/aristotle-body.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "08.1_krea-be-low",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel outside a white gate. The man in the ragged brown poncho from the first picture stands still in the middle, looking at the ground, uneasy, empty hands. On the right, once only, the black-bearded man with four thin jointed brass claw arms from the second picture leans in toward him, seen from the side and slightly from behind, fascinated; one brass claw writes with a pen on a scroll. White wall, rust-red dust. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1552,
+   640
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png",
+   "refs/aristotle-body.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "16.1_krea-be-low",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The man from the reference picture stands in the foreground on the right, seen from behind, his back to us, from the waist up: the back of his short untidy brown hair, the goggle strap round his head, the sand-coloured scarf, the ragged brown poncho. No pole. In front of him on the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic, down on one knee in the sand, breathing hard, looks up at him, puzzled and thoughtful. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1104,
+   912
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "10.1_krea-be-low",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The three men from the reference picture walk toward us along a broad white street, full figures. In front the hooded old man in the off-white mantle walks beside the man in the ragged brown poncho, talking to him. A few steps behind them, the black-bearded man with four thin jointed brass claw arms on his back. Calm people in plain white tunics pass by, each with a small round metal disc on the breast. A plain white stone city: broad steps, square colonnades with no ornament, pure geometric shapes, deep teal sky. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1360,
+   736
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/lineup.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "15.4_krea-be-low",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Fierce action panel. On the right the man from the reference picture leaps forward with a wooden sword, his purple scarf streaming behind him, grinning with joy, no pole. On the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic. Their wooden swords are locked together, faces close, both grinning. Dust flying. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   992,
+   1008
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-bare.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "11.4_krea-be",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Draw the man from the reference picture from the chest up, facing us, his own hands folded in front of him, his face stiff, he has nothing to say. His four thin jointed brass claw arms hang frozen in mid-gesture round him. Plain pale green background. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   816,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/aristotle-body.png"
+  ],
+  "place": "beside (right of target)"
+ },
+ {
+  "name": "08.1_krea-be",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel outside a white gate. The man in the ragged brown poncho from the first picture stands still in the middle, looking at the ground, uneasy, empty hands. On the right, once only, the black-bearded man with four thin jointed brass claw arms from the second picture leans in toward him, seen from the side and slightly from behind, fascinated; one brass claw writes with a pen on a scroll. White wall, rust-red dust. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1552,
+   640
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png",
+   "refs/aristotle-body.png"
+  ],
+  "place": "beside (right of target)"
+ },
+ {
+  "name": "16.1_krea-be",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The man from the reference picture stands in the foreground on the right, seen from behind, his back to us, from the waist up: the back of his short untidy brown hair, the goggle strap round his head, the sand-coloured scarf, the ragged brown poncho. No pole. In front of him on the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic, down on one knee in the sand, breathing hard, looks up at him, puzzled and thoughtful. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1104,
+   912
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png"
+  ],
+  "place": "beside (right of target)"
+ },
+ {
+  "name": "10.1_krea-be",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The three men from the reference picture walk toward us along a broad white street, full figures. In front the hooded old man in the off-white mantle walks beside the man in the ragged brown poncho, talking to him. A few steps behind them, the black-bearded man with four thin jointed brass claw arms on his back. Calm people in plain white tunics pass by, each with a small round metal disc on the breast. A plain white stone city: broad steps, square colonnades with no ornament, pure geometric shapes, deep teal sky. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1360,
+   736
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/lineup.png"
+  ],
+  "place": "beside (right of target)"
+ },
+ {
+  "name": "15.4_krea-be",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Fierce action panel. On the right the man from the reference picture leaps forward with a wooden sword, his purple scarf streaming behind him, grinning with joy, no pole. On the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic. Their wooden swords are locked together, faces close, both grinning. Dust flying. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   992,
+   1008
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-bare.png"
+  ],
+  "place": "beside (right of target)"
+ },
+ {
+  "name": "11.4_krea-al",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Draw the man from the reference picture from the chest up, facing us, his own hands folded in front of him, his face stiff, he has nothing to say. His four thin jointed brass claw arms hang frozen in mid-gesture round him. Plain pale green background. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   816,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/aristotle-body.png"
+  ],
+  "place": "aligned (trained)"
+ },
+ {
+  "name": "08.1_krea-al",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. A wide panel outside a white gate. The man in the ragged brown poncho from the first picture stands still in the middle, looking at the ground, uneasy, empty hands. On the right, once only, the black-bearded man with four thin jointed brass claw arms from the second picture leans in toward him, seen from the side and slightly from behind, fascinated; one brass claw writes with a pen on a scroll. White wall, rust-red dust. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1552,
+   640
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "refs/wanderer-sand.png",
+   "refs/aristotle-body.png"
+  ],
+  "place": "aligned (trained)"
+ },
+ {
+  "name": "16.1_krea-al",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The man from the reference picture stands in the foreground on the right, seen from behind, his back to us, from the waist up: the back of his short untidy brown hair, the goggle strap round his head, the sand-coloured scarf, the ragged brown poncho. No pole. In front of him on the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic, down on one knee in the sand, breathing hard, looks up at him, puzzled and thoughtful. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1104,
+   912
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "refs/wanderer-sand.png"
+  ],
+  "place": "aligned (trained)"
+ },
+ {
+  "name": "10.1_krea-al",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. The three men from the reference picture walk toward us along a broad white street, full figures. In front the hooded old man in the off-white mantle walks beside the man in the ragged brown poncho, talking to him. A few steps behind them, the black-bearded man with four thin jointed brass claw arms on his back. Calm people in plain white tunics pass by, each with a small round metal disc on the breast. A plain white stone city: broad steps, square colonnades with no ornament, pure geometric shapes, deep teal sky. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1360,
+   736
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "refs/lineup.png"
+  ],
+  "place": "aligned (trained)"
+ },
+ {
+  "name": "15.4_krea-al",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Fierce action panel. On the right the man from the reference picture leaps forward with a wooden sword, his purple scarf streaming behind him, grinning with joy, no pole. On the left a scarred, muscular woman of forty with cropped fair hair and a plain white training tunic. Their wooden swords are locked together, faces close, both grinning. Dust flying. Generous empty plain background above the heads, the heads well below the top edge. Same ink line, flat colours and exact clothes and equipment as in the reference picture. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   992,
+   1008
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "refs/wanderer-bare.png"
+  ],
+  "place": "aligned (trained)"
+ }
+]
