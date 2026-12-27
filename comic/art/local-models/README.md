@@ -113,7 +113,19 @@ The Nobody look needs improvement: the long closed cloak makes him a grey block.
 - **Krea 2 on the same panels:** 13 to 32 s. Better swords, and the fighter's cropped hair is right. But it put a belt and pouch on the wanderer in both fights, turned the octopus purple, and gave the fighter the wanderer's leg wraps.
 - **Still wrong on FLUX 3:** the swords (one shared sword, then both in the wanderer's hands), and the fighter's hair and clothes change from panel to panel.
 - **Still wrong on both:** Aristotle writes with his own hand and not a claw (his `-talk` reference does so too), and he walks level with or ahead of the other two, not behind.
-- **Anyone without a reference picture drifts.** The fighter needs her own references next.
+- **Anyone without a reference picture drifts.** The fighter's references are in round 12.
 - Making references: the add-on often draws the old figure and the new one side by side. Saying "one man, alone, once only" fixed it. Words did not remove the purple headband or the poncho's purple lining; both were recoloured by hue in Python. The grin could not be edited into `wanderer-fight`; give `wanderer-grin` as a second reference instead.
 - **Licence of FLUX 3 Klein** (read 2026-12-26): pictures may be used commercially while yearly revenue is under US$5 million, if each one is reviewed for unlawful or infringing content before it is shared and AI use is disclosed where the law requires it. They may not be used to improve a similar model, so do not train a character LoRA for another model on them.
 - **Setup:** `models/diffusion_models/flux3-image-klein-bf16.safetensors` from `black-forest-labs/flux-3-image-klein-comfy` (11.1 GB, accept the licence on Hugging Face first). It uses the text encoder of Krea 2 and the VAE of FLUX.2.
+
+## Round 12: the Captain's references, and the sword fight (2026-12-26)
+
+`round12/captain.jpg` shows her set, `round12/panels.jpg` two panels before and after. Jobs: `round12-refs.json`, `round12.json`; every picture is in `art-trials/round12`. The author has not approved her look yet.
+
+- **Her look:** forty, tanned, broad and muscular, fair hair cropped very short, crow's feet, one long pale scar down her right cheek (on the left as we see her). Off-white wrap tunic with short sleeves to just above the knee, wide brown belt, a brown leather guard on each wrist, bare knees, brown boots to mid-calf.
+- **In `refs/`:** `captain-face`, `-front`, `-back`, `-kneel`, `-fight`. All poses are from FLUX 3 Klein with two references, the body and a large face; Krea's versions were younger and kept the scar less well.
+- **The fight now works on FLUX 3:** two swords, each with its owner, both laughing, in 4 of 4 (seed 1 gives her a third hand). References: `captain-fight`, `wanderer-fight`, `wanderer-grin`. What changed from round 11 is her own reference, already holding a sword, and a prompt that says who holds which sword and how the blades cross.
+- **Kneeling panel:** same woman, costume and scar in 2 of 2.
+- **Design a face large, then use it as a second reference.** Asking for a scar and more age on a small full figure did nothing on Krea and FLUX 3, and klein painted a pink stripe.
+- The scar on `captain-face` and `captain-front` was inked by a small Python script. `captain-front` still looks a little younger than the face, so pass `captain-face` with it.
+- The panel numbers are from the 32-page script. In the 48-page script the fight is page 20 and the kneeling panel 21.1.

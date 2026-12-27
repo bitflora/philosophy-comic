@@ -1,0 +1,39 @@
+[
+ {
+  "name": "15.4_flux3",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. Fierce action panel, two fighters, two wooden training swords. On the left the scarred woman with cropped fair hair, off-white wrap tunic, wide brown belt and brown wrist guards from <ref_image_0> swings her own wooden sword, held in her own two hands. On the right the man in the ragged brown poncho and sand-coloured scarf from <ref_image_1> swings his own wooden sword, held in his own right hand; his long scarf streams behind him, sand-coloured outside, royal purple on its inner side. The two blades cross and lock high in the middle between them, forming an X. Their faces are close, both laughing with fierce joy, teeth showing. Dust flying. His laughing face is the face in <ref_image_2>. Exactly the same faces, clothes and ink line as in the reference pictures. Generous empty plain background above the heads, the heads well below the top edge. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   992,
+   1008
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "refs/captain-fight.png",
+   "refs/wanderer-fight.png",
+   "refs/wanderer-grin.png"
+  ]
+ },
+ {
+  "name": "16.1_flux3",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows, pulpy and dramatic. In the foreground on the right the man in the ragged brown poncho and sand-coloured scarf from <ref_image_1> stands seen from behind, his back to us, from the waist up, no face. In front of him on the left the scarred woman with cropped fair hair, off-white wrap tunic, wide brown belt and brown wrist guards from <ref_image_0> is down on one knee in the sand, one forearm on her raised knee, breathing hard, and looks up at him, puzzled and thoughtful. Pale sandy yard. Exactly the same faces, clothes and ink line as in the reference pictures. Generous empty plain background above the heads, the heads well below the top edge. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1104,
+   912
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/captain-kneel.png",
+   "refs/wanderer-back.png"
+  ]
+ }
+]

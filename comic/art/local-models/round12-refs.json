@@ -1,0 +1,184 @@
+[
+ {
+  "name": "opt-now",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. The woman from the reference picture, the same face grown older: she is a veteran soldier of forty, weathered sunburnt face with crow's feet and lines beside the mouth, strong square jaw, a nose once broken, fair hair cropped very short, one long pale scar across her left cheek from the cheekbone to the corner of the mouth. She is tall, broad-shouldered, thick strong arms and legs, solid like a wrestler. She wears a plain off-white short-sleeved tunic to just above the knee, belted with a wide brown leather belt, bare scarred muscular arms and legs, sand-brown leather boots to mid-calf, a brown leather wrist guard on each forearm. She stands relaxed facing us, feet apart, arms hanging loosely, both hands empty, steady level look. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../../../art-trials/round12/captain-now.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "face-edit",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Portrait of the woman from the reference picture, with the same face, now older: a weathered veteran soldier, a forty-year-old woman with a strong square jaw, tanned skin, a crooked nose that was once broken, a few crow's feet and a line beside the mouth, fair hair cropped very short. A single long raised scar, a pale line with small stitch marks, runs diagonally down her left cheek from below the eye to the corner of her mouth. Off-white wrap tunic. She looks straight at us, steady, calm and a little amused, mouth closed. Head and shoulders, large in the picture, plain empty pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../../../art-trials/round12/captain-now.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "front_flux",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with exactly the face and scar of <ref_image_1> and the body and clothes of <ref_image_0> stands relaxed facing us, feet apart, arms hanging loosely, both hands empty, a steady level look. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ]
+ },
+ {
+  "name": "front_krea",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with the body and clothes of the first picture and exactly the face and scar of the second picture stands relaxed facing us, feet apart, arms hanging loosely, both hands empty, a steady level look. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "kneel_flux",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with exactly the face and scar of <ref_image_1> and the body and clothes of <ref_image_0> is down on one knee, the other foot planted, one forearm resting on the raised knee, breathing hard, seen in three-quarter view, looking up to the right, puzzled and thoughtful. Empty hands. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ]
+ },
+ {
+  "name": "kneel_krea",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with the body and clothes of the first picture and exactly the face and scar of the second picture is down on one knee, the other foot planted, one forearm resting on the raised knee, breathing hard, seen in three-quarter view, looking up to the right, puzzled and thoughtful. Empty hands. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "fight_flux",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with exactly the face and scar of <ref_image_1> and the body and clothes of <ref_image_0> leaps to the right in a fight, knees bent, swinging one wooden training sword with both hands, grinning fiercely with joy, teeth showing. Exactly one sword, plain wood. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ]
+ },
+ {
+  "name": "fight_krea",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with the body and clothes of the first picture and exactly the face and scar of the second picture leaps to the right in a fight, knees bent, swinging one wooden training sword with both hands, grinning fiercely with joy, teeth showing. Exactly one sword, plain wood. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "back_flux",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with exactly the face and scar of <ref_image_1> and the body and clothes of <ref_image_0> is seen exactly from behind, her back to us, no face, arms hanging loosely, both hands empty. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ]
+ },
+ {
+  "name": "back_krea",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The woman with the body and clothes of the first picture and exactly the face and scar of the second picture is seen exactly from behind, her back to us, no face, arms hanging loosely, both hands empty. She is a tanned, broad-shouldered, muscular soldier of forty with cropped fair hair and one long pale scar down her right cheek. Off-white wrap tunic with short sleeves to just above the knee, wide brown leather belt, a brown leather guard on each wrist, bare knees, brown leather boots to mid-calf. One woman, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round12/opt-now_s3.png",
+   "../../../art-trials/round12/captain-face.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ }
+]
