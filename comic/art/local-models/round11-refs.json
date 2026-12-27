@@ -1,0 +1,239 @@
+[
+ {
+  "name": "w-neutral",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The same man stands relaxed facing us, his long narrow plain face looking straight at us, both arms hanging loosely at his sides, both hands open and empty, he holds nothing, there is no pole. His goggles rest on his hair on a brown leather strap; there is no purple anywhere, no headband. Sand-coloured scarf, ragged brown poncho, arms and both legs wound in strips of sand-coloured cloth. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/wanderer-sand.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "a-neutral",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The same black-bearded man stands relaxed facing us, his own two arms hanging loosely at his sides, his own two hands open and empty, not crossed. Behind him his four thin jointed brass claw arms spread out to both sides, all four claws open and empty. The glass jar with the octopus on his back. No scroll, no magnifying glass in the claws. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/aristotle-body.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "w-front2",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The man from the first picture, with exactly the face of the second picture, stands relaxed facing us, arms hanging loosely, empty hands. A lean man of thirty-five, short untidy brown hair with no grey, light brown stubble on his jaw, tired brown eyes, long narrow plain face. Sand-coloured scarf, ragged brown poncho, arms and both legs wound in strips of sand-coloured cloth, goggles on his hair on a brown strap. No pole. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../../../art-trials/round11/w-front-alt.png",
+   "refs/wanderer-humble.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "a-front",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The same black-bearded man, smaller in the picture with wide empty margins on every side, stands facing us, his own arms hanging loosely, empty hands, all four brass claw arms spread out and wholly inside the picture. Parchment-coloured tunic with rolled sleeves, leather harness, belt pouches, gold rings, black boots, four thin jointed brass claw arms and the glass octopus jar on his back. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   1216,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/a-neutral_s2.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "a-talk",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The same black-bearded man strides along in three-quarter view, talking eagerly, eyebrows up, one of his own hands raised to make a point, two of the brass claws writing with a pen on a scroll, the other two raised. Parchment-coloured tunic with rolled sleeves, leather harness, belt pouches, gold rings, black boots, four thin jointed brass claw arms and the glass octopus jar on his back. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   1216,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/a-neutral_s2.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "p-front",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The same old man stands quietly facing us, both hands at rest and empty, no gesture. A slight thin old man with a short white beard and a kind tired face. The off-white woollen mantle is one single cloth drawn over his head as a hood and wrapped right round his body and over one shoulder, closed in front, exactly as in the reference; the blue-grey tunic shows only at the wrists and the hem. No belt, no open coat. Sandals. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/plato-body.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "p-walk",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Character reference sheet, one single figure, whole body from head to feet, plain pale cream background, nothing else. The same old man walks slowly past us from left to right, seen from the side in profile, one foot forward, one hand holding the mantle closed. A slight thin old man with a short white beard and a kind tired face. The off-white woollen mantle is one single cloth drawn over his head as a hood and wrapped right round his body and over one shoulder, closed in front, exactly as in the reference; the blue-grey tunic shows only at the wrists and the hem. No belt, no open coat. Sandals. Same face, clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "refs/plato-body.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "w-legs",
+  "model": "krea2-edit",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/w-front2_s3.png"
+  ],
+  "place": "aligned (trained)",
+  "boost": 4.0,
+  "prompt": "Recolor the man's black leg: both of his legs are wound in the same light sand-coloured cloth strips, evenly lit, no black leg. Keep everything else exactly the same."
+ },
+ {
+  "name": "w-back2",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines, spotted blacks, flat muted colours with a few hatched shadows. One man, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. The man seen exactly from behind, his back to us, standing in the middle. Only the back of his hair and the brown goggle strap are seen, no face. Arms hanging loosely, empty hands. One end of the scarf hangs down his back. Short untidy brown hair, brown stubble, sand-coloured scarf, ragged brown poncho, arms and both legs wound in light sand-coloured cloth strips, no trousers, brown shoes. No pole. Same clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/w-legs_s1.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "w-walk2",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines, spotted blacks, flat muted colours with a few hatched shadows. One man, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. The man walks briskly to the right, seen from the side in profile, one leg far forward, arms swinging, empty hands. Short untidy brown hair, brown stubble, sand-coloured scarf, ragged brown poncho, arms and both legs wound in light sand-coloured cloth strips, no trousers, brown shoes. No pole. Same clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/w-legs_s1.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "w-fight2",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines, spotted blacks, flat muted colours with a few hatched shadows. One man, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. The man lunges forward to the right in a fight, knees bent, one leg far forward, both wrapped fists up, laughing out loud with a wide open mouth, all his teeth showing, joyful wild eyes. His very long scarf streams far behind him; its inner side is blazing royal purple. The poncho is plain brown inside and out. Short untidy brown hair, brown stubble, sand-coloured scarf, ragged brown poncho, arms and both legs wound in light sand-coloured cloth strips, no trousers, brown shoes. No pole. Same clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../../../art-trials/round11/w-legs_s1.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "a-back2",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines, spotted blacks, flat muted colours with a few hatched shadows. One man, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. The black-haired man seen exactly from behind, his back to us, no face, small in the middle of the picture with wide empty margins. The octopus jar on a brass mount between his shoulders, the four thin jointed brass claw arms growing out of the mount and spreading to both sides, wholly inside the picture. His own arms hang loosely. Tunic, leather harness, belt pouches, grey-brown trousers, black boots. Same clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   1216,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/a-front_s1.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "p-back2",
+  "model": "krea2-edit",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines, spotted blacks, flat muted colours with a few hatched shadows. One man, alone, once only, whole body from head to feet inside the picture, plain empty pale cream background. The old man seen exactly from behind, his back to us, standing in the middle, no face, only the back of the hood and the long folds of the off-white mantle falling to his ankles, a strip of blue-grey tunic below it, sandals. Hands hidden. Same clothes, colours and ink line as in the reference picture. No text.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/round11/p-front_s1.png"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ }
+]

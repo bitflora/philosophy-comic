@@ -101,4 +101,19 @@ The Nobody look needs improvement: the long closed cloak makes him a grey block.
 - **It also edits references well:** "Recolor the purple scarf..." changed only the scarf. `refs/wanderer-sand.png` is the result; use it for `wanderer-bare`. Its headband is still purple.
 - **Licence:** use v1.2, which is under Krea's own licence. V2 of the add-on may not be used for anything sold.
 - **Setup:** needs `custom_nodes/comfyui-krea2edit` (commit 13ef60f, code read before installing) and `models/loras/krea2_identity_edit_v1_2.safetensors`. Start ComfyUI with `--disable-all-custom-nodes --whitelist-custom-nodes comfyui-krea2edit`.
-- Not tested yet: FLUX 3 Klein (the author must accept its licence on Hugging Face first), and a LoRA trained per character.
+- Not tested yet: a LoRA trained per character.
+
+## Round 11: new reference pictures, and FLUX 3 Klein (2026-12-26)
+
+`round11/references.jpg` shows the new references, `round11/comparison.jpg` the same five panels as they are now, on Krea 2 and on FLUX 3 Klein. Jobs: `round11.json` (panels), `round11-refs.json` (references). Every picture is in `art-trials/round11`. Two tries per panel and model, judged by eye. The author has not picked a route yet.
+
+- **New references in `refs/`:** `wanderer-front/-back/-walk/-fight`, `plato-front/-back/-walk`, `aristotle-front/-back/-talk`, and `lineup-walk` (all three walking, for Krea). Empty hands, no pole, brown goggle strap, scarf purple on the inside only. Pick the one whose pose is nearest to the panel.
+- **They fixed the pose faults of round 10 on both models:** the trio walks, Aristotle folds his own hands, no pole, the back view is right.
+- **FLUX 3 Klein** (`"model": "flux3"`, up to 10 `refs`, called `<ref_image_0>`, `<ref_image_1>`... in the prompt): costumes held in 10 of 10, three separate references were not mixed up in 2 of 2, and it draws the laughing grin. Colours and grain are the closest to the present pages. 14 to 37 s a picture. Write a full scene caption, not a short order.
+- **Krea 2 on the same panels:** 13 to 32 s. Better swords, and the fighter's cropped hair is right. But it put a belt and pouch on the wanderer in both fights, turned the octopus purple, and gave the fighter the wanderer's leg wraps.
+- **Still wrong on FLUX 3:** the swords (one shared sword, then both in the wanderer's hands), and the fighter's hair and clothes change from panel to panel.
+- **Still wrong on both:** Aristotle writes with his own hand and not a claw (his `-talk` reference does so too), and he walks level with or ahead of the other two, not behind.
+- **Anyone without a reference picture drifts.** The fighter needs her own references next.
+- Making references: the add-on often draws the old figure and the new one side by side. Saying "one man, alone, once only" fixed it. Words did not remove the purple headband or the poncho's purple lining; both were recoloured by hue in Python. The grin could not be edited into `wanderer-fight`; give `wanderer-grin` as a second reference instead.
+- **Licence of FLUX 3 Klein** (read 2026-12-26): pictures may be used commercially while yearly revenue is under US$5 million, if each one is reviewed for unlawful or infringing content before it is shared and AI use is disclosed where the law requires it. They may not be used to improve a similar model, so do not train a character LoRA for another model on them.
+- **Setup:** `models/diffusion_models/flux3-image-klein-bf16.safetensors` from `black-forest-labs/flux-3-image-klein-comfy` (11.1 GB, accept the licence on Hugging Face first). It uses the text encoder of Krea 2 and the VAE of FLUX.2.

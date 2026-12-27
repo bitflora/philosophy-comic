@@ -74,5 +74,24 @@ def krea2_edit(prompt, seed, w, h, name, images, boost=4.0, place="aligned (trai
     g["ks"]["inputs"]["model"] = ["patch", 0]
     return g
 
+def flux3(prompt, seed, w, h, name, images=()):
+    """FLUX 3 Image Klein with up to 10 reference pictures, called <ref_image_0>, <ref_image_1>... in the prompt.
+    Wants a full scene caption, not a short order. Outputs may be sold after review, but not used to train other models."""
+    g = krea2(prompt, seed, w, h, name)
+    g["unet"]["inputs"]["unet_name"] = "flux3-image-klein-bf16.safetensors"
+    g["clip"]["inputs"]["type"] = "flux3"
+    g["vae"]["inputs"]["vae_name"] = "flux2-vae.safetensors"
+    g["lat"]["class_type"] = "EmptyFlux2LatentImage"
+    g["ks"]["inputs"]["steps"] = 16
+    if images:
+        refs = {f"images.image{i}": [f"img{i}", 0] for i in range(len(images))}
+        for i, image in enumerate(images):
+            g[f"img{i}"] = {"class_type": "LoadImage", "inputs": {"image": image}}
+        g["refs"] = {"class_type": "ReferenceMultiLatent", "inputs": {
+            "positive": ["pos", 0], "negative": ["neg", 0], "vae": ["vae", 0],
+            "resolution": "resize", "resolution.megapixels": 1.0, **refs}}
+        g["ks"]["inputs"].update(positive=["refs", 0], negative=["refs", 1])
+    return g
+
 MODELS = {"zimage": zimage, "klein4b": klein4b, "krea2": krea2}
 EDITORS = {"klein4b-edit": klein4b_edit}
