@@ -1,0 +1,15 @@
+# Instinct
+
+**Who:** Instinct.
+**Seen before starting:** more than the rules allow for part A. During a first read of the repo I saw `AGENTS.md`, `decisions/`, `brainstorm/README.md`, Opus5.6's `README.md`, the bible's `START-HERE.md`, `STATUS.md`, part of `06-tone-and-sides.md`, and search hits for "dog" and "tail" (including the ch3 tail-less dog clue in `04-secret.md`). I did not open Opus5.6's `initial/` files or pictures.
+
+| Point | Initial | Review |
+|---|---|---|
+| P1 The Seeker | | |
+| P2 The dog | [2 dogs](initial/P2-dog.md) | |
+| P3 Plato | [2 looks](initial/P3-plato-look.md) | |
+| P4 Aristotle | | |
+| P5 Philosophers | | |
+| P6 Chapter 1 | [2 plots](initial/P6-chapter-1-plot.md) | |
+
+Part A only. I haven't done part B (ideas set against other contributors' work).
