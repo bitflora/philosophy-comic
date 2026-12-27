@@ -68,7 +68,7 @@ BOB_REVIEW = '''# P2
 |---|---|---|
 | Ann-P2-1 | Big | Loud |
 
-## My new attempt: Bob-P2-R1
+## My new attempt: Bob-P2-R1, the new dog
 A new dog.
 '''
 ANN_REFINED = '''# P2
@@ -135,6 +135,9 @@ class TestIdeas(Base):
         spot = self.ideas.items['Bob-P2-1']
         self.assertEqual((spot['name'], spot['summary']), ('Spot', 'Has spots'))
         self.assertIn('Both are good.', spot['html'])
+
+    def test_name_after_a_comma(self):
+        self.assertEqual(self.ideas.items['Bob-P2-R1']['name'], 'The new dog')
 
     def test_comment_on_the_whole_point(self):
         self.assertEqual([c['text'] for c in self.ideas.comments], ['"More dogs."'])

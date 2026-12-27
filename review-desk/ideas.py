@@ -158,7 +158,7 @@ def heading_tags(title, own):
     more = re.match(rf'((?:\s*(?:,|and|&)\s*{NUMBER})+)\s*(?=:|$)', rest)
     stem = tag[:-len(m.group(2))]
     tags = [tag] + ([stem + n for n in re.findall(NUMBER, more.group(1))] if more else [])
-    return tags, (rest[more.end():] if more else rest).strip(' :.`*')
+    return tags, (rest[more.end():] if more else rest).strip(' ,:.`*—–')
 
 
 def summary(lines):
