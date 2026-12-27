@@ -67,14 +67,14 @@ GUARD (off): Hands away from the wall.
 YOUNG GUARD: What's your metal?
 SEEKER: My what?
 
-**01.05.2** The young guard taps the silver disc set in her own breastplate.
+**01.05.2** The young guard taps the silver disc set in his own breastplate.
 YOUNG GUARD: Gold, silver, bronze or iron. Everyone has one. It says what you're for.
 SEEKER: Then I'm not for anything. I'd like some water.
 
 **01.05.3** The Seeker, small and ragged, shoulders down, only a strip of sunburnt skin showing between scarf and goggles.
 SEEKER: I've walked for two days. I'll drink it out here, if that's easier.
 
-**01.05.4** The young guard plants the butt of her spear in his chest and shoves.
+**01.05.4** The young guard plants the butt of his spear in the Seeker's chest and shoves.
 YOUNG GUARD: No metal, no gate. Go back where you came from.
 
 **01.05.5** He has rocked back on his heels, and he hasn't gone. Both his hands have closed on the pole.
@@ -86,7 +86,7 @@ SEEKER: Please don't do that again.
 
 *They're better than he is. He's hungry, he's slow, and there are two of them who've trained together since they were seven.*
 
-**01.06.1** He swings. The young guard has already stepped inside it, and her spear shaft takes his legs out from under him.
+**01.06.1** He swings. The young guard has already stepped inside it, and his spear shaft takes the Seeker's legs out from under him.
 
 **01.06.2** The big guard's shield catches him full in the face on the way down. The goggles fly off.
 SFX: KRANG
@@ -99,7 +99,7 @@ BIG GUARD: Stay down, old man.
 **01.06.5** Biggest panel. The big guard reels back, roaring. The Seeker's up, pole in hand, blood on his mouth. The scarf streams out behind him, and its inner side is royal purple. It's our first sight of his face: plain, open, stubbled, and laughing out loud with joy. It's a different man.
 SEEKER: HA! *Now* we're fighting! Come on! *Both* of you!
 
-**01.06.6** The young guard's spear is spinning away through the air, and she's sitting in the dust, amazed. He has the pole drawn back over his shoulder for the next one.
+**01.06.6** The young guard's spear is spinning away through the air, and he's sitting in the dust, amazed. The Seeker has the pole drawn back over his shoulder for the next one.
 PLATO (off): That's enough.
 
 ---
@@ -695,7 +695,7 @@ SEEKER: What's justice?
 
 *Three rows of three small faces, all people we've met. Every one is lit by the same torchlight, and there's a hairline of black between each panel and the next. By the last row the gutters are the crack.*
 
-**01.41.1** The young guard. There's a round pale mark on her breastplate where the disc was.
+**01.41.1** The young guard. There's a round pale mark on his breastplate where the disc was.
 YOUNG GUARD: Doing your own work. That's what they told me.
 
 **01.41.2** The big guard.
