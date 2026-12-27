@@ -18,7 +18,7 @@ A vampire hunter and a raiser of the dead. He is seen three ways, and they arriv
 ## Visual design
 Silhouette: a beard like a thunderhead and one iron arm, in front of a locomotive, and behind it a second outline made of raised hands. Furnace red, coal and brick. Hands, thousands of them, show in every manufactured object he passes. Keep the man at room height when he first appears. The size of the Spectre is how the reader measures how far the movement has got.
 
-**Entrance:** a whistle, in a country with no railway. Burning rails come down out of the clouds and stop at the wanderer's feet. A sick man leans out of the cab and asks him who made his boots.
+**Entrance:** a whistle, in a country with no railway. Burning rails come down out of the clouds and stop at the Seeker's feet. A sick man leans out of the cab and asks him who made his boots.
 
 ## The city
 The Works is a colossal factory city that has already had its revolution. The machines remember who built them. Work is shared, meals are communal, and a committee now decides who counts as a worker. It is warm, it is loud, and it is the first place in the series that knows what everything costs and who paid. There is a housekeeper in his kitchen, and nobody has put her on a rota.
@@ -48,9 +48,9 @@ The center of the enemy side, and the most intelligent person on it. His questio
 ## The battle
 **In one line:** a fight along the roof of a ghost train in the sky, against everyone who was ever worked to death.
 
-Style: **Possession.** He wakes the labor in things. Your sword remembers its smith and turns on you. Walls, engines and bridges come over to his side, because hands made them. **First fight:** the wanderer asks the whole room who made dinner, and every ghost turns round. **Later:** the Spectre no longer needs him to speak. It raises its hands when others tell it to, and he can be seen at the foot of it, shouting a correction.
+Style: **Possession.** He wakes the labor in things. Your sword remembers its smith and turns on you. Walls, engines and bridges come over to his side, because hands made them. **First fight:** the Seeker asks the whole room who made dinner, and every ghost turns round. **Later:** the Spectre no longer needs him to speak. It raises its hands when others tell it to, and he can be seen at the foot of it, shouting a correction.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Ask who did the work.
 - **"But not that":** Then do not forget the one in your kitchen.
 - **Shape:** The Spectre: shows the hands behind any object and calls on them.
@@ -66,7 +66,7 @@ Lenchen, the housekeeper, who plays chess with him and wins. Freddy, a quiet mac
 
 "The old world is dying, and it is taking its time, and people are dying of how long it takes. I know of one way to be quick."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 INVENTED. The first person since Socrates who is cleverer than he is, and who does not care in the least that people turn to look at him. Marx has read Thucydides and knows exactly who he is: the man whose war sent thousands to die in the stone quarries of Syracuse, and whose advice let twenty thousand slaves walk out of the mines, for the wrong reason.† "You freed more men by treason than your city did by law. I should like to know what you could do on purpose." It is the best offer he has ever had, and he means to deserve it.

@@ -2,11 +2,11 @@
 
 32 pages. No narrator: there are no captions except the place name on page 9.
 
-**Who he is.** The reader isn't told. Plato and Aristotle know him the moment they've seen what he did to the guard, they don't much trust him, and they never say his name. Nor does anyone else, and it isn't in the back matter. The script calls him WANDERER. Agents: see `../../bible/02-wanderer.md`.
+**Who he is.** He's called the Seeker. The reader isn't told who he was, and nothing in the chapter says anything about his past life except that Plato and Aristotle know him the moment they've seen what he did to the guard, and don't much trust him. Agents: see `../../bible/02-seeker.md`.
 
 **Who else is here.** Only Plato and Aristotle are philosophers. Everybody else is an ordinary citizen of Plato's city, and nobody is a later thinker in disguise.
 
-**The crack.** One crack runs through the whole chapter. It starts as a hair at the foot of the outer wall on page 4 and is wider every time we see it. Until page 20 the wanderer is the only one who looks at it.
+**The crack.** One crack runs through the whole chapter. It starts as a hair at the foot of the outer wall on page 4 and is wider every time we see it. Until page 20 the Seeker is the only one who looks at it.
 
 **His face.** He's wound in sand-coloured cloth, with a ragged brown poncho, a long scarf over his mouth and round goggles. On pages 1 to 6 we see only a strip of him, until the fight pulls the scarf down on page 6. On page 7 he leaves his face bare for Plato, and after that it stays bare, with the scarf round his neck. The inner side of the scarf is royal purple, and it shows only when the other man comes out. When he's ashamed he covers his face again (p. 16).
 
@@ -20,14 +20,14 @@
 
 ## PAGE 2-3 (spread, 4 panels)
 
-**01.02.1** Across both pages. The wasteland. Dry seabed, wind, a pale sky with a thin broken ring arching over it. Half buried in the ground lies a stone face the size of a hill. The wanderer is a speck walking past its lip. He doesn't look back at the cliff.
+**01.02.1** Across both pages. The wasteland. Dry seabed, wind, a pale sky with a thin broken ring arching over it. Half buried in the ground lies a stone face the size of a hill. The Seeker is a speck walking past its lip. He doesn't look back at the cliff.
 
 **01.02.2** Close. His feet, wrapped in rag. One print after another in the dust, and the round mark of the pole beside them.
 
 **01.02.3** Evening. He sits against a rib of rock with his palms open on his knees. Old burn scars across both of them. He's looking at them as if they were news.
 
 **01.02.4** Dawn. He has stood up. Low on the horizon, small and perfectly white, is a city: a flat cone of rings, like a target laid on the ground.
-WANDERER: There.
+SEEKER: There.
 
 ---
 
@@ -36,7 +36,7 @@ WANDERER: There.
 **01.04.1** Wide. He's at the bottom of the outer wall. It's white, seamless and enormous, and he has to lean back to see the top of it.
 
 **01.04.2** He's laid one hand flat on it, like a man touching a horse.
-WANDERER: Oh, well *built.*
+SEEKER: Oh, well *built.*
 
 **01.04.3** Close. Beside his fingers there's a crack in the white, as thin as a hair. Dust runs out of it.
 
@@ -47,22 +47,22 @@ GUARD (off): Hands away from the wall.
 
 ## PAGE 5 (5 panels)
 
-**01.05.1** Two Guardians in smooth white masks and white armour cross their spears in front of the gate. One is a YOUNG GUARD, lean and quick. The other is a BIG GUARD, twice the wanderer's weight.
+**01.05.1** Two Guardians in smooth white masks and white armour cross their spears in front of the gate. One is a YOUNG GUARD, lean and quick. The other is a BIG GUARD, twice the Seeker's weight.
 YOUNG GUARD: What's your metal?
-WANDERER: My what?
+SEEKER: My what?
 
 **01.05.2** The young guard taps the silver disc set in her own breastplate.
 YOUNG GUARD: Gold, silver, bronze or iron. Everyone has one. It says what you're for.
-WANDERER: Then I'm not for anything. I'd like some water.
+SEEKER: Then I'm not for anything. I'd like some water.
 
-**01.05.3** The wanderer, small and ragged, shoulders down, only a strip of sunburnt skin showing between scarf and goggles.
-WANDERER: I've walked for two days. I'll drink it out here, if that's easier.
+**01.05.3** The Seeker, small and ragged, shoulders down, only a strip of sunburnt skin showing between scarf and goggles.
+SEEKER: I've walked for two days. I'll drink it out here, if that's easier.
 
 **01.05.4** The young guard plants the butt of her spear in his chest and shoves.
 YOUNG GUARD: No metal, no gate. Go back where you came from.
 
 **01.05.5** He has rocked back on his heels, and he hasn't gone. Both his hands have closed on the pole.
-WANDERER: Please don't do that again.
+SEEKER: Please don't do that again.
 
 ---
 
@@ -80,8 +80,8 @@ BIG GUARD: Stay down, old man.
 
 **01.06.4** Very close. One eye, wide open and suddenly bright. The scarf has been dragged down. His teeth are sunk in the big guard's bare forearm.
 
-**01.06.5** Biggest panel. The big guard reels back, roaring. The wanderer's up, pole in hand, blood on his mouth. The scarf streams out behind him, and its inner side is royal purple. It's our first sight of his face: plain, open, stubbled, and laughing out loud with joy. It's a different man.
-WANDERER: HA! *Now* we're fighting! Come on! *Both* of you!
+**01.06.5** Biggest panel. The big guard reels back, roaring. The Seeker's up, pole in hand, blood on his mouth. The scarf streams out behind him, and its inner side is royal purple. It's our first sight of his face: plain, open, stubbled, and laughing out loud with joy. It's a different man.
+SEEKER: HA! *Now* we're fighting! Come on! *Both* of you!
 
 **01.06.6** The young guard's spear is spinning away through the air, and she's sitting in the dust, amazed. He has the pole drawn back over his shoulder for the next one.
 PLATO (off): That's enough.
@@ -99,43 +99,43 @@ BIG GUARD: He *bit* me! Like a dog!
 **01.07.3** Plato has taken the arm in both hands and bent close to look at the marks. He's gone quite still.
 PLATO: No. Like a lion.
 
-**01.07.4** The wanderer. The joy has gone out of him all at once. He's winding the scarf back round his neck, purple side in, and he's left his face bare.
-WANDERER: Ariston's boy. You were going to be a wrestler.
+**01.07.4** The Seeker. The joy has gone out of him all at once. He's winding the scarf back round his neck, purple side in, and he's left his face bare.
+SEEKER: You've grown old. I'm glad.
 
 **01.07.5** Plato, close. Whatever he feels, it's a great deal, and not all of it's glad.
 PLATO: The face is wrong. I'd know the rest of you anywhere.
 
-**01.07.6** Aristotle has leaned past him. One brass arm holds a lens in front of the wanderer's eye, which is huge in it.
+**01.07.6** Aristotle has leaned past him. One brass arm holds a lens in front of the Seeker's eye, which is huge in it.
 ARISTOTLE: This? This is *him?*
 
 ---
 
 ## PAGE 8 (7 panels)
 
-**01.08.1** Aristotle walks all the way round the wanderer, a pen already writing. He's fascinated, and he keeps his distance.
-ARISTOTLE: I used you as an example once. I was explaining what history is.
-WANDERER: And what is it?
-ARISTOTLE: One thing after another.
+**01.08.1** Aristotle walks all the way round the Seeker, a pen already writing. He's fascinated, and he keeps his distance.
+ARISTOTLE: I never met you. I only heard the stories, and no two of them agree.
+SEEKER: Which do you believe?
+ARISTOTLE: None. I prefer to look.
 
 **01.08.2** Aristotle to Plato, not troubling to lower his voice.
-ARISTOTLE: You can't mean to let him *in.* Think what became of the last city that loved him.
+ARISTOTLE: You can't mean to let him *in.* You know what he is.
 
-**01.08.3** Plato hasn't taken his eyes off the wanderer.
-PLATO: I think of it every day.
+**01.08.3** Plato hasn't taken his eyes off the Seeker.
+PLATO: Better than you do.
 
-**01.08.4** The wanderer, looking at the ground.
-WANDERER: He's right. You shouldn't trust me.
+**01.08.4** The Seeker, looking at the ground.
+SEEKER: He's right. You shouldn't trust me.
 PLATO: I don't.
 
 **01.08.5** Plato has looked past him, up at the white wall, and at the hair of black in it.
 PLATO: But everything here goes round and comes out the same. Perhaps you needn't. I'd like to see it go differently, once.
 
-**01.08.6** The wanderer asks it quickly, like someone pulling out a splinter.
-WANDERER: Is *he* here?
+**01.08.6** The Seeker asks it quickly, like someone pulling out a splinter.
+SEEKER: Is *he* here?
 PLATO: No.
-WANDERER: What became of him?
+SEEKER: What became of him?
 
-**01.08.7** Plato has turned to the open gate and is holding out an arm for the wanderer to go in ahead of him. We see his back. The two guards have fallen in behind.
+**01.08.7** Plato has turned to the open gate and is holding out an arm for the Seeker to go in ahead of him. We see his back. The two guards have fallen in behind.
 PLATO: You wanted water. Come in. And walk where I can see you.
 
 ---
@@ -144,11 +144,11 @@ PLATO: You wanted water. Come in. And walk where I can see you.
 
 **01.09.1** Nearly the full page, from just inside the gate, with the three men small at the bottom. Kallipolis: ring above white ring, bridges, terraces, orchards, fountains, thousands of calm people in white. No beggars. No market stalls, no colour, no ornament, not one gold thing except the discs. It's the calmest place in the book, and we should want to live there. A dark thread runs up one terrace wall at the edge of the page.
 CAPTION: KALLIPOLIS
-WANDERER: No one's hungry.
+SEEKER: No one's hungry.
 PLATO: No one ever has been.
 
-**01.09.2** Inset at the foot of the page. A long public table, everyone at it with the same clay bowl: barley bread, olives, an onion, a bit of cheese. The wanderer has been handed one too, with a cup of water.
-WANDERER: Is it a fast day?
+**01.09.2** Inset at the foot of the page. A long public table, everyone at it with the same clay bowl: barley bread, olives, an onion, a bit of cheese. The Seeker has been handed one too, with a cup of water.
+SEEKER: Is it a fast day?
 PLATO: It's every day. The rulers eat it too. A city that wants honey soon wants its neighbour's bees.
 
 ---
@@ -156,19 +156,19 @@ PLATO: It's every day. The rulers eat it too. A city that wants honey soon wants
 ## PAGE 10 (5 panels)
 
 **01.10.1** They walk a broad street. Everyone they pass has a disc on the breast: gold, silver, bronze, iron.
-PLATO: You remember how our city chose its generals.
-WANDERER: They voted for whoever talked best.
-PLATO: And look who they got.
+PLATO: You've seen how other cities choose their leaders.
+SEEKER: They pick whoever talks best.
+PLATO: And look who they get.
 
 **01.10.2** Plato has stopped beside a mason and laid a hand on his shoulder. Bronze disc. The mason beams.
 PLATO: Here the wise govern, the brave defend, and the rest make what we need. Each does the one thing he's best at. That's justice.
 
-**01.10.3** The wanderer has bent to look at the mason's disc.
-WANDERER: Who gave you this?
+**01.10.3** The Seeker has bent to look at the mason's disc.
+SEEKER: Who gave you this?
 MASON: The god did, sir. He mixed it into me before I was born.
 
-**01.10.4** The wanderer has raised an eyebrow at Plato. The mason is behind them, back at work.
-WANDERER: Did he?
+**01.10.4** The Seeker has raised an eyebrow at Plato. The mason is behind them, back at work.
+SEEKER: Did he?
 PLATO: No.
 
 **01.10.5** Plato walks on. He isn't ashamed of it, and he isn't proud of it.
@@ -181,8 +181,8 @@ PLATO: It's a lie. I looked for a true thing that would make people content to s
 **01.11.1** A building site. A line of men and women with iron discs haul a white block up a ramp. At the front of the rope is a HAULER, a broad grey-haired woman streaming with sweat.
 ARISTOTLE: Every household needs its tools. Some have no life in them. Some have.
 
-**01.11.2** The wanderer has turned to look at her, slowly.
-WANDERER: Those are people.
+**01.11.2** The Seeker has turned to look at her, slowly.
+SEEKER: Those are people.
 ARISTOTLE: They can follow a reason. They can't come up with one. It's better for them to be used by somebody who can.
 
 **01.11.3** She's heard. She's looking straight at Aristotle over the rope, and she hasn't stopped pulling.
@@ -190,25 +190,25 @@ HAULER: Who cut the stone for your library?
 
 **01.11.4** Aristotle's own hands stay folded. All four brass arms have stopped moving.
 
-**01.11.5** Low, on the ramp. The three have walked on. Under the block, where the haulers' feet are braced, the crack runs across the paving. It's as wide as a finger. The wanderer is looking back at it.
+**01.11.5** Low, on the ramp. The three have walked on. Under the block, where the haulers' feet are braced, the crack runs across the paving. It's as wide as a finger. The Seeker is looking back at it.
 
 ---
 
 ## PAGE 12 (5 panels)
 
 **01.12.1** Biggest panel. The school: an open court full of children, boys and girls, running, building, singing, arguing. They walk on a floor that's a map of the stars. In a corner a teacher draws a circle for a ring of children who can't take their eyes off it.
-WANDERER: Whose are they?
+SEEKER: Whose are they?
 PLATO: Everybody's.
 
-**01.12.2** The wanderer. He's enchanted.
-WANDERER: I mean, whose sons? Who pays for this?
+**01.12.2** The Seeker. He's enchanted.
+SEEKER: I mean, whose sons? Who pays for this?
 ARISTOTLE: No one pays. The city has one purpose, so it has one school, the same for all. We agree about that.
 
-**01.12.3** A small GIRL with an iron disc tugs at the wanderer's poncho and holds up a wooden solid with twenty faces.
+**01.12.3** A small GIRL with an iron disc tugs at the Seeker's poncho and holds up a wooden solid with twenty faces.
 GIRL: It's got twenty sides and they're all the same. I found out *why.*
 
-**01.12.4** The wanderer has got down on his knees in the dust to look at it properly.
-WANDERER: Show me.
+**01.12.4** The Seeker has got down on his knees in the dust to look at it properly.
+SEEKER: Show me.
 
 **01.12.5** Plato watches the two of them. It's the first time he's smiled.
 PLATO: You can't force it into them. It doesn't stay. You let them play, and then you watch what they run toward.
@@ -217,12 +217,12 @@ PLATO: You can't force it into them. It doesn't stay. You let them play, and the
 
 ## PAGE 13 (6 panels)
 
-**01.13.1** The wanderer has got up. His eyes are wet and he doesn't hide it.
-WANDERER: I'd have given anything for this. I'll grant you this. All of it.
+**01.13.1** The Seeker has got up. His eyes are wet and he doesn't hide it.
+SEEKER: I'd have given anything for this. I'll grant you this. All of it.
 
 **01.13.2** A bell. Children in line. A teacher is going along it, changing a boy's bronze disc for a silver one. The boy glows.
 ARISTOTLE: And once they're sorted, they go up or down.
-WANDERER: *Sorted.*
+SEEKER: *Sorted.*
 
 **01.13.3** The small girl again, looking at her iron disc. The teacher has gone past her.
 
@@ -243,8 +243,8 @@ SFX: tk
 **01.14.1** The training yard. Guardians fight in pairs, men and women alike, stripped to tunics, fast and very good. In the middle the CAPTAIN, a scarred woman of forty, throws a man twice her size.
 PLATO: You'd keep half of your army at home to mind the wool. I don't.
 
-**01.14.2** The wanderer, honestly struck by it.
-WANDERER: She'd have broken Sparta's line.
+**01.14.2** The Seeker, honestly struck by it.
+SEEKER: She'd break any line you sent her at.
 PLATO: A bald man and a hairy man can both mend shoes. So can a woman. So can she command.
 
 **01.14.3** Aristotle, who doesn't like it at all.
@@ -261,18 +261,18 @@ SCOREKEEPER: There it is.
 
 ## PAGE 15 (5 panels)
 
-**01.15.1** The Captain has thrown the wanderer a wooden sword. He's holding it as if it were someone else's.
+**01.15.1** The Captain has thrown the Seeker a wooden sword. He's holding it as if it were someone else's.
 CAPTAIN: You bit one of mine. Let's see if you can do anything else.
-WANDERER: I'd rather not. I'm not good company when I fight.
+SEEKER: I'd rather not. I'm not good company when I fight.
 
 **01.15.2** She hits him across the mouth.
 
 **01.15.3** Big. The scarf whips loose, purple side out, and he's *there.* Sword and pole together, all speed and joy, and the whole yard is turning to look.
-WANDERER: *THERE you are!* Don't be kind to me! AGAIN!
+SEEKER: *THERE you are!* Don't be kind to me! AGAIN!
 
 **01.15.4** They're flying at each other. She's as good as he is, and she's begun to grin.
 CAPTAIN: Who *taught* you?
-WANDERER: Everyone who ever beat me! There were four!
+SEEKER: Everyone who ever beat me! There were four!
 
 **01.15.5** From above. He's got her sword and she's on one knee, and he has turned away from her with his arms spread wide to the crowd, drinking it in. They're roaring.
 
@@ -283,13 +283,13 @@ WANDERER: Everyone who ever beat me! There were four!
 **01.16.1** The Captain, still on her knee, looks up at him. She isn't angry. She's worked something out.
 CAPTAIN: You'd won. Why did you look at *them?*
 
-**01.16.2** The wanderer, arms still half raised. It's gone in.
+**01.16.2** The Seeker, arms still half raised. It's gone in.
 
 **01.16.3** A long crack runs clean across the yard, between his feet and hers. The roaring stops. Everyone looks at the ground and then, together, looks away.
 CAPTAIN: It's nothing. It does that.
 
-**01.16.4** The wanderer has pulled the scarf up over his face. He crouches and puts his whole hand down inside the crack. Behind him Plato is watching, and he knows.
-WANDERER: How long has it done that?
+**01.16.4** The Seeker has pulled the scarf up over his face. He crouches and puts his whole hand down inside the crack. Behind him Plato is watching, and he knows.
+SEEKER: How long has it done that?
 
 ---
 
@@ -299,9 +299,9 @@ WANDERER: How long has it done that?
 PLATO: No child here knows its father and no father knows his child. So every man of that age is its father. No heirs. No feuds.
 
 **01.17.2** A WOMAN with a silver disc walks between the cradles, looking into every one of them.
-WANDERER: What's she looking for?
+SEEKER: What's she looking for?
 PLATO: She's come to feed them.
-WANDERER: That isn't what she's doing.
+SEEKER: That isn't what she's doing.
 
 **01.17.3** Aristotle for once isn't enjoying himself.
 ARISTOTLE: I've told him. What belongs to everyone is looked after by no one. I'd rather be one man's real cousin than a son like that.
@@ -309,7 +309,7 @@ ARISTOTLE: I've told him. What belongs to everyone is looked after by no one. I'
 **01.17.4** A young NURSE, proud of her work, has a cradle on her hip and is swapping it with another.
 NURSE: We change them round every night, sir. So that no one gets fond.
 
-**01.17.5** A baby has got hold of the wanderer's finger with its whole hand. The crack goes down the wall behind the cradle.
+**01.17.5** A baby has got hold of the Seeker's finger with its whole hand. The crack goes down the wall behind the cradle.
 
 ---
 
@@ -324,32 +324,32 @@ HERALD: The rule's the same for everyone.
 
 **01.18.3** Behind the urn. A CLERK, slim, with a very good smile, slides one tile out of his sleeve and one in.
 
-**01.18.4** The wanderer has caught his wrist. He isn't rough about it.
-WANDERER: The lots are fixed.
+**01.18.4** The Seeker has caught his wrist. He isn't rough about it.
+SEEKER: The lots are fixed.
 CLERK: Naturally. It's the best thing in the city. They blame their luck, and never us.
 
 **01.18.5** Plato.
-PLATO: You used to breed horses. Did you leave the mares to *chance?*
+PLATO: No one who breeds horses leaves the mares to *chance.*
 
-**01.18.6** The wanderer, close. It's true, and he hates it.
-WANDERER: They were horses.
+**01.18.6** The Seeker, close. It's true, and he hates it.
+SEEKER: Those are horses.
 
 ---
 
 ## PAGE 19 (6 panels)
 
 **01.19.1** A narrow lane behind the nursery. At the end of it there's a small plain door with no handle. An old DOORKEEPER sits on the ground beside it.
-WANDERER: What's in there?
+SEEKER: What's in there?
 
 **01.19.2** Neither of them answers. It's the first time today they've both been silent.
 DOORKEEPER: The ones who came out wrong.
 
-**01.19.3** The wanderer looks from one to the other.
+**01.19.3** The Seeker looks from one to the other.
 PLATO: The weak. The crooked. They're put away. No one is told where.
 ARISTOTLE: On that, we agree.
 
-**01.19.4** The wanderer, quietly.
-WANDERER: That isn't just.
+**01.19.4** The Seeker, quietly.
+SEEKER: That isn't just.
 
 **01.19.5** Plato, wry and tired. It's meant to sting, and he means it kindly.
 PLATO: Isn't it? Then you've found out what justice is. I wrote ten books about it, and I'd hoped you had got further.
@@ -361,7 +361,7 @@ PLATO: Isn't it? Then you've found out what justice is. I wrote ten books about 
 ## PAGE 20 (5 panels)
 
 **01.20.1** Evening. The rulers' house, a bare room with a plain table. A dozen RULERS, men and women in plain white, are eating barley bread and olives. There's a crack in the ceiling as wide as an arm, and everybody has moved their chairs to avoid it.
-WANDERER: The city's coming down.
+SEEKER: The city's coming down.
 
 **01.20.2** A YOUNG RULER has stopped with the loaf in the air.
 YOUNG RULER: It never has before.
@@ -379,12 +379,12 @@ ARISTOTLE: One good man rules. Then a few good men. Then the rich. Then one stro
 
 ## PAGE 21 (6 panels)
 
-**01.21.1** The wanderer has put out a hand and stopped the wheel.
-WANDERER: And then?
+**01.21.1** The Seeker has put out a hand and stopped the wheel.
+SEEKER: And then?
 ARISTOTLE: The crowd gets frightened, and it goes looking for one good man.
 
-**01.21.2** The wanderer to Plato, across the brass.
-WANDERER: You said this one was run properly.
+**01.21.2** The Seeker to Plato, across the brass.
+SEEKER: You said this one was run properly.
 PLATO: It is. It's the best there can be. It says so in my book, and so does this: whatever has a beginning has an end. [QUOTE: Plato, Republic VIII 546, paraphrased]
 
 **01.21.3** The rulers round the table. They've gone the colour of the wall. Only the young one speaks.
@@ -393,8 +393,8 @@ YOUNG RULER: Can't it be mended?
 **01.21.4** Aristotle leans in, his face lit from below by the brass.
 ARISTOTLE: It can be slowed. Watch the small things. It's always something small, a lawsuit or a love affair. But you can't stop it.
 
-**01.21.5** The wanderer has stood up. He's taken his pole from the wall.
-WANDERER: You've known all along. And you let them think it would last.
+**01.21.5** The Seeker has stood up. He's taken his pole from the wall.
+SEEKER: You've known all along. And you let them think it would last.
 
 **01.21.6** Plato hasn't moved. Dust is falling on his bread.
 PLATO: Would *you* have told them?
@@ -403,13 +403,13 @@ PLATO: Would *you* have told them?
 
 ## PAGE 22 (5 panels)
 
-**01.22.1** Night. The lane and the small door. The crack in the frame is as wide as a hand now, and lamplight falls through it in a stripe across the wanderer's face. The singing is clear.
+**01.22.1** Night. The lane and the small door. The crack in the frame is as wide as a hand now, and lamplight falls through it in a stripe across the Seeker's face. The singing is clear.
 
 **01.22.2** The doorkeeper is still sitting there. He looks up at him.
 DOORKEEPER: I've sat here a year. I know it's wrong, and every night I decide to do something about it tomorrow.
 
-**01.22.3** The wanderer has set the end of his pole into the crack.
-WANDERER: Hold the lamp.
+**01.22.3** The Seeker has set the end of his pole into the crack.
+SEEKER: Hold the lamp.
 
 **01.22.4** Big. He throws all his weight on it. The scarf has come loose and the purple is showing, but he isn't smiling. The whole wall is going.
 SFX: KRRAAAK
@@ -462,16 +462,16 @@ BIG GUARD: Somebody take charge! *Anybody!*
 
 ## PAGE 25 (5 panels)
 
-**01.25.1** The wanderer, up on a broken column, hauls a child clear of the crack. The crowd below has seen him.
+**01.25.1** The Seeker, up on a broken column, hauls a child clear of the crack. The crowd below has seen him.
 MAN IN CROWD: Him! He opened the door!
 
 **01.25.2** Faces, torches, hands. They're reaching up.
 CROWD: Him! *Him!* HIM!
 
-**01.25.3** The wanderer, close. He hasn't heard a crowd make that sound in a long, long time.
+**01.25.3** The Seeker, close. He hasn't heard a crowd make that sound in a long, long time.
 
 **01.25.4** The biggest panel. The scarf flies out behind him like a banner, all its purple blazing in torchlight. He's taller than he's ever looked, one arm out over them all.
-WANDERER: Then *stand still* and I'll save you! Hold hands with whoever's next to you! Nobody falls while I'm up here!
+SEEKER: Then *stand still* and I'll save you! Hold hands with whoever's next to you! Nobody falls while I'm up here!
 
 **01.25.5** The square. They've done it. Ten thousand people have gone silent and still. The crack has *stopped.* A single stone rocks on the edge and doesn't fall.
 
@@ -479,25 +479,25 @@ WANDERER: Then *stand still* and I'll save you! Hold hands with whoever's next t
 
 ## PAGE 26 (7 panels)
 
-**01.26.1** The wanderer, breathing hard, grinning. It's worked.
-WANDERER: Ha! *Look* at that!
+**01.26.1** The Seeker, breathing hard, grinning. It's worked.
+SEEKER: Ha! *Look* at that!
 
 **01.26.2** What he sees: thousands of upturned faces, all with exactly the same look on them, waiting to be told.
 
 **01.26.3** Plato and Aristotle, at the foot of the column. Aristotle's holding up the brass wheel. It has stopped. The figure at the top is the sixth one, the one that was turned away from us. It's a man with a long scarf flying.
 ARISTOTLE: There. Just as I said. It always comes round to him.
 
-**01.26.4** Plato, looking up at the wanderer. He isn't angry. He's been here before.
-PLATO: It will hold, for as long as you stay up there. This is where it went wrong the last time.
+**01.26.4** Plato, looking up at the Seeker. He isn't angry. He's been here before.
+PLATO: It will hold, for as long as you stay up there. This is where it always goes wrong.
 
-**01.26.5** The wanderer. The grin's gone.
-WANDERER: He asked me a question once, and I ran away from it for the rest of my life.
+**01.26.5** The Seeker. The grin's gone.
+SEEKER: He asked me a question once, and I ran away from it.
 
 **01.26.6** He's climbing down. All four of Aristotle's brass arms have stopped moving.
 ARISTOTLE: He's getting *down.*
 
 **01.26.7** He's wound the scarf back round his neck, purple side in, and left his face bare. He's just a plain man in a crowd, asking the person next to him.
-WANDERER: What's justice?
+SEEKER: What's justice?
 
 ---
 
@@ -543,8 +543,8 @@ SFX: (none. It's silent.)
 
 ## PAGE 30 (5 panels)
 
-**01.30.1** The wanderer, flat on the edge of what's left, has the lame girl by one wrist and her mother has him by the ankles. Behind them the sky is full of cities.
-WANDERER: I've got you! I've *got* you!
+**01.30.1** The Seeker, flat on the edge of what's left, has the lame girl by one wrist and her mother has him by the ankles. Behind them the sky is full of cities.
+SEEKER: I've got you! I've *got* you!
 
 **01.30.2** On the last piece to go, the one with the legs, Aristotle strides along the rail as it steps over them. He's calling down, radiant.
 ARISTOTLE: I shall do it *properly!*
@@ -554,28 +554,28 @@ SFX: doom. doom. doom.
 
 **01.30.4** Quiet. A few dozen people are left on the bare round foundation: the old woman from behind the door, the mason, the Captain. They're picking through stones. Nobody's crying yet.
 
-**01.30.5** The wanderer, on his knees, has picked something up. It's the wooden solid with twenty faces. He's looking round for the girl who made it, and she isn't there.
+**01.30.5** The Seeker, on his knees, has picked something up. It's the wooden solid with twenty faces. He's looking round for the girl who made it, and she isn't there.
 
 ---
 
 ## PAGE 31 (6 panels)
 
-**01.31.1** Plato is sitting on a step that no longer leads anywhere. The wanderer has come to stand in front of him.
-WANDERER: It didn't go differently.
+**01.31.1** Plato is sitting on a step that no longer leads anywhere. The Seeker has come to stand in front of him.
+SEEKER: It didn't go differently.
 PLATO: The city didn't. It was always going to fall. *You* got down.
 
-**01.31.2** The wanderer, holding the wooden solid.
-WANDERER: The school was right. I'll grant you that. I'll fight anyone who says it wasn't.
+**01.31.2** The Seeker, holding the wooden solid.
+SEEKER: The school was right. I'll grant you that. I'll fight anyone who says it wasn't.
 
-**01.31.3** The wanderer.
-WANDERER: But not the door. Nobody gets put behind the door.
+**01.31.3** The Seeker.
+SEEKER: But not the door. Nobody gets put behind the door.
 PLATO: Then you'll need to know why not. I never did find a good enough answer.
 
 **01.31.4** Both of them, looking at the smoking horizon.
 PLATO: They'll each build it again, you know. Each round one true thing. And each of them will have a door.
 
-**01.31.5** The wanderer has laid the pole across his shoulder.
-WANDERER: You didn't answer me at the gate. What became of him?
+**01.31.5** The Seeker has laid the pole across his shoulder.
+SEEKER: You didn't answer me at the gate. What became of him?
 
 **01.31.6** Plato, close. For a moment he looks like a young man who's just been told something terrible.
 PLATO: Ask me when you've seen what they've made. You'll understand it better. And you'll like me less.
@@ -584,7 +584,7 @@ PLATO: Ask me when you've seen what they've made. You'll understand it better. A
 
 ## PAGE 32 (splash)
 
-**01.32.1** Full page. The wanderer from behind, small, pole on his shoulder, walking out over the cracked plain into the sunrise. All along the horizon, from one edge of the page to the other, stand the fourteen new cities: the one on legs, the giant, the forest, the chimneys, the clockwork, the white tower, the two peaks, the hedges, the rooftops, the great dusk-coloured capital, the black cathedral, the glass hill, the lit street, the neon terrace. None of them is near.
+**01.32.1** Full page. The Seeker from behind, small, pole on his shoulder, walking out over the cracked plain into the sunrise. All along the horizon, from one edge of the page to the other, stand the fourteen new cities: the one on legs, the giant, the forest, the chimneys, the clockwork, the white tower, the two peaks, the hedges, the rooftops, the great dusk-coloured capital, the black cathedral, the glass hill, the lit street, the neon terrace. None of them is near.
 
 ---
 
@@ -595,12 +595,13 @@ PLATO: Ask me when you've seen what they've made. You'll understand it better. A
 - **The wheel.** Aristotle lists six kinds of government, three good and three spoiled (*Politics* III.7; ours leaves out the sixth), and gives a sequence that runs from kings to the best men, the rich, tyrants and democracy (III.15). Plato describes his own perfect city falling through four worse ones (*Republic* VIII). Closing it into a full circle is our joining-up. The classic version of the circle is by a later Greek, Polybius (*Histories* VI).
 - **Aristotle disagreed** that cities fall in a fixed order, and said so about Plato (*Politics* V.12). In the comic he's surer of it than he was in life.
 - **The food.** In *Republic* II the first, healthy city lives on barley, wheat, salt, olives, cheese, onions and figs. Plato's brother calls it a city of pigs and asks for sauces. The richer city that follows is described as having a fever, and it ends up needing its neighbours' land.
-- **Check against a printed edition before this page is lettered:** *Politics* V.12, and the line on deformed children in *Politics* VII.16. Plato's wrestling comes from Diogenes Laertius, who wrote centuries later.
-- **Who the wanderer is** isn't on this page. There's one honest clue on page 7, for anyone who's read the same old book as Plato.
+- **Check against a printed edition before this page is lettered:** *Politics* V.12, and the line on deformed children in *Politics* VII.16.
+- **Who the Seeker is** isn't on this page.
 - **Invented:** the rebirths, the planet, everyone's jobs, the people living behind the door, and nearly every word spoken.
 
 ## Choices I made
 - **They know him by the bite.** Plutarch (*Alcibiades* 2) tells it of his boyhood: losing a wrestling match, he bit the other boy's arms. "You bite as women do." "No, as lions do." Plato gives the answer here, and no one explains it. That story and this note stay out of the printed book.
+- **Nothing points at who he was** (the author, 26 Dec 2026). Lines about generals, Sparta, horses, a ruined city and Aristotle's use of him as an example are gone. "Like a lion" stays because Plato has to know him by something, and it's the one line left that a reader of Plutarch could trace.
 - **They let him in because he's a risk.** Everything else goes round the wheel the same way every time. Plato hopes that he might not. On page 26 he climbs down, and that's the thing that went differently.
 - **The collapse is the wheel itself, run in a day and a night.** The city would have fallen anyway.
 - **The fourteen pieces have no names on them,** and none of the later philosophers is pointed out.

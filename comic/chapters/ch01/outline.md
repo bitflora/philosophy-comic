@@ -1,7 +1,7 @@
 # Ch01: The Best City There Is
 
 **Ruler:** Plato (UPSTREAM). **City:** Kallipolis. **On the wheel:** all of it, in a day. **Pages:** 32
-**In one line:** Plato and Aristotle show the wanderer round a perfect city while it cracks under their feet.
+**In one line:** Plato and Aristotle show the Seeker round a perfect city while it cracks under their feet.
 **The question:** if a city is good for nearly everyone in it, what do you owe the ones behind the door?
 **Wow picture:** the city comes open like a flower, each piece already turning into another city (pp. 28-29).
 
@@ -15,15 +15,15 @@
 | 9 | Plain food for everyone | Nobody's ever been hungry | Nobody's ever tasted honey |
 | 10 | The metals | Everyone's proud of their work | It's a lie, and Plato says so |
 | 11 | Who does the hauling | The city gets built | "Those are people" |
-| 12-13 | One school for all | Al would have given Athens for it | Then they're sorted, and the music's cut |
+| 12-13 | One school for all | The Seeker would have given Athens for it | Then they're sorted, and the music's cut |
 | 14-16 | Women as guardians | The Captain is the best there is | "A little weaker" in all of it |
 | 17 | Children in common | No heirs, no feuds | A mother looking in every cradle |
 | 18 | The wedding lots | Nobody can feel hard done by | They're fixed, and it's breeding |
 | 19 | The small door | Nothing | Both guides agree about it |
 
 4. **The wheel** (20-21): Aristotle explains why every city falls, and Plato has known all along.
-5. **The door** (22-23): Al opens it. The discs come off.
-6. **The wheel turns** (24-26): five governments in a day, then the crowd turns to Al. The city holds. He climbs down.
+5. **The door** (22-23): the Seeker opens it. The discs come off.
+6. **The wheel turns** (24-26): five governments in a day, then the crowd turns to the Seeker. The city holds. He climbs down.
 7. **"What's justice?"** (27-29): nine citizens answer and a silent spread.
 8. **After** (30-32): what he saved, what he didn't, what Plato won't tell him, and fourteen cities on the horizon.
 

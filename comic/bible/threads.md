@@ -11,14 +11,14 @@ So this is a workbench. **Every chapter writer adds to it.** Don't settle anythi
 - Whether the wheel can be stopped, or got off.
 - Whether Plato ever leaves his foundation.
 - What comes after ch15.
-- Whether the comic ever says who the wanderer is.
+- When the comic says who the Seeker is, and whether it says it outright. Not in ch1 to ch5.
 - Who built the giant ruins in the waste.
 
 ## Running threads
 | Thread | Opened | State |
 |---|---|---|
 | "What became of him?" | ch1 | Plato has promised an answer. Due in ch15 |
-| The girl with the twenty-sided solid | ch1 | On one of the pieces. Al has the solid |
+| The girl with the twenty-sided solid | ch1 | On one of the pieces. The Seeker has the solid |
 | The minute he held the city still | ch1 | Several future rulers were in the square. Ch1 doesn't show them. They'll want it |
 | Whether it can go differently | ch1 | He climbed down. Plato saw it |
 | The brass wheel | ch1 | Aristotle took it with him |

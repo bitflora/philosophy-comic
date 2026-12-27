@@ -18,7 +18,7 @@ The dinosaur baron. A courteous gentleman in a full wig and a yellow duster, wit
 ## Visual design
 Silhouette: a gentleman in a full-bottomed wig on a tyrannosaur, with a chain whirling overhead. Map cream, hedge green and the yellow of coat and parrot. Lines of light divide the inside of every panel.
 
-**Entrance:** an open meadow, and a cup of water starts to shake. A fence of light goes up on the left, another on the right. The tyrannosaur steps over the third, and a polite voice from on top of it asks the wanderer whose land he thinks he is on.
+**Entrance:** an open meadow, and a cup of water starts to shake. A fence of light goes up on the left, another on the right. The tyrannosaur steps over the third, and a polite voice from on top of it asks the Seeker whose land he thinks he is on.
 
 ## The city
 Everyone here is free, equal and has signed something. The parliament is real. So is the religious tolerance, up to a point. The plantations are over a hill that the tour does not climb, and the law says the hill was empty when they found it.
@@ -38,11 +38,11 @@ You own yourself. Government is a trust, and when it betrays you, you may throw 
 A hypocrite whose best idea is better than he was. The comic keeps the idea and evicts the landlord. It puts Brewer's defence in his own mouth, fairly, then lets someone else reply.
 
 ## The battle
-**In one line:** a chase on dinosaurs through a maze of burning fences that is getting smaller. The wanderer is riding too, bareback.
+**In one line:** a chase on dinosaurs through a maze of burning fences that is getting smaller. The Seeker is riding too, bareback.
 
 Style: **Appropriation.** Anything he improves is his and obeys him. If he sharpens your sword, it is his sword. If he sets your broken arm, so is the arm. The fences close in while he is being helpful. A woman from over the hill declares, in his words, that the trust is dissolved. The people who broke the animals in whistle, and the tyrannosaur sits down and tips him off. It was never his work.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Nobody is born with a saddle on. Power needs consent.
 - **"But not that":** "Nobody" had better mean nobody.
 - **Shape:** The Hand: returns a thing to whoever really made it.
@@ -56,7 +56,7 @@ Abena, who has read the Second Treatise more carefully than its author.
 
 "Every man has a property in his own person. ...Close the window. They are singing in the field again."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 The parrot repeats what a crowd once shouted at him, "Him! Him! HIM!", and Locke does not know where it learned that. The name itself is never said. RECORD: Spartan troops at Decelea, where he had advised them to build a fort, drew off some twenty thousand slaves from Athens.† So he has freed more people than any man in the book, and he did it to hurt their owners. Here the diggers rise, and for once he asks them what they want.

@@ -10,7 +10,7 @@ It has no name yet. Contains no secrets.
 - Time runs unevenly out in the waste. Some cities have had a season since ch1 and some have had generations.
 
 ## The cave
-Al comes out of it on page 1. That's all. It isn't a mystery, nobody runs it, and no one goes back. (Plato may mention the cave in his book, as any reader would.)
+The Seeker comes out of it on page 1. That's all. It isn't a mystery, nobody runs it, and no one goes back. (Plato may mention the cave in his book, as any reader would.)
 
 ## The rulers
 - Each is a **philosopher reborn.** They remember dying and they remember what they wrote. What they *did*, they remember badly, or claim to. Nobody knows why they came back, and it isn't a question the story is asking.

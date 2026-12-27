@@ -18,7 +18,7 @@ An alien, and nobody in town minds. The stout, merry gentleman in the salmon coa
 ## Visual design
 Silhouette: a comfortable pear shape breaking up into wings at one edge. Salmon, claret and baize green. Ivory billiard balls orbit him like moons and strike each other without ever touching.
 
-**Entrance:** somebody throws a bottle at a fat man in a tavern. His face opens like a flock taking off. He is sitting at the wanderer's table, holding the bottle, and a last few pieces of his smile are still arriving.
+**Entrance:** somebody throws a bottle at a fat man in a tavern. His face opens like a flock taking off. He is sitting at the Seeker's table, holding the bottle, and a last few pieces of his smile are still arriving.
 
 ## The city
 This is the friendliest town on the planet, and nothing in it is guaranteed. Bread has always nourished; today it may not. Dropped cups usually fall. People get by on habit, backgammon and good company, and bet on sunrise. On the wall of the club hangs one framed footnote that members walk past quickly.
@@ -41,9 +41,9 @@ The best dinner companion in the roster, and the sharpest case of a mind failing
 ## The battle
 **In one line:** a bar fight with an alien swarm, in a room where causes have stopped having effects.
 
-Style: **Broken causation.** Your sword hits and nothing follows. He snaps his fingers and a tower falls down. Every rule you have learned about fighting is only a habit. The wanderer survives by having no habits. He is beaten to the winning line by a Jamaican poet who asks the great skeptic for his evidence and waits.
+Style: **Broken causation.** Your sword hits and nothing follows. He snaps his fingers and a tower falls down. Every rule you have learned about fighting is only a habit. The Seeker survives by having no habits. He is beaten to the winning line by a Jamaican poet who asks the great skeptic for his evidence and waits.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** I cannot prove I am the one who did it.
 - **"But not that":** I will answer for it anyway.
 - **Shape:** The Flock: scatters him and brings him back.
@@ -57,7 +57,7 @@ Francis, a poet and mathematician from Jamaica. He is modeled on Francis William
 
 "The sun has risen every day of my life. That is a habit, sir. It is not a promise."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 The kindest way out that anybody ever offers him. There is no self, only a bundle, so there is nobody to be guilty. A man who became a Spartan in Sparta and a Persian in Persia has reason to believe it. He could stop being Alcibiades by supper. He chooses to go on. Hume is not offended: "I never caught the fellow either."

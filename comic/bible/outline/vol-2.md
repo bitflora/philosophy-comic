@@ -3,7 +3,7 @@
 He's stopped trusting his own judgement, so he goes looking for somebody else's.
 
 **Ch6. The Tower of Cogito. Descartes (ENEMY).**
-A porcelain tower in a dead white plain. Every morning people prove they're awake. The streets are full of animals with keys in their backs, and when they scream the guides say it's only the springs. A machine that doubts everything gets its hooks into Al, because half of what's said about him was never proved.
+A porcelain tower in a dead white plain. Every morning people prove they're awake. The streets are full of animals with keys in their backs, and when they scream the guides say it's only the springs. A machine that doubts everything gets its hooks into the Seeker, because half of what's said about him was never proved.
 - **On the wheel:** A few, who can prove it.
 - **Wow:** A dog bleeding real blood, standing over a clockwork girl, and it won't move.
 - **Erratum:** **D** He cut open live animals and said that they were machines.
@@ -20,7 +20,7 @@ A forest of glass and moss where nothing's separate: hurt a tree and your own ar
 - **Grant / not that:** "Understanding is stronger than hatred." / "Then understand your own page about women."
 - **Shape / Clause:** The Lens: he can't hate what he's understood.
 - **Showing:** He and the stout man, walking and arguing.
-- **Arc:** A mob comes. Spinoza goes out to it with a placard. **Al gets it wrong:** he makes a fine speech, it's the wrong crowd, and the glass burns. Spinoza lives, and starts grinding again.
+- **Arc:** A mob comes. Spinoza goes out to it with a placard. **The Seeker gets it wrong:** he makes a fine speech, it's the wrong crowd, and the glass burns. Spinoza lives, and starts grinding again.
 
 **Ch8. The Catalogue. Aristotle (ENEMY).**
 A museum on colossal legs, where everything has its drawer. Upstairs people study and flourish. In the leg wells, "tools that breathe" turn the cranks. The other guide from ch1 is delighted to have the specimen back, and names him: a wanderer, an animal without a city. His hands stop working.
@@ -30,17 +30,17 @@ A museum on colossal legs, where everything has its drawer. Upstairs people stud
 - **Grant / not that:** "Look closely at the thing itself, and practise until you're good." / "You looked closely at everything except the woman turning the crank."
 - **Shape / Clause:** The Mean: no extremes, so he can't go all out.
 - **Showing:** A death sentence read to an empty chair.
-- **Arc:** A crank-worker, known only as Doule 44, has found the error in his system, and she wins the argument. She's read the pamphlet. She picks her own name. Aristotle loses the wheel, and Al takes one brass figure from it.
+- **Arc:** A crank-worker, known only as Doule 44, has found the error in his system, and she wins the argument. She's read the pamphlet. She picks her own name. Aristotle loses the wheel, and the Seeker takes one brass figure from it.
 
 **Ch9. Enclosure. Locke (ENEMY).**
-Green hedges, a real parliament, and everybody's free and equal and has signed something. The tour doesn't climb the hill, and Al notices that and says nothing, because he's tired and they've been kind. Over it are the plantations. A parrot keeps shouting what the crowd shouted in ch1: "Him! *Him!* HIM!"
+Green hedges, a real parliament, and everybody's free and equal and has signed something. The tour doesn't climb the hill, and the Seeker notices that and says nothing, because he's tired and they've been kind. Over it are the plantations. A parrot keeps shouting what the crowd shouted in ch1: "Him! *Him!* HIM!"
 - **On the wheel:** Everyone who owns something.
 - **Wow:** Locke's patchwork limbs, which are other people's work, resign one after another.
 - **Erratum:** **D** Slave-trading stock, and work on Carolina's constitution. **P** How far he was responsible.
 - **Grant / not that:** "Nobody's born with a saddle on. Power needs consent." / ""Nobody" had better mean nobody."
 - **Shape / Clause:** The Hand: he can't use what he hasn't earned.
 - **Showing:** Twenty thousand slaves walking out at night.
-- **Arc:** **He's late, and it costs people.** Abena reads Locke's own words back to him and declares the trust dissolved. For once Al asks people what they want. Some of them want Marx.
+- **Arc:** **He's late, and it costs people.** Abena reads Locke's own words back to him and declares the trust dissolved. For once the Seeker asks people what they want. Some of them want Marx.
 
 **Ch10. Königsuhr. Kant (RIVAL).**
 A clockwork city on rails, where nobody lies and nobody's used. It's the most respectful place in the book. Somebody asks him politely whether he was ever married, and he can't lie here. Kant doesn't raise his voice. He explains exactly what was done to her.

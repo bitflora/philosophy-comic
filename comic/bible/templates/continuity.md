@@ -4,7 +4,7 @@
 - Place and direction of travel:
 - Time passed:
 - Who's with him:
-- Wanderer's condition (injuries, clothes):
+- Seeker's condition (injuries, clothes):
 - On the pole:
 - In the satchel:
 

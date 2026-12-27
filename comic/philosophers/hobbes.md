@@ -18,7 +18,7 @@ A war machine a mile high, in the shape of a crowned king. Its muscles are his c
 ## Visual design
 Silhouette: the famous frontispiece as a giant robot, a king rising behind the hills with sword and crozier. Engraver's cross-hatching that resolves, on a splash page, into riveted plates, and behind every plate a face. Iron gray and one gold crown. The sword is as long as a street.
 
-**Entrance:** the wanderer walks toward a mountain with a gold crown on it. Two furnace doors open in it, and they are its eyes. It stands up.
+**Entrance:** the Seeker walks toward a mountain with a gold crown on it. Two furnace doors open in it, and they are its eyes. It stands up.
 
 ## The city
 There is peace in Commonwealth. It is total. You join the body at sixteen and are safe for life, inside an arm or a rib. Outside is the war of all against all, which he displays through a window. The window is painted.
@@ -40,9 +40,9 @@ A coward's masterpiece, and the comic says that with sympathy. Fear is a real re
 ## The battle
 **In one line:** a man with a pole against a robot a mile high, and he cannot hurt it, because it is full of people.
 
-Style: **Kaiju.** The giant grows with fear, and everybody in it strikes as one. The wanderer fights a mountain he must not hurt, because it is made of people. He climbs it, telling each face the same thing: turn around and look out. When enough of them do, the giant has nothing to stand on, and there is only an old man in a chair.
+Style: **Kaiju.** The giant grows with fear, and everybody in it strikes as one. The Seeker fights a mountain he must not hurt, because it is made of people. He climbs it, telling each face the same thing: turn around and look out. When enough of them do, the giant has nothing to stand on, and there is only an old man in a chair.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Fear is real, and people need to be safe from each other.
 - **"But not that":** From each other, then, and also from you.
 - **Shape:** The Covenant: locks two willing people's strength together, and fails if either was coerced.
@@ -56,10 +56,10 @@ Wallis, a mathematician who has been heckling the giant for 25 years about squar
 
 "Let go of your neighbor's hand, child, and you will hear what I hear. Then you will beg to take it back."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-The ruler who knows most about him. RECORD: Hobbes made the first great English translation of Thucydides straight from the Greek, and the wanderer is in it from end to end.† He built the Commonwealth so that there would never be another one: a gifted man, an assembly and a good speech. And he was somewhere in the crowd on the last night of Kallipolis. He saw one man stop the whole crowd with a sentence, and then climb down. "You had them. They were safe. Why did you let go?" There is no easy reply to it.
+The ruler who knows most about him. RECORD: Hobbes made the first great English translation of Thucydides straight from the Greek, and the Seeker is in it from end to end.† He built the Commonwealth so that there would never be another one: a gifted man, an assembly and a good speech. And he was somewhere in the crowd on the last night of Kallipolis. He saw one man stop the whole crowd with a sentence, and then climb down. "You had them. They were safe. Why did you let go?" There is no easy reply to it.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

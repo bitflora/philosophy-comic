@@ -41,9 +41,9 @@ The principle is right and he broke it in his own lecture notes. The comic uses 
 ## The battle
 **In one line:** a tiny man throwing planets, and every punch comes back from everyone in the city.
 
-Style: **Universal law.** Whatever you do becomes what everybody does. Throw a punch and every fist in the city swings, including at you. The only winning moves are ones you could wish on everyone. The wanderer finds one: he helps an opponent up.
+Style: **Universal law.** Whatever you do becomes what everybody does. Throw a punch and every fist in the city swings, including at you. The only winning moves are ones you could wish on everyone. The Seeker finds one: he helps an opponent up.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Nobody is merely a tool, ever.
 - **"But not that":** Then say it to the people in your footnotes.
 - **Shape:** The End: makes one person impossible to use as shield, hostage or weapon.
@@ -57,7 +57,7 @@ Lampe, his servant, who actually winds the clocks. A geographer with a corrected
 
 "Say it again, slowly. If every man on the planet did as you are doing now, would there be a planet?"
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 He is not able to lie here, and somebody asks politely whether he was ever married. "Yes." And was she happy? RECORD: when Hipparete went to the court to divorce him, he picked her up and carried her home through the marketplace, and nobody dared to stop him. Kant does not raise his voice. He explains exactly what was done to her, in terms of ends and means, and it is the worst quarter of an hour of the volume.

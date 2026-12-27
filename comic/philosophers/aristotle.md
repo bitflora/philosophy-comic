@@ -43,11 +43,11 @@ Look before you theorise. A good life is an activity practised over years, not a
 A villain because of the leg wells, not because of the lectures. He saw everything except the people carrying him. The horror is how reasonable he sounds: he will revise his view of eels on new evidence, but not this.
 
 ## The battle
-**In one line:** a cyborg on a warship-sized octopus chases the wanderer through a museum that is walking.
+**In one line:** a cyborg on a warship-sized octopus chases the Seeker through a museum that is walking.
 
-Style: **Classification.** Once he defines you, you can only do what your kind does. He names the wanderer "a wanderer: an animal without a city", and the wanderer's hands stop working. The turn comes from below: the cranks stop. The city goes down on its knees, and he meets a crank-worker who has worked out his whole system and found the error.
+Style: **Classification.** Once he defines you, you can only do what your kind does. He names the Seeker "a wanderer: an animal without a city", and the Seeker's hands stop working. The turn comes from below: the cranks stop. The city goes down on its knees, and he meets a crank-worker who has worked out his whole system and found the error.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Look closely at the thing itself, and practise until you are good.
 - **"But not that":** You looked closely at everything except the man handing you the knife.
 - **Shape:** The Mean: finds the exact balance point.
@@ -61,10 +61,10 @@ Doule 44 (*doule* is Greek for an enslaved woman), the crank-worker who out-argu
 
 "Some are born to be another's hands. I have looked for a flaw in that sentence, and I keep being handed the lamp by one."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-He and Plato know him in chapter 1 by a bite, and never say his name. He does not trust him, and is delighted to have the specimen in person. RECORD: he uses him as his example of a mere particular. Poetry tells us what a kind of man would do; history tells us "what Alcibiades did or had done to him" (*Poetics* 9). He knew for certain that Kallipolis would fall and found it interesting. When Al meets him again in his own city, he is only angry when he finds the drawer marked *Slaves, natural*, and the woman at the crank asks how many he owned.
+He and Plato know him in chapter 1 by a bite, and never say his name. He does not trust him, and is delighted to have the specimen in person. RECORD: he uses him as his example of a mere particular. Poetry tells us what a kind of man would do; history tells us "what Alcibiades did or had done to him" (*Poetics* 9). He knew for certain that Kallipolis would fall and found it interesting. When the Seeker meets him again in his own city, he is only angry when he finds the drawer marked *Slaves, natural*, and the woman at the crank asks how many he owned.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

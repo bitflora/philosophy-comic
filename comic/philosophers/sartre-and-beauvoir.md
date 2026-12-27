@@ -47,9 +47,9 @@ Evil at that table, however good the books are. They turned a philosophy of free
 ## The battle
 **In one line:** a gorgon and a black hole on a giant crab, in a neon street full of statues. The statues start to move.
 
-Style: **The Look and the Nothing.** She fixes you as an object; he dissolves whatever you used to be. Together they leave no place to stand. They see through every eye in the city. The former students, all adults now, look back one by one, and each says what she saw. Nobody who was a pupil is ever shown being turned to chrome. The reader meets them as statues, and then as grown women walking out of the metal. The mirrors turn. The wanderer does very little in this fight, and he should not get credit for it.
+Style: **The Look and the Nothing.** She fixes you as an object; he dissolves whatever you used to be. Together they leave no place to stand. They see through every eye in the city. The former students, all adults now, look back one by one, and each says what she saw. Nobody who was a pupil is ever shown being turned to chrome. The reader meets them as statues, and then as grown women walking out of the metal. The mirrors turn. The Seeker does very little in this fight, and he should not get credit for it.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** We are what we do, and no excuse gets us out of it.
 - **"But not that":** You taught them freedom so that you could blame them for using it.
 - **Shape:** The Look: makes someone see themselves as others do.
@@ -63,7 +63,7 @@ Odile, a former pupil, now middle-aged and a teacher herself, who has written it
 
 "She was free to refuse." / "I was in your class."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 They want him as they want everyone, because a crowd turns to him, and they have a role for him: the man who made himself. He is flattered. Then students come forward, and his own side asks them to wait, because the timing would help the enemy. RECORD: Alcibiades knows about older admirers from the other end. As a boy in Athens he was surrounded by them, and Plutarch says that Socrates was the one who wanted something better for him. That is the measure he holds up to these two.

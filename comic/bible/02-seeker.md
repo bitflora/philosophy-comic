@@ -1,6 +1,13 @@
-# The Wanderer
+# The Seeker
 
-**The reader is never told who he is** (the author's decision for ch1; we follow it everywhere until he says otherwise). Scripts write WANDERER. No dialogue, caption, sound effect or back matter gives his name, and "Al" is only for these files. People who know him say "him", or "you". Plato and Aristotle know him from ch1, and they don't trust him.
+**He's called the Seeker** (the author's decision), in these files, in scripts (SEEKER) and anywhere the comic needs to call him something. No dialogue, caption, sound effect or back matter gives his real name.
+
+**Nothing about his identity is revealed for several chapters** (the author's decision). We take that as all of volume 1, ch1 to ch5 (guess G12). Until then:
+- **Leave out** his city, his war, his trade, his family, his horses, his fame, his looks in the first life, what he did, and who his teacher was. No ruler hints at them, however much they've read.
+- **You may show** that Plato and Aristotle know him and don't trust him, that he's afraid of how well he holds a crowd, and that he once ran from a question. You may show marks that nobody explains: the burnt palms, the purple in the scarf, the sleeping outdoors.
+- **Test:** could a reader type the line into a search engine and get his name? Then cut it.
+
+People who know him say "him", or "you". Plato and Aristotle know him from ch1, and they don't trust him.
 
 **He is Alcibiades of Athens:** the most gifted man of his generation, famous for his beauty, brave, funny when he wanted to be, and a catastrophe for everyone who trusted him. He has been given a second life and means to get it right. **He doesn't always succeed.** That is the engine of the series.
 
@@ -41,7 +48,7 @@ The art folder owns his look. These carry meaning and must stay:
 - **He becomes local.** Within an hour he has the accent, the manners and the walk of whatever city he's in, and people take to him for it. It's done with attention, not looks: he listens, and he remembers. He doesn't always notice that he's doing it.
 - **He won't sleep in a house.** He sleeps outside, or across a doorway.
 - Never sits with a fire behind him.
-- Goes silent when Socrates is quoted. Once or twice he puts his hands over his ears.
+- Goes silent when Socrates is quoted (not before ch6). Once or twice he puts his hands over his ears.
 - Remembers servants' names, and uses them well. It's real kindness, and it's also a technique.
 - **He asks about his teacher once, in ch1, and gets no answer.** After that, when others offer to tell him, he changes the subject.
 - **He bites, when he's losing.** Once in ch1, and then only when it matters. Plutarch (*Alcibiades* 2): as a boy, losing a wrestling match, he bit the other boy's arms. "You bite as women do." "No, as lions do."
@@ -55,8 +62,8 @@ He can talk anybody into anything, and he's afraid of it. So he's brief, plain a
 > "I'm nobody much. Is there anything here that wants carrying?"
 > "I know how to make them follow me. That is the trouble with it."
 > "You have built a beautiful city. Who cleans it?"
-> "I have been on every side of this war. Yours has the best songs."
-> "I had a teacher who could make me ashamed. Nobody else ever managed it. You're not close."
+> "I have been on every side of this war. Yours has the best songs." (not before ch6)
+> "I had a teacher who could make me ashamed. Nobody else ever managed it. You're not close." (not before ch6)
 
 In a fight:
 > "TWELVE? He sent me TWELVE?"

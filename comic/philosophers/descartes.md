@@ -18,7 +18,7 @@ A cyborg duelist. He has a faceless porcelain body, a rapier, and behind the gla
 ## Visual design
 Silhouette: a broad-brimmed hat on an elegant, faceless mannequin with a rapier and a lit porthole in the brow, and hounds with keys in their backs. Cream porcelain, black lace and one pale blue flame. Grid lines spread across the floor from his feet.
 
-**Entrance:** the wanderer beats him in one blow. The porcelain shatters, the flame goes out, and down a long dark hall the foreheads light up one after another. They all draw.
+**Entrance:** the Seeker beats him in one blow. The porcelain shatters, the flame goes out, and down a long dark hall the foreheads light up one after another. They all draw.
 
 ## The city
 The Tower of Cogito, in a dead white plain, runs on certainty. Nothing may be believed until it is proved, so every morning citizens prove that they are awake. The streets are full of animals wound up with keys, and when they scream the guides say kindly that it is only the springs.
@@ -41,9 +41,9 @@ Right about doubt, disastrously wrong about the dog. He drew the line of who cou
 ## The battle
 **In one line:** a sword fight down an endless hall with an enemy who gets up in a new body every time.
 
-Style: **Coordinates.** He plots you: every position has a number, every motion an equation, and whatever he doubts stops being there: your sword, then the floor. The wanderer doubts all of it, including the pain, and walks forward. The battle ends when a dog, bleeding real blood, will not stop guarding the clockwork girl.
+Style: **Coordinates.** He plots you: every position has a number, every motion an equation, and whatever he doubts stops being there: your sword, then the floor. The Seeker doubts all of it, including the pain, and walks forward. The battle ends when a dog, bleeding real blood, will not stop guarding the clockwork girl.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Throw out whatever you cannot be sure of.
 - **"But not that":** You were never alone in there.
 - **Shape:** The Doubt: dissolves one illusion or lie.
@@ -57,10 +57,10 @@ Helena, the maid, who remembers the real child. Monsieur Grat, a dog.
 
 "I have doubted the sky, the earth and my own two hands. Do not suppose that I shall stop at you."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-Everything known about the wanderer was said by somebody else, much of it by enemies, and some of the worst charges were never settled. So the machine that doubts everything has a real grip on him. It asks whether he smashed the sacred images or not. He says that he has been told both. He gets this chapter right: he gives up the win to bring out the animals.
+Everything known about the Seeker was said by somebody else, much of it by enemies, and some of the worst charges were never settled. So the machine that doubts everything has a real grip on him. It asks whether he smashed the sacred images or not. He says that he has been told both. He gets this chapter right: he gives up the win to bring out the animals.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

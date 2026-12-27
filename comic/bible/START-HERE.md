@@ -2,7 +2,7 @@
 
 You're an agent picking up one piece of this comic. This page is all you need to begin. It assumes you know nothing else about the project.
 
-**The comic in six lines.** The wanderer is Alcibiades, the most gifted and least reliable man in Athens, with a second life and a plain face. **The reader isn't told that.** He crosses a wasteland to Plato's perfect city. It's already cracking, because every city does, and he opens the door that starts the end of it. Fourteen pieces come down on the horizon, and each becomes the city of a reborn philosopher with a wild sci-fi or supernatural body. He goes from one to the next, trying to get it right: he argues, he fights, he takes one true thing from each, and he doesn't always succeed. Meanwhile some of them are gathering round Marx.
+**The comic in six lines.** The Seeker is Alcibiades, the most gifted and least reliable man in Athens, with a second life and a plain face. **The reader isn't told that, and nothing about who he was comes out before ch6** (`02`). He crosses a wasteland to Plato's perfect city. It's already cracking, because every city does, and he opens the door that starts the end of it. Fourteen pieces come down on the horizon, and each becomes the city of a reborn philosopher with a wild sci-fi or supernatural body. He goes from one to the next, trying to get it right: he argues, he fights, he takes one true thing from each, and he doesn't always succeed. Meanwhile some of them are gathering round Marx.
 
 **The ending isn't decided, on purpose.** The author wants to see what emerges. Never write a chapter that settles who the last enemy is or what the planet is for. When you find something good, add it to `threads.md`.
 
@@ -31,7 +31,7 @@ If it says that the stage is taken, choose another. Claims older than 24 hours c
 ## 2. Read, in this order
 | For | Read |
 |---|---|
-| Everything | this page, `02-wanderer.md`, `03-world.md`, `06-tone-and-sides.md`, `07-powers.md`, the chapter's entry in `outline/` |
+| Everything | this page, `02-seeker.md`, `03-world.md`, `06-tone-and-sides.md`, `07-powers.md`, the chapter's entry in `outline/` |
 | Outline | also `04-secret.md`, `05-cast.md`, `08-series-arc.md`, the outline entries on either side, and the ruler's file in `../philosophers/` |
 | Script | also `04-secret.md`, `05-cast.md`, the chapter's `outline.md`, the ruler's file, `CONTINUITY.md` up to this chapter, and the last three pages of the previous script |
 | Panels | also the script, `CONTINUITY.md` for what everybody is wearing and carrying, and all guides in `../art/` |
@@ -57,11 +57,12 @@ You may change a ruler, a plot, a joke or a fight from the volume outline if you
 - [ ] It takes a side, and the argument wins the fight along with the punch.
 - [ ] "I'll grant you that" and "But not that" each land once.
 - [ ] One Showing, silent or nearly, that matches the table in `04-secret.md` and the recorded history. Somebody sees it who matters.
-- [ ] He's plain and humble until a fight or a crowd brings the other man out, and it costs something (`02-wanderer.md`).
+- [ ] He's plain and humble until a fight or a crowd brings the other man out, and it costs something (`02-seeker.md`).
 - [ ] He tried to get it right. It's clear whether he did, and who paid if not.
 - [ ] Read all the dialogue aloud. No banter in fights, no line that undercuts a serious or beautiful moment.
 - [ ] No narrator. Captions give place names only.
-- [ ] His name appears nowhere, back matter included.
+- [ ] He's called the Seeker. His real name appears nowhere, back matter included.
+- [ ] Ch1 to ch5: nothing said or shown tells the reader who he was, and the Showing is seen only on the watchers' faces (`02`, `04`).
 - [ ] The crack is in it, and it's clear where the city stands on the wheel.
 - [ ] Every claim about a real person is tagged DOCUMENTED, DISPUTED or INVENTED, with a source.
 - [ ] Anything marked † in the ruler's file has been checked against a source, or cut.
@@ -100,4 +101,4 @@ Only three volumes are planned, so that the story can follow what works. When th
 - "Read START-HERE.md. The author wants the Captain to be older. Make the change everywhere."
 
 ## Files
-`01-guesses` what isn't decided yet. `02` the wanderer. `03` the planet. `04` **secret**. `05` cast. `06` tone and taking sides. `07` powers. `08` the arc. `threads.md` what's open, and candidate endings. `outline/` volumes 1 to 3. `templates/`. `changes.md`. `STATUS.md` and `CONTINUITY.md` are generated.
+`01-guesses` what isn't decided yet. `02` the Seeker. `03` the planet. `04` **secret**. `05` cast. `06` tone and taking sides. `07` powers. `08` the arc. `threads.md` what's open, and candidate endings. `outline/` volumes 1 to 3. `templates/`. `changes.md`. `STATUS.md` and `CONTINUITY.md` are generated.

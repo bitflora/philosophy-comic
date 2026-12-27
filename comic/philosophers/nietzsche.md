@@ -18,7 +18,7 @@ A half-blind kung fu master with a huge mustache, who fights dancing on the back
 ## Visual design
 Silhouette: a man on one toe on the head of a feathered dragon, hammer thrown wide. Alpine white, magenta dawn and black powder. He is the only figure drawn with diagonal panels, and the only one who appears to be enjoying gravity.
 
-**Entrance:** the wanderer is halfway across a rope over an abyss when the thunderhead under him opens an eye. A man is dancing on its forehead.
+**Entrance:** the Seeker is halfway across a rope over an abyss when the thunderhead under him opens an eye. A man is dancing on its forehead.
 
 ## The city
 A tightrope city between two peaks. Everyone performs without a net and nobody is allowed to say "poor thing". It is thrilling. Fallen people are not mentioned. At the base camp a sweet, businesslike woman sells pocket editions with some pages changed.
@@ -43,9 +43,9 @@ The most exciting mind in the roster. Not a Nazi, and not innocent: he meant it 
 ## The battle
 **In one line:** kung fu on the back of a flying dragon, in a thunderstorm, over and over.
 
-Style: **Eternal return.** Lose, and the fight begins again from the first panel, with everything the same except what you know. The wanderer has to fight it until he would be willing to fight it forever. Then the storm breaks up under them both, the little man falls, and the wanderer catches him and is not thanked.
+Style: **Eternal return.** Lose, and the fight begins again from the first panel, with everything the same except what you know. The Seeker has to fight it until he would be willing to fight it forever. Then the storm breaks up under them both, the little man falls, and the Seeker catches him and is not thanked.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Make something you would be willing to do again.
 - **"But not that":** The ones you call weak are holding up the rope.
 - **Shape:** The Hammer: finds the hollow place in anything.
@@ -59,7 +59,7 @@ Lisbeth, the bookseller. A carter's horse.
 
 "My sister has printed my name on her flag. I would have burned the flag. I would have burned the name."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 An admirer, and he has never wanted one less. RECORD: Nietzsche names Alcibiades among the finest examples of the enigmatic man made for conquest (*Beyond Good and Evil* 200).† "You! You never asked permission in your life!" He asks if he would live it all again, for ever. Everything but one night and one morning, he says. Nietzsche is disappointed. He does not say which. Nietzsche does not ask, and that is what is wrong with him.

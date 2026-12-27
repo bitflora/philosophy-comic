@@ -6,7 +6,7 @@
 | **City** | Kallipolis |
 | **Stance** | UPSTREAM |
 | **Place in the series** | Chapter 1, and after it |
-| **In chapter 1** | Shows Al round his city, with Aristotle |
+| **In chapter 1** | Shows the Seeker round his city, with Aristotle |
 | **Erratum** | DOCUMENTED, in his own text: the noble lie. From general knowledge: children put away in secret. |
 | **City colors** | flat black #0F0B14, white geometry #F5F5F0 |
 | **Accent** (also the Shape's) | fire orange #FF7B1C |
@@ -14,7 +14,7 @@
 ## Reincarnated form
 A plain, elderly, tired man in a white mantle who walks ahead of you with one hand held out behind him, so that you will follow. What is enormous about him is what he points at. When he explains a thing in earnest, its perfect original stands up behind him in white light, as high as a tower: Circle, Sword, City. If he is ever pushed into a fight, the animals stand up too: the perfect Horse, the perfect Lion, and a perfect Dragon, which no copy was ever made of. (His look is the author's pick. The animals were proposed on 26 Dec 2026.) In chapter 1 he does not need to do it. The whole city is one.
 
-The cave is his most famous page, and that is all it is here. Al walks out of a cave on page 1, and it has no part in the plot (the author's decision, 26 Dec 2026). Plato does not run it, and nobody lives in it.
+The cave is his most famous page, and that is all it is here. The Seeker walks out of a cave on page 1, and it has no part in the plot (the author's decision, 26 Dec 2026). Plato does not run it, and nobody lives in it.
 
 ## Visual design
 Silhouette: a man walking ahead, leaning forward, with one arm stretched back and an open hand. The hand is what the reader learns to recognise. His eyes are clear and kind. Motifs: geometric solids, and an empty place always laid beside him. His face and build are the author's pick, Plato 1 (`../art/local-models/round4/plato-options.jpg`). No giant shadow.
@@ -45,7 +45,7 @@ Neither villain nor friend. Everyone in the series learned from him or against h
 ## The battle
 He does not take a side, and he does not fight for one. If anybody forces him, his style is **Form-fighting.** He never uses a sword; he uses Sword, of which yours is a chipped copy. The perfect originals stand up out of the light behind him and strike, and everything you are holding turns out to be a poor drawing of itself. The way through is his own best objection to himself: if a Form explains a likeness, something further must explain *that* likeness, and so on for ever. He is delighted when somebody finds it. Later he may lend the same perfect sword to two enemies on the same night.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** The school.
 - **"But not that":** Nobody gets put behind the door.
 - **Shape:** open. The chapter 1 script gives him no power from Plato, only a question.
@@ -61,10 +61,10 @@ The Captain of the Guardians, a scarred woman of forty. The mason with the bronz
 
 "You have both had my bread tonight. In the morning you will try to kill each other with things I taught you."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-RECORD: Plato put him in a book. In the *Symposium* he comes in drunk, crowned with ivy and violets, and makes the best speech of the night, about Socrates. He is the title of another dialogue whose authorship is disputed. Plato was in his early twenties when Alcibiades died, so any friendship between them is ours.† INVENTED: he knows him by a bite at the gate and never says who he is. He does not trust him, and hopes that it may go differently this time. He pities him, and he blames him, and is too fair-minded to say so. He knows how Socrates died, on what charge, and which young man everybody in the court was thinking of. Al died first, and has to ask. Everything downstream is Plato's as well: Rousseau claimed his republic.
+RECORD: Plato put him in a book. In the *Symposium* he comes in drunk, crowned with ivy and violets, and makes the best speech of the night, about Socrates. He is the title of another dialogue whose authorship is disputed. Plato was in his early twenties when Alcibiades died, so any friendship between them is ours.† INVENTED: he knows him by a bite at the gate and never says who he is. He does not trust him, and hopes that it may go differently this time. He pities him, and he blames him, and is too fair-minded to say so. He knows how Socrates died, on what charge, and which young man everybody in the court was thinking of. The Seeker died first, and has to ask. Everything downstream is Plato's as well: Rousseau claimed his republic.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

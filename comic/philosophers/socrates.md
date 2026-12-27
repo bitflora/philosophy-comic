@@ -5,13 +5,13 @@
 | **Lived** | c. 470-399 BCE. Greek |
 | **City** | No city |
 | **Stance** | None. Everyone claims him |
-| **Place in the series** | Not a ruler. Al's teacher |
+| **Place in the series** | Not a ruler. The Seeker's teacher |
 | **Erratum** | DISPUTED: who he really was. He wrote nothing. |
 | **City colors** | market dust #D8C39A, worn-cloak gray #8E877E |
 | **Accent** (also the Shape's) | hemlock green #6FBF4B |
 
 ## Reincarnated form
-**He is not here.** Al asks at the gate of Kallipolis, and Plato says no. He is in what people remember: Al, who ran away from him, and Plato, who wrote him down. If he ever appears, he is the plainest design in the series, a barefoot, pot-bellied, snub-nosed old man in one worn cloak, with no power at all. Whether he does is the author's decision. The design is ready.
+**He is not here.** The Seeker asks at the gate of Kallipolis, and Plato says no. He is in what people remember: the Seeker, who ran away from him, and Plato, who wrote him down. If he ever appears, he is the plainest design in the series, a barefoot, pot-bellied, snub-nosed old man in one worn cloak, with no power at all. Whether he does is the author's decision. The design is ready.
 
 ## Visual design
 Silhouette: a stout man with bare feet and his head on one side, listening. Market dust and worn-cloak gray, with hemlock green for anything to do with his death. In memories he is never drawn in detail, but his feet are always bare. If he comes, he is drawn in ordinary light with ordinary shadows. Keep a log of every piece of him that has been shown, because he would have to match them.
@@ -32,12 +32,12 @@ A belief you cannot defend is one you are carrying for somebody else. Finding ou
 - He wrote nothing, so the historical man is hard to separate from Plato's character.
 
 ## The comic's verdict
-A great good with a real cost. He is right to ask, and he has to own the young men who learned to take everything apart and stopped there. The wanderer is one of them.
+A great good with a real cost. He is right to ask, and he has to own the young men who learned to take everything apart and stopped there. The Seeker is one of them.
 
 ## The battle
-He would not fight. He would ask one question, and wait. Al has met generals who frightened him less.
+He would not fight. He would ask one question, and wait. The Seeker has met generals who frightened him less.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** (open)
 - **"But not that":** (open)
 - **Shape:** None (he would rather ask).
@@ -53,10 +53,10 @@ Xanthippe, throwing them all out of the house, with better questions than he has
 
 "How will you know when you have arrived?"
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-The heart of it. RECORD: at Potidaea he stood over the wounded Alcibiades and would not leave him, and had the prize for courage given to him. At Delium Alcibiades rode beside him to cover the retreat. Alcibiades says in the *Symposium* that this is the only man who could ever make him ashamed, that he had to stop his ears and run from him, and that he sometimes wished him dead. He tried once to seduce him and was turned down. RECORD: Alcibiades died in 404 BC. In 399 Socrates was tried for corrupting the young, and his accusers' side pointed to Critias and to Alcibiades. So Al died first and does not know. Plato tells him to ask again when he has seen what the others have made.
+The heart of it. RECORD: at Potidaea he stood over the wounded Alcibiades and would not leave him, and had the prize for courage given to him. At Delium Alcibiades rode beside him to cover the retreat. Alcibiades says in the *Symposium* that this is the only man who could ever make him ashamed, that he had to stop his ears and run from him, and that he sometimes wished him dead. He tried once to seduce him and was turned down. RECORD: Alcibiades died in 404 BC. In 399 Socrates was tried for corrupting the young, and his accusers' side pointed to Critias and to Alcibiades. So the Seeker died first and does not know. Plato tells him to ask again when he has seen what the others have made.
 
 ## Handling
 - The seduction is something he tells as a story against himself. Do not stage it. By most reckonings he was a youth.

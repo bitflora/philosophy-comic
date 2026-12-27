@@ -1,17 +1,17 @@
 # The philosopher rulers
 
-**15 cities**, one file each. The list was cut from 75 on 26 Dec 2026, when the author asked for the 15 most important philosophers. Which 15 is our pick, and he can change it. [Socrates](socrates.md) has a file too, because he was Al's teacher. He never had a city.
+**15 cities**, one file each. The list was cut from 75 on 26 Dec 2026, when the author asked for the 15 most important philosophers. Which 15 is our pick, and he can change it. [Socrates](socrates.md) has a file too, because he was the Seeker's teacher. He never had a city.
 
 These files are written by hand now. Edit them directly.
 
 - [enemy-side.md](enemy-side.md): Rousseau, Hegel, Marx, Sartre and Beauvoir. Who comes from whom, and what each one wants.
-- [alcibiades-history.md](alcibiades-history.md): the real life of Al, with sources, and which rulers wrote about him.
+- [alcibiades-history.md](alcibiades-history.md): the real life of the Seeker, with sources, and which rulers wrote about him.
 - [the-15-at-a-glance.md](the-15-at-a-glance.md): each city's central idea, the ruler's look and entrance, and his power, side by side. Start here.
 - [looks-brainstorm.md](looks-brainstorm.md): three alternative looks for each ruler, not chosen yet.
 - [silhouettes.md](silhouettes.md): every shape side by side, to stop the designs blurring together.
 
 ## The 15, in order of birth
-Chapter order is in the bible. Chapter 1 shows only Plato and Aristotle. The other rulers were somewhere in the crowd, unnamed, and each makes a full entrance in their own chapter. The wanderer's real name is for these notes only: the reader never learns it.
+Chapter order is in the bible. Chapter 1 shows only Plato and Aristotle. The other rulers were somewhere in the crowd, unnamed, and each makes a full entrance in their own chapter. The Seeker's real name is for these notes only. Nothing about who he was may come out in ch1 to ch5 (`../bible/02-seeker.md`), so in those chapters use *With the Seeker* for how the ruler behaves, not for what is said.
 
 | | Ruler | Form | City | Stance | Shape |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Chapter order is in the bible. Chapter 1 shows only Plato and Aristotle. The oth
 
 ## What this folder decides
 - **Here wins:** each ruler's form, look, city life, battle style, facts and sources, and the two shared files above.
-- **The bible wins** (`../bible/`): the order of the cities, what each does to the plot, and the handling rules. *With the wanderer* in each file is a suggestion, apart from what follows RECORD. *Shape* is the power that he takes away, and *Clause* is what it costs.
+- **The bible wins** (`../bible/`): the order of the cities, what each does to the plot, and the handling rules. *With the Seeker* in each file is a suggestion, apart from what follows RECORD. *Shape* is the power that he takes away, and *Clause* is what it costs.
 - **The art folder wins** (`../art/`) on line, light and page rules. Each file here lists its city's two colors and one accent.
 - **Sample lines** follow the author's rule on tone: pulpy, never quippy, and about something serious. If a line gets its laugh by making the scene smaller, replace it.
 

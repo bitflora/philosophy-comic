@@ -1,7 +1,7 @@
 # Powers: how salvage works
 
 ## The rule in one line
-When the wanderer honestly accepts part of an enemy's idea and says **"I'll grant you that"**, that part becomes his.
+When the Seeker honestly accepts part of an enemy's idea and says **"I'll grant you that"**, that part becomes his.
 
 ## The Grant
 1. He must have heard the idea at its best and understood it.
@@ -14,7 +14,7 @@ The Grant tears loose as a flat black cut-out **Shape** the size of a hand and h
 
 ## Three limits
 - **Clause.** Each Shape has a condition that binds him while it hangs on the pole. Kant's stops him lying. Clauses should cause trouble in later chapters.
-- **Price: the Showing.** When he takes a Shape, his shadow leaves him and acts out **one true memory of his life** on the nearest wall, for everyone there to see. One to four panels, silent. He can't choose which, and he can't stop it. For a man who lives on being admired, that's the worst price there is. This is also the flashback. See the table in `04-secret.md`. Where history is disputed, the wall shows two versions.
+- **Price: the Showing.** When he takes a Shape, his shadow leaves him and acts out **one true memory of his life** on the nearest wall, for everyone there to see. One to four panels, silent. He can't choose which, and he can't stop it. For a man who lives on being admired, that's the worst price there is. This is also the flashback. See the table in `04-secret.md`. Where history is disputed, the wall shows two versions. **In ch2 to ch5 the reader sees only the watchers' faces, not the wall** (`04-secret.md`).
 - **Capacity.** One Shape at a time in vol 1, two in vol 2, three in vol 3. The rest stay in his satchel. Changing them takes a moment he may not have.
 
 ## The Syllogism (volume 3)

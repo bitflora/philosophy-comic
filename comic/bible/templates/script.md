@@ -9,7 +9,7 @@ Lines: `NAME: text`, `NAME (whisper): text`, `NAME (off): text`, `CAPTION: text`
 ## PAGE 1 (splash / 5 panels / turn)
 
 **07.01.1** Size. What we see: who, where, doing what, the mood. One moment only.
-WANDERER: Line.
+SEEKER: Line.
 
 **07.01.2** ...
 

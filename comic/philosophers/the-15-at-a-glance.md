@@ -1,6 +1,6 @@
 # The 15 at a glance
 
-In story order (the bible decides the order). For each: what the city is really about, what the ruler looks like, and what he can do. The last column is the power the wanderer takes away. Its cost, the entrance and the battle are in each file.
+In story order (the bible decides the order). For each: what the city is really about, what the ruler looks like, and what he can do. The last column is the power the Seeker takes away. Its cost, the entrance and the battle are in each file.
 
 **Status, 26 Dec 2026:** the author asked for them to be more awesome: "cyborgs, aliens, ninjas, bear-riders, dinosaurs". This is the second version. He has picked the looks of Plato and Aristotle. Everything else is our proposal until he says so. Older versions are zipped in `backups\`, beside the comic folder.
 

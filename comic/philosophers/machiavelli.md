@@ -18,7 +18,7 @@ A master ninja. He fights in the air, on red silk ropes above the carnival rooft
 ## Visual design
 Silhouette: a crouched figure in a fox mask on a rope, with a red lion made of ropes behind him. Florentine crimson, black velvet and moonlight. The fox is all narrow diagonals; the lion fills the panel.
 
-**Entrance:** the wanderer has been talking to the prince for two pages. The prince takes off his face. On every rooftop behind him, a fox mask looks up.
+**Entrance:** the Seeker has been talking to the prince for two pages. The prince takes off his face. On every rooftop behind him, a fox mask looks up.
 
 ## The city
 A carnival city of rooftops and conspiracies. It is on its ninth prince this year. The theatre is superb. By day it honors the Prince; by night, in the back rooms of taverns, citizens rehearse for a republic, and he runs both.
@@ -36,14 +36,14 @@ Describe what rulers do and not what they say they do. A leader who will not dir
 - The passage saying fortune is a woman who must be beaten and mastered is notorious and real.†
 
 ## The comic's verdict
-Neither devil nor saint. He tells the wanderer the truth about power and lies about everything else. The comic refuses his excuse that necessity made him do it, by showing him choosing.
+Neither devil nor saint. He tells the Seeker the truth about power and lies about everything else. The comic refuses his excuse that necessity made him do it, by showing him choosing.
 
 ## The battle
 **In one line:** one man against a hundred ninjas on the rooftops at midnight, and the one he trusts is the real one.
 
-Style: **Snares.** Every chandelier, ally and exit has been bought in advance. The wanderer springs trap after trap and is beaten before the lion shows up. He wins by doing the one thing that was not priced in: he keeps a promise at a loss.
+Style: **Snares.** Every chandelier, ally and exit has been bought in advance. The Seeker springs trap after trap and is beaten before the lion shows up. He wins by doing the one thing that was not priced in: he keeps a promise at a loss.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Look at what people do, not at what they ought to do.
 - **"But not that":** I still get to want the other thing.
 - **Shape:** The Mask: gives him another's face for an hour.
@@ -57,10 +57,10 @@ Prince Nine, sixteen and terrified. Marietta, who runs the tavern republic.
 
 "I am selling you at dawn, my prince. I tell you tonight because I like you."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-The expert on princes has waited all his life for one like this. He offers him the city, and it is the first offer he does not refuse. He is an excellent prince, for good reasons, for a week, and it frightens him. "You were the best I ever saw," says Machiavelli. "It is not a compliment." RECORD: the wanderer served Athens, Sparta and Persia in turn, and suited his manners to each.
+The expert on princes has waited all his life for one like this. He offers him the city, and it is the first offer he does not refuse. He is an excellent prince, for good reasons, for a week, and it frightens him. "You were the best I ever saw," says Machiavelli. "It is not a compliment." RECORD: the Seeker served Athens, Sparta and Persia in turn, and suited his manners to each.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

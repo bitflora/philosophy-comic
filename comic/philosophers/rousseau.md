@@ -18,7 +18,7 @@ The bear-rider. He is an antlered wild king in furs and a loose Armenian robe, r
 ## Visual design
 Silhouette: a huge branching crown on a stooping, tender figure, on top of a bear like a hill. Spring green, fawn and tear silver. Wherever he is drawn, there is a perfectly happy child in the foreground and an empty cradle-shaped gap in the leaves behind.
 
-**Entrance:** the hill the wanderer has camped against breathes in. It turns over. There is a saddle on it, and a king, and he is crying, and spring comes up round the wanderer's boots.
+**Entrance:** the hill the Seeker has camped against breathes in. It turns over. There is a saddle on it, and a king, and he is crying, and spring comes up round the Seeker's boots.
 
 ## The city
 A forest with no walls, no money and no lessons, where children learn from rain and consequences. It is beautiful, and it is really good for them. Adults are forbidden to say who anybody's parents are. In the oldest tree is a wooden wheel with a bell, for leaving bundles.
@@ -44,9 +44,9 @@ Evil in the way that matters most to this series: he felt everything and did not
 ## The battle
 **In one line:** a bear the size of a house, in a forest that keeps growing. It ends when the bear hears the children it raised, sits down, and will not go any further for him.
 
-Style: **Nature.** He never raises a hand; the forest cannot bear to see him hurt. Roots, stags and well-meaning children defend him. Every blow is answered with a confession so moving that you lower your arm. **It is not Al's fight to win.** The children of the wheel, grown up now, come into a clearing with five empty cradle-shaped gaps in the leaves. They refuse the scene. They ask him for five names. There are none, and the forest goes quiet to listen. Al wants badly to fight it for them. His part is to hold the way open and do as he is told.
+Style: **Nature.** He never raises a hand; the forest cannot bear to see him hurt. Roots, stags and well-meaning children defend him. Every blow is answered with a confession so moving that you lower your arm. **It is not the Seeker's fight to win.** The children of the wheel, grown up now, come into a clearing with five empty cradle-shaped gaps in the leaves. They refuse the scene. They ask him for five names. There are none, and the forest goes quiet to listen. The Seeker wants badly to fight it for them. His part is to hold the way open and do as he is told.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** We are born free, and they put the chains on after.
 - **"But not that":** You put five of them in the wheel. (**One of the grown children says it.**)
 - **Shape:** The Wheel: gives back what was handed over.
@@ -62,7 +62,7 @@ The children of the wheel, grown up, who know only the date they were left. Nobo
 
 A CHILD OF THE WHEEL: "I heard the bell. Did you?"
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 INVENTED. RECORD: Alcibiades had a child by a woman of Melos whom he had bought from the ruin that he had voted for (Plutarch tells it; an older hostile speech is behind it). So he comes to judge a father, and he is one. He does not know what became of the child. He does not get to make the speech. The link upstream: Rousseau defended himself by saying that he had acted like a citizen of Plato's republic. The link downstream: everybody on the enemy side has read him.

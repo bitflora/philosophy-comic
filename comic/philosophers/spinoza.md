@@ -41,9 +41,9 @@ As close to a saint as the roster has, and still wrong on one page. The comic ha
 ## The battle
 **In one line:** a mob with torches, and an alien who could cut them all in half with the sun and will not.
 
-Style: **Necessity.** Nothing is separate, so whatever you do to him you feel. He sees every cause and mostly stands where the blow will not be. The real battle is against a mob. He insists on facing them with a placard, and the wanderer has to choose between restraining him and standing beside him.
+Style: **Necessity.** Nothing is separate, so whatever you do to him you feel. He sees every cause and mostly stands where the blow will not be. The real battle is against a mob. He insists on facing them with a placard, and the Seeker has to choose between restraining him and standing beside him.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Understanding is stronger than hatred.
 - **"But not that":** Then understand your own page about women.
 - **Shape:** The Lens: shows the whole chain of causes behind an enemy.
@@ -57,10 +57,10 @@ Clara, the glazier. The Reader of the Ban, who has regretted it every day.
 
 "They cursed me by day and they cursed me by night, by candle and by horn. I went home and ground a lens."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-He was cursed and cast out by his own city and did not turn on it. That is the difference between them, and he points it out without heat. He will show the wanderer every cause of what he did, all the way down. It explains everything, and Melos is still there when he has finished.
+He was cursed and cast out by his own city and did not turn on it. That is the difference between them, and he points it out without heat. He will show the Seeker every cause of what he did, all the way down. It explains everything, and Melos is still there when he has finished.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

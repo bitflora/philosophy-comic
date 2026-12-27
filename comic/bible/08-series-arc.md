@@ -37,7 +37,7 @@
 - Battles vary: brawl, siege, chase, trial, debate, heist, duel, rescue, game, strike.
 
 ## Side chapters
-Number them by where they fall, such as `ch12.5`. They may not settle anything open. Good uses: a citizen's day after he left, the old woman running what's left of Kallipolis, a quarrel inside the enemy side, Al alone in the waste.
+Number them by where they fall, such as `ch12.5`. They may not settle anything open. Good uses: a citizen's day after he left, the old woman running what's left of Kallipolis, a quarrel inside the enemy side, the Seeker alone in the waste.
 
 ## How to swap the order
 Move a city freely as long as the **Arc** line still happens. Check the tables here and in 04.

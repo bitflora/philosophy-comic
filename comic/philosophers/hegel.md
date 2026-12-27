@@ -40,9 +40,9 @@ The villain of "it all worked out", and the enemy side's engine. Rousseau gave i
 ## The battle
 **In one line:** a duel at dusk with a vampire who gets stronger from every blow.
 
-Style: **Sublation.** You cannot beat him by opposing him, because opposition is what he eats. He takes the wanderer's own Shapes one at a time. A Haitian general arrives who has already lived the famous chapter and declines to be a moment in anything. What he cannot absorb is someone who walks away. A vampire has to be asked in.
+Style: **Sublation.** You cannot beat him by opposing him, because opposition is what he eats. He takes the Seeker's own Shapes one at a time. A Haitian general arrives who has already lived the famous chapter and declines to be a moment in anything. What he cannot absorb is someone who walks away. A vampire has to be asked in.
 
-## What the wanderer salvages
+## What the Seeker salvages
 - **"I'll grant you that":** Things grow through what contradicts them.
 - **"But not that":** Nobody's suffering was "for" that.
 - **Shape:** The Synthesis: fuses two opposed Shapes that would normally cancel.
@@ -56,7 +56,7 @@ Capitaine Sanité, from the blank continent.
 
 "You are not defeated. You are taken up, and kept, and I have already written what you meant."
 
-## With the wanderer
+## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
 INVENTED. He is enchanted to meet a world-historical individual, and explains to him that great men may trample a good many innocent flowers on the way.† Everything Alcibiades has done, Sicily, Sparta, Melos, was necessary, and is forgiven, and has a chapter. It is the absolution he has wanted all his life. A Haitian officer asks who was necessary to whom.

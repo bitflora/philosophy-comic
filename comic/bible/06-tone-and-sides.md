@@ -11,7 +11,7 @@
 - Let people be funny as people are: a proud man in a silly wig, Aristotle interrupting a fight to measure it. Comedy comes from who they are, and they don't know that they're being funny.
 
 **Don't**
-- No banter in a fight. No one-liner after a kill. The wanderer does boast in fights (see 02): large, sincere, never a joke.
+- No banter in a fight. No one-liner after a kill. The Seeker does boast in fights (see 02): large, sincere, never a joke.
 - No joke that lets the air out of a frightening, sad or beautiful moment.
 - No "Well, that happened", "So... that's a thing", "Did you just", "Seriously?", trailing "...Huh", or anyone remarking on how strange the scene is.
 - No character who's too clever to be impressed. When something's astonishing, they're astonished.
@@ -40,7 +40,7 @@ The comic has opinions. It does not do "both had a point" unless that is really 
 
 Four rules keep it from being cheap:
 1. **Steelman first.** The ruler gets the best version of the idea, in a scene where it works and we want it. A villain who is stupid teaches nothing.
-2. **Take a true thing from everyone.** The salvage has to be something the wanderer honestly grants.
+2. **Take a true thing from everyone.** The salvage has to be something the Seeker honestly grants.
 3. **Answer the idea, then the man.** Misdeeds matter most when the idea licensed them. Say how. Never use "he was a bad person" as the refutation.
 4. **The people harmed speak.** They get names, lines and choices. The ruler does not get the last word about them.
 
@@ -53,7 +53,7 @@ The author wants the enemies to gather around Marx and the streams from the Fren
 5. **Don't put an heir's crimes in an ancestor's biography.** Ask on the page what he licensed and what he'd have been horrified by. That argument is one of the subjects of the series, and the author hasn't settled it.
 6. **The comic isn't on the side of the prisons.** Kings, slave-owners and factory-masters stay villains. So do the movement's enemies when they deserve it.
 
-## The wanderer's own misdeeds
+## The Seeker's own misdeeds
 The same rules hold for him. Melos, his wife, the men he led to Sicily: shown, not excused, and the people he harmed get their say. His part in Melos is DISPUTED, so it's always shown both ways (ch13). What happened to the island isn't disputed. Never play his charm as an answer.
 
 ## Real misdeeds

@@ -6,8 +6,8 @@ One `### ` block per panel in `chapters/chNN/panels.md`. Id is chapter.page.pane
 ### 07.01.1
 - **Layout:** wide-pair-big, slot 1
 - **Shot:** wide / medium / close, height, angle
-- **Who:** each person: pose, face, hands, size, place in frame. Name first, "the Wanderer"
-- **Refs:** wanderer, thratta        (folders in art/characters, or none)
+- **Who:** each person: pose, face, hands, size, place in frame. Name first, "the Seeker"
+- **Refs:** wanderer, thratta        (folders in art/characters, or none; `wanderer` is the Seeker)
 - **Wearing and carrying:** only what differs from the block, plus Shapes on the pole
 - **Place:** foreground, middle, far. Concrete nouns
 - **Light:** where the sun is in frame, which way shadows fall
@@ -17,7 +17,7 @@ One `### ` block per panel in `chapters/chNN/panels.md`. Id is chapter.page.pane
 - **Border:** normal / none / broken by <what> (the Left-Out only)
 - **Room for text:** which part to keep simple
 - **Text:**
-  WANDERER: Line, exactly as in the script.
+  SEEKER: Line, exactly as in the script.
   CAPTION: ...
   SFX: ...
 ```

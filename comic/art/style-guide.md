@@ -14,7 +14,7 @@ A clear, sunlit, enormous world drawn with total confidence, so the strange thin
 - **One low amber sun that never moves.** Outdoors, pick where Fireward is in frame, then send every shadow the opposite way. Check each panel against the one before.
 - Two or three flat steps per surface. No gradients. Shadows go violet, not grey.
 - World palette: apricot `#F59A62`, ochre `#F6BE70`, rust `#A83A34`, teal `#52B3B8`, cream `#FDF0CF`, violet shadow `#5B3F73`.
-- **Each city owns two colours and one accent**, listed in its ruler's file. Turn the world palette down inside a city. The wanderer's mustard cowl stays the same everywhere, so the eye finds him.
+- **Each city owns two colours and one accent**, listed in its ruler's file. Turn the world palette down inside a city. The Seeker's mustard cowl stays the same everywhere, so the eye finds him.
 - A salvaged Shape is flat `#0A0810`, no hatching, no highlight, with only the ruler's accent colour.
 - Eight nested, segmented rings cross the sky. Draw fewer when the frame is tight, never a different kind. A stopped ring loses its colour.
 
@@ -33,7 +33,7 @@ A clear, sunlit, enormous world drawn with total confidence, so the strange thin
 - A ruler may have a balloon colour (`fill`). Plain people always get plain balloons.
 
 ## Keeping characters the same
-1. Every recurring character is one set of numbers, reused everywhere: the wanderer is `tools/wanderer.glsl`, everyone else is `characters/<name>/figure.json`. Never copy the numbers into a scene and change them there.
+1. Every recurring character is one set of numbers, reused everywhere: the Seeker is `tools/wanderer.glsl` (the file keeps his old name), everyone else is `characters/<name>/figure.json`. Never copy the numbers into a scene and change them there.
 2. Give each one a silhouette you'd know at thumbnail size, one colour nobody else wears, and one odd object. Taken so far: mustard (wanderer), leaf green (Thratta).
 3. A costume change or injury is a second figure file, such as `figure-burnt.json`.
 4. Faces carry the acting. Push expressions further than feels natural, and get close: a face under a tenth of the page height can't act.

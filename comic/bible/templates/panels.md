@@ -18,4 +18,4 @@ The format belongs to the art folder: read `../../art/panel-format.md` first. Th
 - **Border:** normal / none / broken by <what>
 - **Room for text:** which part to keep simple
 - **Text:**
-  WANDERER: Line, exactly as in the script.
+  SEEKER: Line, exactly as in the script.
