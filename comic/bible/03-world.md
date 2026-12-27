@@ -1,5 +1,7 @@
 # The planet
 
+**State: working answer (Q20).** The author hasn't settled this. The cave is decided (D17). See [OPEN.md](../../decisions/OPEN.md).
+
 It has no name yet. Contains no secrets.
 
 ## What a traveller sees

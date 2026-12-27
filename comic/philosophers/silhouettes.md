@@ -1,5 +1,7 @@
 # Silhouettes
 
+**State: working answer (Q15).** The author hasn't settled this. The everyday looks of Plato and Aristotle are decided (D16). See [OPEN.md](../../decisions/OPEN.md).
+
 Every shape in one place. If two read the same in solid black, change one.
 
 | Who | Silhouette | Accent |

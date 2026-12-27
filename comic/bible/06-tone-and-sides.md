@@ -32,7 +32,7 @@
 - Balloons hold 25 words at most, panels 45. Nobody gets two balloons of argument in a row without something changing in the picture.
 - Violence has weight. No torture shown for thrills.
 - End on an image, not a moral.
-- Older teen and up (G9).
+- Older teen and up (Q9).
 
 ## Taking sides
 **The author's decision (26 Dec 2026):** "Each philosopher's cities must be judged on their own terms or by me." So:
@@ -84,7 +84,7 @@ These are real people, and the comic makes real accusations, so accuracy is what
 
 ## Traditions
 - A philosopher from a living tradition gets the same mix as a Greek: brilliant, flawed, spectacular. No mysticism as a costume.
-- Founders and prophets of living religions do not appear as rulers (G8). Philosophers within those traditions do.
+- Founders and prophets of living religions do not appear as rulers (Q8). Philosophers within those traditions do.
 
 ## Quotations
 Rulers may echo their books. Mark any line lifted from a real text with `[QUOTE: source]` in the script, and use public domain translations or your own paraphrase.

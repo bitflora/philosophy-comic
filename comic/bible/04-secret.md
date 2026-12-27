@@ -1,6 +1,6 @@
 # What he won't talk about (spoilers)
 
-He's Alcibiades, and the reader isn't told. See `../philosophers/alcibiades-history.md` for his real life and sources. **None of this may name him on the page, and none of it may be shown or hinted at before ch6** (`02-seeker.md`, guess G12).
+He's Alcibiades, and the reader isn't told. See `../philosophers/alcibiades-history.md` for his real life and sources. **None of this may name him on the page, and none of it may be shown or hinted at before ch6** (`02-seeker.md`, Q12).
 
 1. **What he did.** He talked Athens into a ruinous war, changed sides three times, and people died of it by the thousand. He'd like to be judged by what he does now, and he knows that he doesn't get to choose.
 2. **What he doesn't know.** He died five years before Socrates did. In ch1 he asks Plato what became of him, and Plato says to ask again when he's seen what the others have made. In ch15 he does. Socrates was put on trial for corrupting the young, and everyone in the court knew which young man was meant.

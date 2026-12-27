@@ -2,7 +2,7 @@
 
 **He's called the Seeker** (the author's decision), in these files, in scripts (SEEKER) and anywhere the comic needs to call him something. No dialogue, caption, sound effect or back matter gives his real name.
 
-**Nothing about his identity is revealed for several chapters** (the author's decision). We take that as all of volume 1, ch1 to ch5 (guess G12). Until then:
+**Nothing about his identity is revealed for several chapters** (the author's decision). We take that as all of volume 1, ch1 to ch5 (Q12). Until then:
 - **Leave out** his city, his war, his trade, his family, his horses, his fame, his looks in the first life, what he did, and who his teacher was. No ruler hints at them, however much they've read.
 - **You may show** that Plato and Aristotle know him and don't trust him, that he's afraid of how well he holds a crowd, and that he once ran from a question. You may show marks that nobody explains: the burnt palms, the purple in the scarf, the sleeping outdoors.
 - **Test:** could a reader type the line into a search engine and get his name? Then cut it.
@@ -25,7 +25,7 @@ People who know him say "him", or "you". Plato and Aristotle know him from ch1, 
 - **Show each city plainly.** Draw what its rules do, for good and ill, let him take it as he would, and leave the judging to the reader and the author. Don't rig a picture to score a point off the ruler (`06`).
 - **If a line of his would fit in a modern newspaper, cut it.** Don't hand it to somebody else either. A citizen who objects does it as a person of that city, for reasons of their own.
 - **He changes slowly, by particular people, and he can't explain it.** At the end of ch1 he knows that the door was wrong, and he doesn't know why.
-- **Whether he ever comes to question slavery is open** (G13). It's the author's to decide. Don't steer him toward it.
+- **Whether he ever comes to question slavery is open** (Q13). It's the author's to decide. Don't steer him toward it.
 - The "not that" lines in the volume outlines were written before this rule. Check each one before you script it, ch3, ch7, ch8, ch9 and ch10 above all.
 
 ## Two men in one scarf
@@ -45,7 +45,7 @@ People who know him say "him", or "you". Plato and Aristotle know him from ch1, 
 - **Cocky isn't quippy.** He boasts the way heroes do in Homer: straight, large, and meaning it. "Good! You're the best of them. Come again!" Never a joke, never a comment on the scene.
 - **It grows.** Volume 1 shows it in short bursts. As people start to hear of him, it's harder to put away.
 
-**Why he's plain (our guess, G11).** Every ancient writer says that Alcibiades was beautiful, and hardly any says what he looked like. He came back with an ordinary face. People who know the stories look past him, and he's glad of it, mostly. Nobody explains it.
+**Why he's plain (our guess, Q11).** Every ancient writer says that Alcibiades was beautiful, and hardly any says what he looked like. He came back with an ordinary face. People who know the stories look past him, and he's glad of it, mostly. Nobody explains it.
 
 ## At first sight
 The art folder owns his look. These carry meaning and must stay:

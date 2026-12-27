@@ -1,5 +1,7 @@
 # Art: start here
 
+**State: open (Q18).** This page describes the code-drawn route. The pages of chapter 1 were drawn with image models on the author's PC instead (`local-models/README.md`). He hasn't said which route is final. See [OPEN.md](../../decisions/OPEN.md).
+
 The author chose free, code-drawn art (26 Dec 2026). No image service is used.
 
 | To do this | Read |

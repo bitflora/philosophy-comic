@@ -27,7 +27,7 @@ Use them when the story goes back there.
 About eight, iron disc, passed over by the teacher. **Nobody knows her name.** The Seeker, who asks every servant's, forgot to ask. She worked out on her own why it has twenty faces. She was on one of the pieces when the city went, and the Seeker has the solid. **Which city she's in is open.** She's a thread, not a sidekick, and she isn't anyone's secret daughter.
 
 ## The enemy side
-Rousseau, Hegel, Marx, Sartre and Beauvoir. **See `../philosophers/enemy-side.md`** for who comes from whom and how they quarrel. It has no name yet (G7), and it doesn't start out evil.
+Rousseau, Hegel, Marx, Sartre and Beauvoir. **See `../philosophers/enemy-side.md`** for who comes from whom and how they quarrel. It has no name yet (Q7), and it doesn't start out evil.
 - **What it says:** nobody is born below anybody, and the cities are prisons with nicer windows. It's often right about the prisons.
 - **What it does:** it spends the people who are here now on the people who'll come later, and calls anyone who counts them a traitor.
 - **What it wants with the Seeker:** he opened the door in ch1, and he can hold a crowd. It's the best offer he'll ever get.

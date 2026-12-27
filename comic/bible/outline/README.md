@@ -1,5 +1,7 @@
 # Outline format
 
+**State: working answer (Q10, Q16, Q17).** The author hasn't settled this. See [OPEN.md](../../../decisions/OPEN.md).
+
 One entry per chapter, one chapter per city, 15 in all. Everything about the ruler is a proposal: `../../philosophers/` wins on design and facts. The **Arc** line is what must happen. The order is ours, not the author's.
 
 - **Stance**: ENEMY, RIVAL, TEMPTER, ALLY or UPSTREAM (see 06).
