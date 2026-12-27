@@ -148,8 +148,11 @@ def sections(text, own):
 
 
 def heading_tags(title, own):
-    """The tags that a heading starts with, and the name after them. 'X-P5-2, 3 and 4: other bodies' has three."""
-    title = re.sub(r'^(?:My new attempt:?\s*)', '', title.strip('* '), flags=re.I)
+    """The tags that a heading starts with, and the name after them. 'X-P5-2, 3 and 4: other bodies' has three.
+
+    Words that introduce an attempt may come first: 'My new attempt: X-P5-R1', 'Second attempt, as asked: X-P5-R2'.
+    """
+    title = re.sub(rf'^[^:]*\battempt\b[^:]*?:?\s*(?=[`*]*{own.pattern})', '', title.strip('* '), flags=re.I)
     m = own.match(title.lstrip('`'))
     if not m:
         return [], title

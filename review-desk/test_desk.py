@@ -70,6 +70,9 @@ BOB_REVIEW = '''# P2
 
 ## My new attempt: Bob-P2-R1, the new dog
 A new dog.
+
+## Second attempt, at the author's request: Bob-P2-R2 — Wrestler dog
+A masked dog.
 '''
 ANN_REFINED = '''# P2
 ## Ann-P2-F1: Rex with spots
@@ -118,7 +121,7 @@ class TestIdeas(Base):
 
     def test_finds_every_layout_newest_stage_first(self):
         self.assertEqual([i['tag'] for i in self.ideas.for_point('P2')], [
-            'Ann-P2-F1', 'Bob-P2-R1', 'Ann-P2-1', 'Ann-P2-2', 'Ann-P2-3', 'Ann-P2-4', 'Bob-P2-1', 'Bob-P2-2'])
+            'Ann-P2-F1', 'Bob-P2-R1', 'Bob-P2-R2', 'Ann-P2-1', 'Ann-P2-2', 'Ann-P2-3', 'Ann-P2-4', 'Bob-P2-1', 'Bob-P2-2'])
 
     def test_one_idea(self):
         rex = self.ideas.items['Ann-P2-1']
@@ -138,6 +141,10 @@ class TestIdeas(Base):
 
     def test_name_after_a_comma(self):
         self.assertEqual(self.ideas.items['Bob-P2-R1']['name'], 'The new dog')
+
+    def test_words_before_the_tag(self):
+        self.assertEqual(self.ideas.items['Bob-P2-R2']['name'], 'Wrestler dog')
+        self.assertNotIn('masked', self.ideas.items['Bob-P2-R1']['html'])
 
     def test_comment_on_the_whole_point(self):
         self.assertEqual([c['text'] for c in self.ideas.comments], ['"More dogs."'])
@@ -162,7 +169,7 @@ class TestRecords(Base):
         text = self.get('votes/VOTES.md')
         p2 = text[text.index('## P2'):]
         order = [p2.index(t) for t in ('All too tame.', 'More dogs.', '### Upvoted', 'Ann-P2-1]', '> Yes.', 'Good dog.',
-                                       '### Downvoted', 'Bob-P2-1]', '**Nothing said yet** on 6 of 8')]
+                                       '### Downvoted', 'Bob-P2-1]', '**Nothing said yet** on 7 of 9')]
         self.assertEqual(order, sorted(order))
         self.records.vote('Bob-P2-1', 'none')
         self.assertNotIn('Bob-P2-1', self.records.votes())
