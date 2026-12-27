@@ -1,0 +1,58 @@
+[
+ {
+  "name": "stand_flux3",
+  "model": "flux3",
+  "prompt": "Lavish full-colour comic book splash page, bold brush-inked outlines, heavy black shadows, saturated colours, gritty halftone texture, the grandeur of an old lucha libre film poster. Full figure from the top of the head to the boots, seen from slightly below. One gigantic masked luchador, twice the height of an ordinary man, with absurdly broad square shoulders, a bull neck and a thick heavy barrel body, an aged champion. His head is completely covered by a tight shiny emerald-green lucha libre wrestling mask, laced up the back, decorated with a wreath of golden olive leaves across the brow and two huge golden owl-eye rings around the eye holes; his eyes glow plain white. Out of the mouth opening of the mask spills an enormous curly white ancient Greek philosopher's beard, down to his chest. He wears emerald-green wrestling tights with golden olive branches down the legs, tall laced gold wrestling boots, white tape on his wrists, and a wide gold championship belt with an owl on its plate. Over his shoulders hangs a floor-length champion's entrance cape made of thousands of brown and white owl feathers with a high collar. He stands squarely with arms folded across his chest, in a wrestling ring with thick ropes, built in the middle of an ancient grove of gnarled olive trees on an alien planet, a roaring crowd in Greek tunics holding torches, a huge ringed planet in the violet dusk sky. Solemn, regal and terrifying, completely serious. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   896,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "stand_krea2",
+  "model": "krea2",
+  "prompt": "Lavish full-colour comic book splash page, bold brush-inked outlines, heavy black shadows, saturated colours, gritty halftone texture, the grandeur of an old lucha libre film poster. Full figure from the top of the head to the boots, seen from slightly below. One gigantic masked luchador, twice the height of an ordinary man, with absurdly broad square shoulders, a bull neck and a thick heavy barrel body, an aged champion. His head is completely covered by a tight shiny emerald-green lucha libre wrestling mask, laced up the back, decorated with a wreath of golden olive leaves across the brow and two huge golden owl-eye rings around the eye holes; his eyes glow plain white. Out of the mouth opening of the mask spills an enormous curly white ancient Greek philosopher's beard, down to his chest. He wears emerald-green wrestling tights with golden olive branches down the legs, tall laced gold wrestling boots, white tape on his wrists, and a wide gold championship belt with an owl on its plate. Over his shoulders hangs a floor-length champion's entrance cape made of thousands of brown and white owl feathers with a high collar. He stands squarely with arms folded across his chest, in a wrestling ring with thick ropes, built in the middle of an ancient grove of gnarled olive trees on an alien planet, a roaring crowd in Greek tunics holding torches, a huge ringed planet in the violet dusk sky. Solemn, regal and terrifying, completely serious. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   896,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "slam_flux3",
+  "model": "flux3",
+  "prompt": "Lavish full-colour comic book splash page, bold brush-inked outlines, heavy black shadows, saturated colours, gritty halftone texture, the grandeur of an old lucha libre film poster. Violent action scene, low angle. One gigantic masked luchador, twice the height of an ordinary man, with absurdly broad square shoulders, a bull neck and a thick heavy barrel body, an aged champion. His head is completely covered by a tight shiny emerald-green lucha libre wrestling mask, laced up the back, decorated with a wreath of golden olive leaves across the brow and two huge golden owl-eye rings around the eye holes; his eyes glow plain white. Out of the mouth opening of the mask spills an enormous curly white ancient Greek philosopher's beard, down to his chest. He wears emerald-green wrestling tights with golden olive branches down the legs, tall laced gold wrestling boots, white tape on his wrists, and a wide gold championship belt with an owl on its plate. He has lifted a much smaller lean man in a dusty brown travelling cloak, whose face is turned away, high above his head with both hands, stretched out flat, about to body-slam him. Under his boots the canvas is cracking. The place is a wrestling ring with thick ropes, built in the middle of an ancient grove of gnarled olive trees on an alien planet, a roaring crowd in Greek tunics holding torches, a huge ringed planet in the violet dusk sky. Speed lines, flying dust and olive leaves. Solemn, regal and terrifying, completely serious. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   896,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "slam_krea2",
+  "model": "krea2",
+  "prompt": "Lavish full-colour comic book splash page, bold brush-inked outlines, heavy black shadows, saturated colours, gritty halftone texture, the grandeur of an old lucha libre film poster. Violent action scene, low angle. One gigantic masked luchador, twice the height of an ordinary man, with absurdly broad square shoulders, a bull neck and a thick heavy barrel body, an aged champion. His head is completely covered by a tight shiny emerald-green lucha libre wrestling mask, laced up the back, decorated with a wreath of golden olive leaves across the brow and two huge golden owl-eye rings around the eye holes; his eyes glow plain white. Out of the mouth opening of the mask spills an enormous curly white ancient Greek philosopher's beard, down to his chest. He wears emerald-green wrestling tights with golden olive branches down the legs, tall laced gold wrestling boots, white tape on his wrists, and a wide gold championship belt with an owl on its plate. He has lifted a much smaller lean man in a dusty brown travelling cloak, whose face is turned away, high above his head with both hands, stretched out flat, about to body-slam him. Under his boots the canvas is cracking. The place is a wrestling ring with thick ropes, built in the middle of an ancient grove of gnarled olive trees on an alien planet, a roaring crowd in Greek tunics holding torches, a huge ringed planet in the violet dusk sky. Speed lines, flying dust and olive leaves. Solemn, regal and terrifying, completely serious. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   896,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ }
+]
