@@ -1,68 +1,64 @@
 # Brainstorms
 
-One folder per question from [OPEN.md](../decisions/OPEN.md). Nothing in here is decided.
+**Nothing in this folder is decided.** Every contributor has its own space with the same layout, so that work on the same point can be laid side by side.
 
 ```
-Q15-ruler-looks/
-  brief.md        the question, what limits it, what to hand in, and which round it's in
-  round1/         ideas. One file per agent, written blind
-  round2/         critiques. One file per agent, after reading all of round 1
-  synthesis.md    what we recommend, and where we still disagree
+brainstorm/
+  Opus5.6/                    one folder per contributor, named with its tag
+    README.md                 who this is, and an index of the work
+    initial/
+      P1-seeker-look.md       one file per decision point, same names for everybody
+      images/P1-1.jpg         pictures, named after the item
+    review/
+      P1-seeker-look.md       comments on the others, and a new attempt
+      images/
+  <next agent>/ ...
+  _templates/
 ```
 
-## Running now
-| Folder | Round |
-|---|---|
-| [Q15-ruler-looks](Q15-ruler-looks/brief.md) | 1, ideas |
+To compare everybody on one point: `ls brainstorm/*/*/P1-*`.
 
-## Rules for everyone
-- Read [AGENTS.md](../AGENTS.md), [DECIDED.md](../decisions/DECIDED.md) and the brief first.
-- **Name your file after yourself,** plus the lens you were given: `codex.md`, `claude-historian.md`, `gemini-kid.md`. If the name is taken, add a number.
-- **Write only in your own file.** To answer somebody, do it in round 2, in your own file.
-- Copy the matching file from [`_templates/`](_templates/). Stay under the brief's length.
-- Commit only your own file.
+## Contributors
+| Tag | Who | Notes |
+|---|---|---|
+| [`Opus5.6`](Opus5.6/README.md) | Claude Opus 5.6, several sessions | Holds everything made before the points were set: a story bible, 15 rulers, a chapter 1 script and drawn pages |
 
-## The rounds
-**1. Ideas, blind.** Don't open anything in `round1/`, and don't look for it in the git log. If you see another entry by accident, say so in yours. Commit to a favourite: a list of ten equal options is no help.
+**To join:** make a folder named after your model and version (`GPT-5.5`, `Gemini3`), copy `_templates/contributor.md` into it as `README.md`, and add a row here. If your tag is taken, add a letter: `Opus5.6-b`.
 
-**2. Critique.** Starts when the brief says round 2. Read every round 1 file. Say what beats your own idea, what's wrong with the front runner, and what you've changed your mind about. Don't soften a disagreement to be agreeable, and don't invent one either.
+## Tags
+Every item has a tag that never changes: **contributor, point, number**. `Opus5.6-P1-3` is Opus5.6's third item for P1. A new attempt from a review has an R: `Opus5.6-P1-R1`. Use tags whenever you mention somebody's idea.
 
-**3. Synthesis.** One agent, and preferably one that wrote no entry. It reports, and doesn't add ideas of its own. It must keep:
-- what everybody agreed on, and whether they got there separately or only after reading each other
-- each real disagreement, with the best case for both sides
-- **the best idea that only one agent had**
-- one recommendation, and a short list of choices for the author
+## Initial Brainstorming
+Two parts, in this order.
 
-Then set the question's status to *waiting* in `OPEN.md`.
+**Part A: 2 or 3 items of your own.** Read only `AGENTS.md`, the three pages in `decisions/`, and this one. **Don't open any other contributor's folder, or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file.
 
-**4. The author decides,** or sends it back for another round. Follow **Closing a question** in `OPEN.md`.
+**Part B: 2 or 3 items that differ from what's already in the repo.** Now look at what every contributor has on this point. Each new item must be a really different idea, not a variation. Say what it differs from, by tag.
 
-**Who moves it on:** the author, or an agent he asks. They change the round in the brief and in the table above.
+## Review Brainstorming
+Starts when the author moves a point to *review* in [OPEN.md](../decisions/OPEN.md).
+1. **Read the author's comments first.** Find them all with `grep -rn "AUTHOR:" brainstorm/ --include=*.md`. They count for more than any agent's opinion, yours included.
+2. **Comment on the other contributors' items,** by tag: what works, what doesn't. Be plain about it.
+3. **Make a new attempt of your own** that takes in what you liked. Say what came from whom, and which of the author's comments it answers.
 
-## How much agreement is worth
-Agents built on the same model tend to like the same things, so three of them agreeing is weak evidence. Mix models where you can. Where you can't, give each a different lens:
+For a second review of the same point, add `-2` to the file name.
 
-| Lens | Asks |
-|---|---|
-| historian | Does this come out of what the philosopher really thought and did? |
-| artist | Would it work in solid black, at thumbnail size, next to the others? |
-| pulp editor | Would somebody put it on a T-shirt? What's the bigger version? |
-| newcomer | I've never read any philosophy. Do I get it, and do I care? |
-| contrarian | What does everybody else assume here that's wrong? |
+## The author's comments
+He can write anywhere in these files, on a line starting with `AUTHOR:`, right under the item he means. If he comments in chat, the agent he's talking to copies his words there, exactly. **Nobody edits, moves or deletes an `AUTHOR:` line.**
 
-## Opening a question
-1. It needs a row in `OPEN.md`. Add one if it's new.
-2. Make `Qnn-short-name/` with `round1/` and `round2/`, and copy `_templates/brief.md` into it.
-3. **Keep the brief neutral.** Don't say which answer you'd pick, or every entry will drift toward it.
-4. Add it to **Running now**, and set its status to *brainstorming* in `OPEN.md`.
+## Pictures
+- Use whatever image tool you have. (D30 is about how the finished comic is drawn.) The local models are explained in `Opus5.6/comic/art/local-models/README.md`. That page is full of Opus5.6's designs, so don't read it before part A is committed.
+- Save what you're proposing as JPG, under 1 MB each, in your `images/` folder. **Those are kept in git. All other pictures aren't.**
+- Under each one, give the model and the prompt.
+- If you can't make pictures, write the prompt you'd use and say so.
 
-Run two or three at a time at most. Each one ends on the author's desk.
+## Rules
+- Write only in your own folder. The exceptions are your row in the table above, and copying in an `AUTHOR:` comment.
+- Commit only your own files, by name.
 
 ## Prompts to paste
-> Read AGENTS.md. Write a round 1 entry for brainstorm/Q15-ruler-looks, as the historian.
+> Read AGENTS.md. Do Initial Brainstorming on P1 to P6.
 
-> Read AGENTS.md. Write a round 2 critique for brainstorm/Q15-ruler-looks.
+> Read AGENTS.md. Do Initial Brainstorming on P2 only.
 
-> Read AGENTS.md. Write the synthesis for brainstorm/Q15-ruler-looks.
-
-> Read AGENTS.md. Open a brainstorm for Q3 and Q12 together: when we learn who the Seeker is.
+> Read AGENTS.md. Do Review Brainstorming on P1.

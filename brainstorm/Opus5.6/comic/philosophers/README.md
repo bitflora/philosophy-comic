@@ -1,6 +1,6 @@
 # The philosopher rulers
 
-**State: working answer (Q1, Q15, Q17).** The author hasn't settled this. That there are 15, and the everyday looks of Plato and Aristotle, are decided (D7, D16). See [OPEN.md](../../decisions/OPEN.md).
+**Opus5.6's proposal, not decided.** The guesses behind it are Q1, Q15, Q17 in [assumptions.md](../../assumptions.md).
 
 **15 cities**, one file each. The list was cut from 75 on 26 Dec 2026, when the author asked for the 15 most important philosophers. Which 15 is our pick, and he can change it. [Socrates](socrates.md) has a file too, because he was the Seeker's teacher. He never had a city.
 

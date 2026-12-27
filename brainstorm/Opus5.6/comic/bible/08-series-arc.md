@@ -1,6 +1,6 @@
 # Series arc
 
-**State: working answer (Q10, Q16).** The author hasn't settled this. What the enemies gather round, and that the ending stays open, are decided (D14, D15). See [OPEN.md](../../decisions/OPEN.md).
+**Opus5.6's proposal, not decided.** The guesses behind it are Q10, Q16 in [assumptions.md](../../assumptions.md).
 
 **The engine.** The most gifted and least reliable man in Athens has a second life. He's there when the best city in the world comes apart, and he opens the door that starts it. Fourteen philosophers come down on the horizon, each with a piece of it, each building round one true thing, and each with a door of their own. He goes to all of them, trying to get it right. To beat each one he has to accept what's true in them, and each time a wall shows everybody something that he did. He gets it right perhaps two times in three.
 

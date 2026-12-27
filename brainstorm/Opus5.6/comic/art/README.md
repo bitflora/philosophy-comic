@@ -1,6 +1,6 @@
 # Art: start here
 
-The comic is drawn with **image models on the author's own PC** (D30). Which model and method is open (Q21), and so is the style. See [DECIDED.md](../../decisions/DECIDED.md) and [OPEN.md](../../decisions/OPEN.md).
+The comic is drawn with **image models on the author's own PC** (D30). Which model and method is open (Q21), and so is the style. See [DECIDED.md](../../../../decisions/DECIDED.md) and [assumptions.md](../../assumptions.md).
 
 | To do this | Read |
 |---|---|
@@ -13,7 +13,7 @@ The comic is drawn with **image models on the author's own PC** (D30). Which mod
 Reference pictures of people and places are in `local-models/refs/`. Pictures aren't in git, so this work has to run in this folder on the author's PC.
 
 ## Know before you draw
-- **Don't use `refs/captain-*`.** They show the Captain as a woman, and he's a man now (D28). He needs new reference pictures.
+- **Don't use `refs/captain-*`.** They show the Captain as a woman, and he's a man now (his note on this script, D28). He needs new reference pictures.
 - **Ask the author before starting a big run.** The method isn't settled, and chapter 1's drawn pages 9 to 32 belong to an older script.
 - **The `art` stage in `comic.py` still follows the old route.** It wants a finished `panels` stage first, and pictures in the chapter's `art/` folder. Chapter 1 has neither, so its art shows as open in `STATUS.md`.
 

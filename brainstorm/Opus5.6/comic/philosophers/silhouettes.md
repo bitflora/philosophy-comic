@@ -1,6 +1,6 @@
 # Silhouettes
 
-**State: working answer (Q15).** The author hasn't settled this. The everyday looks of Plato and Aristotle are decided (D16). See [OPEN.md](../../decisions/OPEN.md).
+**Opus5.6's proposal, not decided.** The guesses behind it are Q15 in [assumptions.md](../../assumptions.md).
 
 Every shape in one place. If two read the same in solid black, change one.
 

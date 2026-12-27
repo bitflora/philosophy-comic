@@ -1,6 +1,4 @@
-# Images: all generated, so none are committed for now.
-# Later, to commit character reference images, add exceptions BELOW this list, e.g.
-#   !comic/art/characters/**/*.png
+# Images: all generated, so none are committed, except the brainstorm proposals listed below.
 *.png
 *.jpg
 *.jpeg
@@ -10,6 +8,10 @@
 *.tif
 *.tiff
 *.psd
+
+# Proposals that every contributor should be able to see (JPG, under 1 MB each)
+!brainstorm/*/initial/images/*.jpg
+!brainstorm/*/review/images/*.jpg
 
 # Logs written by image runs
 log.jsonl

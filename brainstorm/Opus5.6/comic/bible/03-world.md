@@ -1,6 +1,6 @@
 # The planet
 
-**State: working answer (Q20).** The author hasn't settled this. The cave is decided (D17). See [OPEN.md](../../decisions/OPEN.md).
+**Opus5.6's proposal, not decided.** The guesses behind it are Q20 in [assumptions.md](../../assumptions.md).
 
 It has no name yet. Contains no secrets.
 

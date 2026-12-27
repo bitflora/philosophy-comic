@@ -1,6 +1,6 @@
 # Powers: how salvage works
 
-**State: working answer (Q19, Q4).** The author hasn't settled this. That he salvages a power or an idea is decided (D3). See [OPEN.md](../../decisions/OPEN.md).
+**Opus5.6's proposal, not decided.** The guesses behind it are Q19, Q4 in [assumptions.md](../../assumptions.md).
 
 ## The rule in one line
 When the Seeker honestly accepts part of an enemy's idea and says **"I'll grant you that"**, that part becomes his.

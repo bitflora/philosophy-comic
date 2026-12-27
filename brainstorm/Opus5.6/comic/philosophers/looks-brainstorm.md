@@ -1,8 +1,8 @@
 # Looks brainstorm
 
-**State: working answer (Q15).** The author hasn't settled this. The everyday looks of Plato and Aristotle are decided (D16). See [OPEN.md](../../decisions/OPEN.md).
+**Opus5.6's proposal, not decided.** The guesses behind it are Q15 in [assumptions.md](../../assumptions.md).
 
-This is the starting material for the [Q15 brainstorm](../../brainstorm/Q15-ruler-looks/brief.md). Write new looks there, not here.
+Versions A to D are tagged Opus5.6-P5-1 to 4 in [`P5-philosophers.md`](../../initial/P5-philosophers.md).
 
 Four versions of each ruler, for the author to mix. **A** is the one written up in the ruler files and in [the-15-at-a-glance.md](the-15-at-a-glance.md). B, C and D were rolled on 26 Dec 2026 and nothing else uses them yet. City ideas and powers stay the same unless a version says otherwise.
 

@@ -1,8 +1,9 @@
 # Changes
-Newest first. The author's words, then what changed. In older lines, a guess called G12 is now Q12 in `../../decisions/OPEN.md`, and `01-guesses.md` is now `../../decisions/`.
+Newest first. The author's words, then what changed. In older lines, a guess called G12 is now Q12 in `../../assumptions.md`, and `01-guesses.md` is now split between that page and `../../../../decisions/`.
 
 | Date | Change | Affects |
 |---|---|---|
+| 2026-12-26 | **The author wrote a new list of decisions** (`decisions/DECIDED.md`, D31 to D37), and six open points for every agent to brainstorm. "For now everything should be treated as a brainstorm by Opus5.6." The whole draft moved here from the top of the repo. No story content changed. `../../README.md` lists where the draft no longer fits | everything |
 | 2026-12-26 | Asked whether the art route is now local image models and not code-drawn art, the author said: "Yes, local models" (D30). Which model and method is open (Q21). The code-drawn guides stay in the art folder, marked as the old route | START-HERE, `../art/` |
 | 2026-12-26 | The author: "I would like to bring in a few different agents to contribute, how can we best arrange this repo so that set decisions are clearly demarked, and we have areas to allow different agents to contribute different brainstorms as we work towards consensus?" He approved the new layout. His decisions are in `decisions/DECIDED.md`, our guesses in `decisions/OPEN.md`, and brainstorms in `brainstorm/`. Agents no longer pick up chapters by themselves. No story content changed | START-HERE, 01, and the Q-numbers in 02, 04, 05, 06 |
 | 2026-12-26 | The author: "Make the guard a man." The young guard at the gate is now a fair-haired man of about twenty. Seven panels on pp. 5 to 8 are redrawn | ch1 pp. 5, 6, 41; drawn pages 5 to 8 |

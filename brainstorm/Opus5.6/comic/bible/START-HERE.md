@@ -1,18 +1,18 @@
 # Start here
 
-You're an agent picking up one piece of this comic. Read [`AGENTS.md`](../../AGENTS.md) at the top of the repo first, then this page. They assume you know nothing else about the project.
+You're an agent picking up one piece of this comic. Read [`AGENTS.md`](../../../../AGENTS.md) at the top of the repo first, then this page. They assume you know nothing else about the project.
 
-**We're still brainstorming (D29).** Work on a chapter only when the author has asked for that chapter. Don't pick up the next open one by yourself. To put forward ideas, go to [`brainstorm/`](../../brainstorm/README.md) instead.
+**This is Opus5.6's draft, not the comic's canon.** Work on it only when the author asks for this version by name. To put forward ideas of your own, use your own space: see [`brainstorm/README.md`](../../../README.md). [This contributor's page](../../README.md) lists where the draft no longer fits what the author has decided.
 
-**D-numbers are decided, Q-numbers are working answers that can still change.** They're listed in `../decisions/`. Anything on these pages without a D-number is our proposal.
+**D-numbers are decisions, in `../../../decisions/`. Q-numbers are this draft's guesses, in `../assumptions.md`.**
 
 **The comic in six lines.** The Seeker is Alcibiades, the most gifted and least reliable man in Athens, with a second life and a plain face. **The reader isn't told that, and nothing about who he was comes out before ch6** (`02`). He crosses a wasteland to Plato's perfect city. It's already cracking, because every city does, and he opens the door that starts the end of it. Fourteen pieces come down on the horizon, and each becomes the city of a reborn philosopher with a wild sci-fi or supernatural body. He goes from one to the next, trying to get it right: he argues, he fights, he takes one true thing from each, and he doesn't always succeed. Meanwhile some of them are gathering round Marx.
 
 **The ending isn't decided, on purpose.** The author wants to see what emerges. Never write a chapter that settles who the last enemy is or what the planet is for. When you find something good, add it to `threads.md`.
 
-The comic belongs to its author, called "the author" in these files. His own decisions are in `../decisions/DECIDED.md` and outrank every file here. The one agents break most often: **pulpy, no Whedon-style quips, always the awesomer choice, serious issues underneath.** See `06`. Nobody else can approve work.
+The comic belongs to its author, called "the author" in these files. His own decisions are in `../../../decisions/DECIDED.md` and outrank every file here. The one agents break most often: **pulpy, no Whedon-style quips, always the awesomer choice, serious issues underneath.** See `06`. Nobody else can approve work.
 
-**Where the files are.** On the author's PC, in `%USERPROFILE%\code\philosophy-comic\comic\`. That's the working copy; don't use one from anywhere else. Paths and commands on this page start from that `comic` folder, so go there first. On Windows itself, type `python` where this says `python3`.
+**Where the files are.** On the author's PC, in `%USERPROFILE%\code\philosophy-comic\brainstorm\Opus5.6\comic\`. That's the working copy; don't use one from anywhere else. Paths and commands on this page start from that `comic` folder, so go there first. On Windows itself, type `python` where this says `python3`.
 
 ## 1. Pick a chunk
 Run `python3 bible/tools/comic.py status`, or read `STATUS.md`. A chapter goes through four stages, in order:
@@ -35,7 +35,7 @@ If it says that the stage is taken, choose another. Claims older than 24 hours c
 ## 2. Read, in this order
 | For | Read |
 |---|---|
-| Everything | this page, `../decisions/DECIDED.md`, `../decisions/OPEN.md`, `02-seeker.md`, `03-world.md`, `06-tone-and-sides.md`, `07-powers.md`, the chapter's entry in `outline/` |
+| Everything | this page, `../../../decisions/DECIDED.md`, `../assumptions.md`, `02-seeker.md`, `03-world.md`, `06-tone-and-sides.md`, `07-powers.md`, the chapter's entry in `outline/` |
 | Outline | also `04-secret.md`, `05-cast.md`, `08-series-arc.md`, the outline entries on either side, and the ruler's file in `../philosophers/` |
 | Script | also `04-secret.md`, `05-cast.md`, the chapter's `outline.md`, the ruler's file, `CONTINUITY.md` up to this chapter, and the last three pages of the previous script |
 | Panels | also the script, `CONTINUITY.md` for what everybody is wearing and carrying, and all guides in `../art/` |
@@ -43,7 +43,7 @@ If it says that the stage is taken, choose another. Claims older than 24 hours c
 
 `chapters/ch01/` is a finished example of an outline and a script. Match its level of detail.
 
-**If files disagree:** the author's latest word, then `../decisions/DECIDED.md`, then `changes.md`, then approved chapters, then this bible, then a draft chapter. `../philosophers/` wins on a ruler's look, powers and biography. `../art/` wins on how anything is drawn. The bible wins on the plot.
+**If files disagree:** the author's latest word, then `../../../decisions/DECIDED.md`, then `changes.md`, then approved chapters, then this bible, then a draft chapter. `../philosophers/` wins on a ruler's look, powers and biography. `../art/` wins on how anything is drawn. The bible wins on the plot.
 
 ## 3. Write
 Copy the matching file from `templates/`. Save only inside `chapters/chNN/` (two digits, or `ch12.5` for a side chapter):
@@ -53,7 +53,7 @@ chapters/ch07/
 ```
 Work on your own. Don't stop to ask the author about anything that can be changed later. Decide, and write it under **Choices I made** at the end of your file. Stop only if two of the author's own instructions conflict.
 
-You may change a ruler, a plot, a joke or a fight from the volume outline if yours is better. You may not change the chapter's **Arc** line, reveal a secret early, invent history, or settle anything listed as open in `threads.md` or `../decisions/OPEN.md`.
+You may change a ruler, a plot, a joke or a fight from the volume outline if yours is better. You may not change the chapter's **Arc** line, reveal a secret early, invent history, or settle anything listed as open in `threads.md` or `../assumptions.md`.
 
 ## 4. Check before you finish
 - [ ] It has one picture that somebody would put on a T-shirt.
@@ -96,16 +96,16 @@ Only three volumes are planned, so that the story can follow what works. When th
 4. Tell the author in a few lines what you chose and why. Carry on without waiting, because he can change it.
 
 ## When the author asks for a change
-1. If he settled something, add it to `../decisions/DECIDED.md` and follow **Closing a question** in `../decisions/OPEN.md`. Then add a line to `changes.md`: date, his words, what it affects.
+1. If he settled something, add it to `../../../decisions/DECIDED.md` and update `../assumptions.md`. Then add a line to `changes.md`: date, his words, what it affects.
 2. Change the bible file first, then the chapters.
 3. For each chapter affected that you don't fix now: `comic.py flag 12 script "the Captain is now 50"`. It shows as **needs revision** until someone claims and finishes it.
 4. Search all chapters for the old fact: `grep -rn "old fact" chapters/ bible/`.
 
 ## Prompts that work
-- "Read bible/START-HERE.md and outline chapters 9 to 12."
-- "Read START-HERE.md in the comic's bible folder and write the script for chapter 3."
+- "Read brainstorm/Opus5.6/comic/bible/START-HERE.md and outline chapters 9 to 12."
+- "Read brainstorm/Opus5.6/comic/bible/START-HERE.md and write the script for chapter 3."
 - "Read START-HERE.md and write the panels for chapter 1."
 - "Read START-HERE.md. The author wants the Captain to be older. Make the change everywhere."
 
 ## Files
-`../decisions/` what's decided and what isn't. `02` the Seeker. `03` the planet. `04` **secret**. `05` cast. `06` tone and taking sides. `07` powers. `08` the arc. `threads.md` what's open, and candidate endings. `outline/` volumes 1 to 3. `templates/`. `changes.md`. `STATUS.md` and `CONTINUITY.md` are generated.
+`../../../decisions/` what's decided and what isn't. `02` the Seeker. `03` the planet. `04` **secret**. `05` cast. `06` tone and taking sides. `07` powers. `08` the arc. `threads.md` what's open, and candidate endings. `outline/` volumes 1 to 3. `templates/`. `changes.md`. `STATUS.md` and `CONTINUITY.md` are generated.
