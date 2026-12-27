@@ -12,6 +12,7 @@
 # Proposals that every contributor should be able to see (JPG, under 1 MB each)
 !brainstorm/*/initial/images/*.jpg
 !brainstorm/*/review/images/*.jpg
+!brainstorm/*/refinement/images/*.jpg
 
 # Lettered pages, proofs and books, rebuilt by page.py
 brainstorm/*/comic/chapters/*/pages/out/

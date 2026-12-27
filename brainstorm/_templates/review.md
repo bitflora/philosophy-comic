@@ -3,13 +3,13 @@
 **By:** TAG. **Review Brainstorming.**
 
 ## What the author has said
-Quote every `AUTHOR:` line on this point, and say what you take from it.
+His votes and comments on this point, from [`votes/VOTES.md`](../../../votes/VOTES.md), and what you take from them.
 
 ## Comments on the others
 | Item | What works | What doesn't |
 |---|---|---|
 
-## My new attempt: TAG-Pn-R1
+## TAG-Pn-R1: a short name
 What the point asks for.
 
 **Taken from:** the tags, and what you took from each.

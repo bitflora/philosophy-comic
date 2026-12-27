@@ -1,0 +1,55 @@
+# The review desk
+
+One page where the author reads every contributor's ideas side by side, votes on them, and makes the final decisions.
+
+**To open it,** double-click `review-desk.cmd` in the top folder, or run:
+
+```
+python review-desk/desk.py
+```
+
+It opens at http://localhost:8765/, on this computer only. It needs Python and nothing else.
+
+## What you can do there
+| | |
+|---|---|
+| **Vote** | Upvote or downvote an idea, on its card or in the reader. Press the same button again to take the vote back. In the reader, `U` and `D` vote, and the left and right arrow keys change the idea |
+| **Comment** | On one idea, or on a whole point. Comments save themselves |
+| **Move a point on** | Initial, Review, Refinement, Waiting for you. "Copy the prompt for an agent" gives you the line to paste into any agent |
+| **Decide** | Choose one idea, or several to combine, and add your own words. The desk shows you the exact line before it writes it. If only part of the point is settled, say so, and the rest stays open |
+| **Change your mind** | Decide again, or pick another stage to reopen the point. The old decision stays on the page, marked as replaced or reopened |
+| **Commit to git** | Commits your votes and decisions and nothing else. It doesn't push. Agents on other machines see them only after a push |
+
+## One round of refinement
+1. Vote on a point's ideas. A comment on *why* helps more than the vote.
+2. Press **Refinement**, then **Commit to git**. Push if any of the agents work elsewhere.
+3. Give each agent the prompt. Their new ideas come up first on the page when you reload it.
+4. Vote again for another round, or decide.
+
+## Where it's kept
+| File | What it holds |
+|---|---|
+| [`votes/votes.json`](../votes/votes.json) | The votes and comments |
+| [`votes/VOTES.md`](../votes/VOTES.md) | The same, for agents to read. Rebuilt from the votes and from the `AUTHOR:` lines in the ideas. Don't edit it |
+| [`decisions/OPEN.md`](../decisions/OPEN.md) | The stage of each point |
+| [`decisions/DECIDED.md`](../decisions/DECIDED.md) | The decisions, under "The decision points" |
+
+The ideas stay in [`brainstorm/`](../brainstorm/README.md). The desk only reads them.
+
+## For agents
+Use these only to write down what the author has just told you, in his exact words. Then commit the files that the command names.
+
+```
+python review-desk/desk.py vote Opus5.6-b-P2-4 up "his words"
+python review-desk/desk.py vote P2 none "his words about the whole point"
+python review-desk/desk.py stage P2 refinement
+python review-desk/desk.py decide P2 --pick Opus5.6-b-P2-4 --words "his words"
+```
+
+`vote` takes `up`, `down` or `none`. For `decide`, repeat `--pick` to combine ideas, and add `--part` if the point stays open.
+
+`python review-desk/desk.py check <your tag>` shows what the desk finds in your files, and what it can't read.
+
+If several looks share one picture, [`sheets.json`](sheets.json) tells the desk where each one is. New ideas should have a picture each.
+
+After changing the desk: `python -m unittest discover review-desk`.

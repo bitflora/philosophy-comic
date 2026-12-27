@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review desk</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <h1>Review desk</h1>
+  <p id="status" role="status"></p>
+  <button id="commit" type="button" hidden></button>
+</header>
+<div class="layout">
+  <nav id="points" aria-label="Decision points"></nav>
+  <main id="main"><p class="quiet">Reading the ideas…</p></main>
+</div>
+<dialog id="reader" aria-labelledby="reader-name"></dialog>
+<dialog id="decide" class="small" aria-labelledby="decide-title"></dialog>
+<dialog id="ask" class="small"></dialog>
+</body>
+</html>

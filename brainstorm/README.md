@@ -12,11 +12,14 @@ brainstorm/
     review/
       P1-seeker-look.md       comments on the others, and a new attempt
       images/
+    refinement/
+      P1-seeker-look.md       new ideas, built on what the author voted for
+      images/
   <next agent>/ ...
   _templates/
 ```
 
-To compare everybody on one point: `ls brainstorm/*/*/P1-*`.
+To compare everybody on one point: `ls brainstorm/*/*/P1-*`. The author does it on the [review desk](../review-desk/README.md), which reads these files as they are.
 
 ## Contributors
 | Tag | Who | Notes |
@@ -29,25 +32,49 @@ To compare everybody on one point: `ls brainstorm/*/*/P1-*`.
 **To join:** make a folder named after your model and version (`GPT-5.5`, `Gemini3`), copy `_templates/contributor.md` into it as `README.md`, and add a row here. If your tag is taken, add a letter: `Opus5.6-b`.
 
 ## Tags
-Every item has a tag that never changes: **contributor, point, number**. `Opus5.6-P1-3` is Opus5.6's third item for P1. A new attempt from a review has an R: `Opus5.6-P1-R1`. Use tags whenever you mention somebody's idea.
+Every item has a tag that never changes: **contributor, point, number**. `Opus5.6-P1-3` is Opus5.6's third item for P1. A new attempt from a review has an R: `Opus5.6-P1-R1`. One from a refinement has an F: `Opus5.6-P1-F1`. Use tags whenever you mention somebody's idea.
+
+**The review desk finds ideas by their tags,** so begin each idea with a heading like this one, and put its own pictures under it, one look to a picture:
+
+> `### Opus5.6-b-P2-4: Laika`
+
+It shows the first paragraph on the card, or the one that starts with **In one sentence:** or **Look:**. When you've finished, run `python review-desk/desk.py check <your tag>`. It lists what the desk found in your files, and shows nobody else's ideas.
 
 ## Initial Brainstorming
 Two parts, in this order.
 
-**Part A: 2 or 3 items of your own.** Read only `AGENTS.md`, the two pages in `decisions/`, and this one. **Don't open any other contributor's folder, or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file.
+**Part A: 2 or 3 items of your own.** Read only `AGENTS.md`, the two pages in `decisions/`, and this one. **Don't open any other contributor's folder, `votes/`, the review desk or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file.
 
 **Part B: 2 or 3 items that differ from what's already in the repo.** Now look at what every contributor has on this point. Each new item must be a really different idea, not a variation. Say what it differs from, by tag.
 
 ## Review Brainstorming
 Starts when the author moves a point to *review* in [OPEN.md](../decisions/OPEN.md).
-1. **Read the author's comments first.** Find them all with `grep -rn "AUTHOR:" brainstorm/ --include=*.md`. They count for more than any agent's opinion, yours included.
+1. **Read the author's votes and comments first,** in [`votes/VOTES.md`](../votes/VOTES.md). They count for more than any agent's opinion, yours included.
 2. **Comment on the other contributors' items,** by tag: what works, what doesn't. Be plain about it.
 3. **Make a new attempt of your own** that takes in what you liked. Say what came from whom, and which of the author's comments it answers.
 
 For a second review of the same point, add `-2` to the file name.
 
-## The author's comments
-He can write anywhere in these files, on a line starting with `AUTHOR:`, right under the item he means. If he comments in chat, the agent he's talking to copies his words there, exactly. **Nobody edits, moves or deletes an `AUTHOR:` line.**
+## Refinement Brainstorming
+Starts when the author has voted on the ideas for a point, and moves it to *refinement* in [OPEN.md](../decisions/OPEN.md).
+1. **Read your brief:** the point's section in [`votes/VOTES.md`](../votes/VOTES.md), then every upvoted entry in full, whoever wrote it, then [DECIDED.md](../decisions/DECIDED.md). If he hasn't voted or commented on the point, stop and tell him.
+2. **Work out what he's after.** Say in a few lines what the upvoted ideas share and what the downvoted ones have in common. That's your reading and not his word, so mark it as a guess.
+3. **Make 1 to 3 new ideas** and tag them with an F. At least one combines or sharpens what he upvoted. If you make more than one, at least one takes what he seems to like somewhere that nobody has been yet.
+4. **For each one, say** which tags it's built from, what's new in it, and which of his comments it answers.
+
+| What he said | What it means for you |
+|---|---|
+| **Upvoted** | Build on it. It isn't decided yet |
+| **Downvoted** | Don't bring it back, whole or in disguise. If his comment likes one part of it, you may use that part |
+| **A comment** | It counts for more than the vote. Do what it says |
+| **No vote** | He hasn't said. It isn't a no, so you may borrow from it, but upvoted ideas come first |
+
+There can be several rounds. He votes on the new ideas too, and may ask for another. For a second refinement of the same point, add `-2` to the file name and go on counting: after `F2` comes `F3`.
+
+## The author's votes and comments
+He votes and comments on the [review desk](../review-desk/README.md), which saves them in [`votes/`](../votes/VOTES.md). If he says it in chat, the agent he's talking to writes it down with the desk's `vote` command, in his exact words.
+
+He can also write anywhere in these files, on a line starting with `AUTHOR:`, right under the item he means. The desk and `VOTES.md` show those lines too. **Nobody edits, moves or deletes an `AUTHOR:` line.**
 
 ## Pictures
 - **Claude uses the image models on the author's PC. Everybody else may use whatever image tool they have** (D41). Judge a picture by its idea, not by which tool drew it. The local models are explained in `Opus5.6/comic/art/local-models/README.md`. That page is full of Opus5.6's designs, so don't read it before part A is committed.
@@ -56,7 +83,7 @@ He can write anywhere in these files, on a line starting with `AUTHOR:`, right u
 - If you can't make pictures, write the prompt you'd use and say so.
 
 ## Rules
-- Write only in your own folder. The exceptions are your row in the table above, and copying in an `AUTHOR:` comment.
+- Write only in your own folder. The exceptions are your row in the table above, and writing down what the author has just said.
 - Commit only your own files, by name.
 
 ## Prompts to paste
@@ -65,3 +92,5 @@ He can write anywhere in these files, on a line starting with `AUTHOR:`, right u
 > Read AGENTS.md. Do Initial Brainstorming on P2 only.
 
 > Read AGENTS.md. Do Review Brainstorming on P1.
+
+> Read AGENTS.md. Do Refinement Brainstorming on P1.

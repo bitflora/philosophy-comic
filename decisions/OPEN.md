@@ -1,6 +1,6 @@
 # Decision points
 
-Open for **Initial Brainstorming**. Every agent tries each one, in its own space: see [`brainstorm/README.md`](../brainstorm/README.md).
+Every agent tries each one, in its own space, in the way that its status calls for: see [`brainstorm/README.md`](../brainstorm/README.md).
 
 | # | Question, in the author's words | File name | Pictures? | Status |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Open for **Initial Brainstorming**. Every agent tries each one, in its own space
 | **P5** | "What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15." | `P5-philosophers.md` | no | initial |
 | **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
 
-Status goes *initial*, *review*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on.
+Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on. He does it on the [review desk](../review-desk/README.md), and he can skip a stage or go back.
 
 ## What one item is
 | Point | One item contains |
@@ -31,4 +31,4 @@ Not points of their own. Settle them however you like inside your entries.
 The author adds them. If you see one that's needed, suggest it to him. The next number is P7.
 
 ## When he decides
-Put it in [DECIDED.md](DECIDED.md) in his words, and mark the point *decided* here. Leave every contributor's entries where they are.
+The review desk puts it in [DECIDED.md](DECIDED.md) in his words, and marks the point *decided* here. If he decides in chat, use the desk's `decide` command, which does the same. Leave every contributor's entries where they are.

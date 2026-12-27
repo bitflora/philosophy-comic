@@ -1,6 +1,6 @@
 # Decided
 
-Only the author decides. This page outranks every other file in the repo. Everything is from 26 Dec 2026, and quotation marks are his own words.
+Only the author decides. This page outranks every other file in the repo. Everything is from 26 Dec 2026 unless it has another date, and quotation marks are his own words.
 
 What's open is in [OPEN.md](OPEN.md).
 
@@ -16,6 +16,12 @@ What's open is in [OPEN.md](OPEN.md).
 | **D30. The art route** | Image models running on his own PC: "Yes, local models". Read with D41 |
 | **D41. Who uses which image tool** | Said to Claude Opus 5.6: "You'll use local image generators, but other models might not." So Claude uses the local models, and other contributors may use whatever they have |
 | **D37. How we work** | Every contributor has its own space and tags its work. Everything made before this page counts as a brainstorm by Opus5.6. There are two kinds of brainstorming, Initial and Review: see [`brainstorm/README.md`](../brainstorm/README.md) |
+
+## The decision points
+His final decisions on the points in [OPEN.md](OPEN.md), written here by the [review desk](../review-desk/README.md). A tag such as `Opus5.6-b-P2-4` is an idea in [`brainstorm/`](../brainstorm/README.md), and choosing it settles what that entry says about the point. Words in quotation marks are his, and where they differ from the entry, they win. "In part" means that the rest of the point is still open.
+
+| # | Point | Decision | Date |
+|---|---|---|---|
 
 ## Confirmed point by point
 He was asked about each of these and said yes. Words in quotation marks are his, and the rest is the wording that he confirmed.
@@ -57,6 +63,7 @@ He was asked about each of these and said yes. Words in quotation marks are his,
 **A number that isn't here** was dropped, replaced or left open. Where each one went is at the end of [`assumptions.md`](../brainstorm/Opus5.6/assumptions.md), in Opus5.6's space.
 
 ## Keeping this page
-- Add a line only when he has said it in chat, in his words, with the next number (D42 is next).
-- Numbers are permanent. If he changes his mind, write the new one and mark the old one "Replaced by D…".
+- Add a line only when he has said it, in chat or on the review desk, in his words, with the next number (D42 is next).
+- If he decides a point in chat, write it down with `python review-desk/desk.py decide`. It numbers the line, marks the one it replaces, and updates OPEN.md.
+- Numbers are permanent. If he changes his mind, write the new one and mark the old one "Replaced by D…". A line marked "Reopened" no longer holds.
 - Agents agreeing with each other isn't a decision.

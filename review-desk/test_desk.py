@@ -1,0 +1,250 @@
+"""python -m unittest discover review-desk"""
+import json
+import subprocess
+import tempfile
+import threading
+import unittest
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+import desk
+from ideas import Ideas
+from records import Problem, Records
+
+OPEN = '''# Decision points
+| # | Question | File name | Pictures? | Status |
+|---|---|---|---|---|
+| **P1** | "Who?" | `P1-look.md` | yes | initial |
+| **P2** | "What dog?" | `P2-dog.md` | yes | review |
+'''
+DECIDED = '''# Decided
+| # | Decision |
+|---|---|
+| **D7. The dog** | "A dog." |
+
+## The decision points
+| # | Point | Decision | Date |
+|---|---|---|---|
+
+## Later
+| D41 | Tools |
+- The next number (D42 is next).
+'''
+ANN = '''# P2
+AUTHOR: "More dogs."
+
+## Part A
+### Ann-P2-1: rex
+**Name:** Rex.
+
+**In one sentence:** a *big* dog <script>alert(1)</script>.
+
+![Ann-P2-1](images/P2-1.jpg)
+Model: some model.
+
+AUTHOR: "Good dog."
+
+### Nearly included
+A cat.
+
+### Ann-P2-2, 3 and 4: Three pups
+Small.
+
+## My favourite
+**Ann-P2-1, Rex.** He's big.
+'''
+BOB = '''# P2
+| Tag | On the sheet | The look |
+|---|---|---|
+| Bob-P2-1 | 1 Spot | Has spots |
+| Bob-P2-2 | 2 Dash | Is fast |
+
+Both are good.
+'''
+BOB_REVIEW = '''# P2
+## Comments on the others
+| Item | What works | What doesn't |
+|---|---|---|
+| Ann-P2-1 | Big | Loud |
+
+## My new attempt: Bob-P2-R1
+A new dog.
+'''
+ANN_REFINED = '''# P2
+## Ann-P2-F1: Rex with spots
+**Built from:** Ann-P2-1 and Bob-P2-1.
+'''
+
+
+class Base(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        for name, text in {
+            'decisions/OPEN.md': OPEN, 'decisions/DECIDED.md': DECIDED, 'secret.md': 'secret',
+            'brainstorm/Ann/initial/P2-dog.md': ANN, 'brainstorm/Ann/initial/images/P2-1.jpg': 'x',
+            'brainstorm/Ann/refinement/P2-dog.md': ANN_REFINED,
+            'brainstorm/Bob/initial/P2-dog.md': BOB, 'brainstorm/Bob/review/P2-dog.md': BOB_REVIEW,
+        }.items():
+            self.put(name, text)
+        self.git('init', '-q')
+        self.git('config', 'user.email', 'test@example.com')
+        self.git('config', 'user.name', 'Test')
+        self.git('add', '.')
+        self.git('commit', '-qm', 'start')
+        self.records = Records(self.root)
+
+    def put(self, name, text):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, 'utf-8')
+
+    def get(self, name):
+        return (self.root / name).read_text('utf-8')
+
+    def git(self, *args):
+        return subprocess.run(['git', *args], cwd=self.root, check=True, capture_output=True, text=True).stdout
+
+    def decide(self, point, picks=(), words='', closes=True, **more):
+        return self.records.decide(point, list(picks), words, closes, Ideas(self.root), **more)
+
+
+class TestIdeas(Base):
+    def setUp(self):
+        super().setUp()
+        self.ideas = Ideas(self.root)
+
+    def test_finds_every_layout_newest_stage_first(self):
+        self.assertEqual([i['tag'] for i in self.ideas.for_point('P2')], [
+            'Ann-P2-F1', 'Bob-P2-R1', 'Ann-P2-1', 'Ann-P2-2', 'Ann-P2-3', 'Ann-P2-4', 'Bob-P2-1', 'Bob-P2-2'])
+
+    def test_one_idea(self):
+        rex = self.ideas.items['Ann-P2-1']
+        self.assertEqual(rex['name'], 'Rex')
+        self.assertEqual(rex['summary'], 'A big dog <script>alert(1)</script>.')     # set as text by the page
+        self.assertNotIn('<script>', rex['html'])
+        self.assertIn('A cat.', rex['html'])
+        self.assertEqual(rex['images'], [dict(src='/img/brainstorm/Ann/initial/images/P2-1.jpg', alt='Ann-P2-1')])
+        self.assertEqual(rex['author'], ['"Good dog."'])
+        self.assertIn("He's big", rex['favourite'])
+        self.assertEqual([(r['by'], [s['html'] for s in r['said']]) for r in rex['reviews']], [('Bob', ['Big', 'Loud'])])
+
+    def test_table_rows(self):
+        spot = self.ideas.items['Bob-P2-1']
+        self.assertEqual((spot['name'], spot['summary']), ('Spot', 'Has spots'))
+        self.assertIn('Both are good.', spot['html'])
+
+    def test_comment_on_the_whole_point(self):
+        self.assertEqual([c['text'] for c in self.ideas.comments], ['"More dogs."'])
+
+    def test_warnings(self):
+        self.assertEqual([w for w in self.ideas.warnings if 'has no name' not in w[1]], [])
+        self.put('brainstorm/Bob/refinement/P1-look.md', '# P1\n## A look\nNo tag here.\n')
+        self.put('brainstorm/Bob/refinement/P2-dog.md', '## Bob-P2-1: Again\n![x](images/none.jpg)\n')
+        text = '\n'.join(w for _, w in Ideas(self.root).warnings)
+        self.assertIn('no ideas found', text)
+        self.assertIn('Bob-P2-1 is already used', text)
+
+
+class TestRecords(Base):
+    def test_votes(self):
+        self.records.vote('Ann-P2-1', 'up', 'Yes.\n\nBut smaller.')
+        self.records.vote('Ann-P2-1', comment='Yes.')
+        self.assertEqual(self.records.votes()['Ann-P2-1']['vote'], 'up')
+        self.records.vote('Bob-P2-1', 'down')
+        self.records.vote('P2', comment='All too tame.')
+        self.records.write_summary(Ideas(self.root))
+        text = self.get('votes/VOTES.md')
+        p2 = text[text.index('## P2'):]
+        order = [p2.index(t) for t in ('All too tame.', 'More dogs.', '### Upvoted', 'Ann-P2-1]', '> Yes.', 'Good dog.',
+                                       '### Downvoted', 'Bob-P2-1]', '**Nothing said yet** on 6 of 8')]
+        self.assertEqual(order, sorted(order))
+        self.records.vote('Bob-P2-1', 'none')
+        self.assertNotIn('Bob-P2-1', self.records.votes())
+        with self.assertRaises(Problem):
+            self.records.vote('Bob-P2-1', 'maybe')
+
+    def test_decide_again_and_reopen(self):
+        self.assertEqual(self.decide('P2', ['Ann-P2-1'], 'x', dry=True)['number'], 'D42')
+        self.assertEqual(self.get('decisions/DECIDED.md'), DECIDED)
+        self.decide('P2', words='She is | brown.\nAnd "loud".', closes=False)
+        self.assertEqual(self.records.point('P2')['stage'], 'review')
+        self.decide('P2', ['Ann-P2-1', 'Bob-P2-1'], 'With spots.')
+        self.assertEqual(self.records.point('P2')['stage'], 'decided (D43)')
+        self.decide('P2', ['Bob-P2-2'])
+        said = self.records.decisions()
+        self.assertEqual([(d['number'], d['part'], d['stands']) for d in said],
+                         [('D42', True, True), ('D43', False, False), ('D44', False, True)])
+        self.assertIn('She is | brown. And "loud".', said[0]['html'])
+        text = self.get('decisions/DECIDED.md')
+        self.assertIn('| **Replaced by D44.** Chosen: `Ann-P2-1` (Rex) + `Bob-P2-1` (Spot). "With spots." |', text)
+        self.assertIn('(D45 is next)', text)
+        self.records.set_stage('P2', 'refinement')
+        self.assertEqual([d['stands'] for d in self.records.decisions()], [True, False, False])
+        self.assertEqual(self.records.point('P2')['stage'], 'refinement')
+        self.assertEqual(self.records.point('P1')['stage'], 'initial')
+        self.assertTrue(self.get('decisions/DECIDED.md').startswith(DECIDED.split('|---|---|---|---|')[0]))
+
+    def test_refuses_nonsense(self):
+        for args in (('P9', [], 'x'), ('P2', ['No-P2-1'], 'x'), ('P2', [], ' ')):
+            with self.assertRaises(Problem):
+                self.decide(*args)
+        with self.assertRaises(Problem):
+            self.records.set_stage('P2', 'decided (D99)')
+        self.assertEqual(self.get('decisions/DECIDED.md'), DECIDED)
+
+    def test_commits_only_its_own_files(self):
+        self.put('brainstorm/Bob/initial/P2-dog.md', BOB + 'half done')
+        self.put('brainstorm/Ann/new.md', 'staged by Ann')
+        self.git('add', 'brainstorm/Ann/new.md')
+        self.records.vote('Ann-P2-1', 'up')
+        self.records.commit()
+        self.assertEqual(self.git('show', '--name-only', '--format=').split(), ['votes/votes.json'])
+        self.assertIn('A  brainstorm/Ann/new.md', self.git('status', '--porcelain'))
+        self.assertEqual(self.records.uncommitted(), [])
+
+
+class TestServer(Base):
+    def setUp(self):
+        super().setUp()
+        handler = type('Handler', (desk.Handler,), dict(records=self.records))
+        self.server = desk.Server(('127.0.0.1', 0), handler)
+        self.address = f'http://127.0.0.1:{self.server.server_address[1]}'
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+
+    def ask(self, path, data=None, **headers):
+        headers = {'Content-Type': 'application/json', **{k.replace('_', '-'): v for k, v in headers.items()}}
+        request = urllib.request.Request(self.address + path, data and json.dumps(data).encode(), headers)
+        try:
+            with urllib.request.urlopen(request) as answer:
+                return answer.status, answer.read()
+        except urllib.error.HTTPError as e:
+            with e:
+                return e.code, e.read()
+
+    def test_votes_and_state(self):
+        self.assertEqual(self.ask('/api/vote', dict(key='Ann-P2-1', vote='up'))[0], 200)
+        state = json.loads(self.ask('/api/state')[1])
+        self.assertEqual(state['votes']['Ann-P2-1']['vote'], 'up')
+        self.assertEqual(self.ask('/api/vote', dict(key='Nobody-P2-1', vote='up'))[0], 400)
+
+    def test_other_sites_cannot_use_it(self):
+        vote = dict(key='Ann-P2-1', vote='up')
+        self.assertEqual(self.ask('/api/vote', vote, Origin='https://example.com')[0], 403)
+        self.assertEqual(self.ask('/api/vote', vote, Content_Type='text/plain')[0], 403)
+        self.assertEqual(self.ask('/api/state', Host='example.com')[0], 403)
+        self.assertEqual(self.records.votes(), {})
+
+    def test_serves_only_what_it_should(self):
+        self.assertEqual(self.ask('/img/brainstorm/Ann/initial/images/P2-1.jpg')[0], 200)
+        self.assertEqual(self.ask('/doc/brainstorm/Ann/initial/P2-dog.md')[0], 200)
+        for path in ('/doc/secret.md', '/doc/brainstorm/../secret.md', '/doc/brainstorm/%2e%2e/secret.md', '/img/.git/config'):
+            self.assertEqual(self.ask(path)[0], 404, path)
+
+
+if __name__ == '__main__':
+    unittest.main()
