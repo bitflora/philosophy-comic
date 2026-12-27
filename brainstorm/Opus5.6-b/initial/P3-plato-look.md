@@ -42,4 +42,39 @@ It doesn't spare his life either. Three times he went to Syracuse to make a tyra
 **In a fight.** Three opponents in one. First the lion comes out, and you can fight a lion. Then the beast, which grows a head for every want you have. The little golden man never fights. He gives orders, and the other two obey less and less. When the city falls, all three walk away from one another, and what's left on the throne is the outside of a man.
 
 ## Part B: different from what's here
-Follows once part A is committed.
+**Read for this:** Opus5.6's `P3-plato-look.md` with both picture sheets, `comic/philosophers/plato.md`, and the Plato part of `looks-brainstorm.md` (white-light beasts, five solids, winged chariot, Atlantis).
+
+**Where part A turned out to overlap:** Opus5.6-P3-2 is also a wrestler and Opus5.6-P3-3 also has a solid. Both are ordinary old men, though, and neither wrestles shadows.
+
+In all of those he's a man, or a giant, who speaks for himself. In these two he isn't.
+
+### Opus5.6-b-P3-4: Nobody has ever heard him speak
+**In one sentence:** a giant made of burnt pages with nothing under the hood, who can only talk through masks, and the one that he wears most is Socrates.
+
+![Opus5.6-b-P3-4](images/P3-4.jpg)
+<sub>FLUX 3 Image Klein, seed 43. Epic full view, solemn and eerie, in an empty ancient Greek marble theatre at night: a giant hooded figure, four times as tall as a man, whose whole robe and body are made of thousands of burnt papyrus scrolls and charred pages with glowing ember edges. Inside the hood there is only black emptiness, no face, no eyes. With both long paper hands he holds out in front of his chest one large white marble mask, the calm face of the old philosopher Socrates: bald forehead, broad snub nose, thick beard, a gentle, sad smile, the eye holes shining with warm golden light. Other plain white Greek theatre masks float in the dark around him, a king, a soldier, a woman, a slave. Below, seen from behind and very small, a man in a purple cloak has fallen to his knees and reaches one hand up toward the mask.</sub>
+
+**Why it fits.** He had a weak voice, they say (DL 3.5, *doc*). As a young man he wrote tragedies. Then he heard Socrates and threw them into the fire (DL 3.5, *doc*). Later he banned the poets from his perfect city (*Republic* X, *doc*†). And yet everything that he left us is drama: some thirty dialogues in which other people talk. He never appears as a speaker in one *(doc)*†. The greatest playwright of his century, and he won't admit to it. His body is the plays he burned.
+
+**What it does to the Seeker.** The mask he wears most is the snub-nosed, ugly, beloved old man. The Seeker loved one person in his life who could make him ashamed (*Symposium* 216b, *doc*†), and in chapter 1 that person turns round and says hello. It isn't him. It's what Plato has made of him. **Is it a good likeness?** Only the Seeker is in a position to know, and he doesn't say.
+
+**In a fight.** He casts you. A mask flies onto your face and you have your part: the Coward, the Son, the Traitor. You speak its lines and make its moves until the scene is over. The way out is to ask him, in your own voice, what *he* thinks. He has no mask for that.
+
+**Differs from:** Opus5.6-P3-5, the shadow-maker, who has small puppets on his belt. There he's a plain man who shows shadows. Here he isn't there at all.
+
+### Opus5.6-b-P3-5: The king of the hive
+**In one sentence:** a golden insect emperor with a philosopher's bearded face and wings folded like a mantle, on a throne of wax, over ten thousand cells.
+
+![Opus5.6-b-P3-5](images/P3-5.jpg)
+<sub>FLUX 3 Image Klein, seed 31. Epic full view: a majestic insect emperor philosopher, a tall slender golden bee-like alien with a wise bearded human face of polished gold, large dark honeycomb eyes, translucent wings folded like a white philosopher's mantle, six arms, two of them open in blessing, a crown of golden hexagons. He sits high in a throne room of glowing wax hexagon cells, thousands of cells, each holding one sleeping white-robed citizen. Honey light. Winged armoured bee-guards with spears stand in perfect rows. Alien, calm, holy.</sub>
+
+**Why it fits.** The image is his. We have brought you up, he tells the philosophers, to be "rulers and kings of our hive", and so you must go back down and serve (*Republic* 520b, *doc*). The idle rich who ruin a city are its "drones" (book 8, *doc*). A later legend adds that bees settled on his lips when he was a baby *(disp)*†. And what is his city, if not a hive? Everyone's born to a task, nobody owns a cell, nobody knows their mother, and it works.
+
+**It makes the case for him, too.** The hive is warm. It hums. It smells of honey, nobody is alone, and nobody is afraid. The Seeker hasn't slept so well in either of his lives.
+
+**In a fight.** He doesn't move. The city moves: ten thousand bodies with one thought, closing round you and beating their wings until you cook. That's how real bees kill a hornet†. When the hive splits, it does what hives do. It swarms, and each swarm flies off with a queen of its own to build somewhere else. **D24, the city that comes apart into cities, is just what a hive does in summer.**
+
+**Differs from:** everything here, which is human. It's the only alien Plato.
+
+## My favourite
+**Opus5.6-b-P3-4, the masks.** It's true to him in a way that few people notice, it's frightening, and it puts the Seeker's lost teacher in the first chapter without breaking D35. Close behind it is **P3-1, the shadow wrestler**, who has the best single power to draw.

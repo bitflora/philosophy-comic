@@ -71,4 +71,60 @@ Out comes a lion of silver. Out comes a beast with a hundred heads. The dog tran
 **From the books:** the soul as a man, a lion and a many-headed beast inside one human skin (*Republic* 588c, *doc*). The marriage number, whose misreading begins the decline (546, *doc*).
 
 ## Part B: different from what's here
-Follows once part A is committed.
+**Read for this:** Opus5.6's `P6-chapter-1-plot.md`, `comic/chapters/ch01/outline.md` (not the full script), and the two `AUTHOR:` comments there. He wants the Seeker to stop standing in for modern views. He wants the setting to breathe. And he liked the woman searching for her baby, but wanted it subtler.
+
+All of Opus5.6's five plots, and my three, turn on something that the *Seeker* does or is. The first of these turns on the dog. The second hardly has a tour at all.
+
+### Opus5.6-b-P6-4: The dog takes the children home
+**Opens.** A man and a dog walk out of a cave. At the white city's gate, both are tested. He rings as iron. **She rings as gold.** Nobody laughs. Plato wrote it himself: a good guardian is like a well-bred dog, gentle to those she knows and fierce to strangers.
+
+**The city.** So she's given a bronze collar, a place at the guardians' table and a philosopher to read to her. He's given a rope and a block of marble. We see the city from both ends. Down here there's plain food, tired men, songs, and nobody hungry. Up there it's quiet, with the calm of people who own nothing. He finds it sensible. At night she comes down and sleeps on his feet.
+
+The children live together in one bright house. Nobody knows which are whose. Several women walk past it by a longer road than they need to. No one remarks on it.
+
+**What goes wrong.** The dog is on night duty at the children's house. She's a guardian. Her work is to know who belongs to whom, and she has a nose.
+
+At dawn she gets up. The children follow her in a line, holding hands. She walks down the long street and stops at a door. A child stays there. She goes on to the next.
+
+Not one word is spoken for eight pages.
+
+By noon some doors are shut for the first time. Behind a shut door there's a *mine*. By evening there's a store cupboard, and a lock. Aristotle has been waiting for this. He told Plato that likeness would give them away. He names each government as it passes: honour, then money, then everyone, then one man with a list. Soldiers go from house to house to take the children back. The dog stands in the street and changes, and the Seeker puts down his rope.
+
+**Ends.** The city isn't beaten. It comes apart along its households. Plato kneels in front of the dog. "She was the only one who did exactly what I asked." On the road, she looks back once. One child had no door.
+
+**The picture:** the dog at dawn, the line of children, and a woman on her knees in a doorway.
+
+![Opus5.6-b-P6-4](images/P6-4.jpg)
+<sub>FLUX 3 Image Klein, seed 32. Quiet wide scene at dawn in a long straight street of an alien ancient Greek city of white marble colonnades, temples, perfect cubes, spheres and pyramids, no modern buildings. A grey short-tailed hunting dog walks in front, and behind her follows a long line of thirty small children in identical white tunics, holding hands, half asleep. Along both sides of the street the doors stand open, and in one doorway a woman has fallen to her knees with her hand over her mouth, looking at one child who has stopped in front of her. Two guards with bronze shields stand and watch and do nothing. Long soft morning shadows. No other animals.</sub>
+
+**From the books:** guardians as dogs (*Republic* 375 to 376), and mothers kept from recognising their own (460), both *doc*. Aristotle's reply, that likeness will tell (*Politics* II.3), *doc*.
+
+**Differs from:** Opus5.6-P6-1 uses the same nursery and a mother who looks at the babies' ears, as one stop on a tour. Here it's the whole plot, and the dog does it.
+
+### Opus5.6-b-P6-5: Five floors down
+**Opens.** A cave mouth, two panels. Then he's falling.
+
+**The city.** It's a mountain with five terraces. An hour ago he was a guest at the summit, where there's light, silence and geometry, and Plato had asked him to stay. Then a single tile slid off a roof. Aristotle closed his notebook. "It has begun. It will reach the bottom before you do." Dogs aren't allowed above the gate, so his is at the bottom. **She has already started climbing.**
+
+**What goes wrong.** Each terrace has just turned into the next kind of city, and each one fights in its own way. We see what each believes in how it swings.
+
+1. **The best.** A philosopher-captain who doesn't want to fight him, and is therefore terrible to fight. She lets him go, because it's right.
+2. **Honour.** Soldiers who come at him singly, by rank, announcing their fathers. He enjoys this far too much, and loses ten minutes.
+3. **Money.** Nobody here fights. They hire. He's outbid for his own sword.
+4. **Everybody.** A carnival. Whoever likes, fights whoever they like. It's the loveliest terrace of the five, and there are lanterns. Somebody asks him to lead them. He stands there one panel too long.
+5. **One man.** Yesterday he was the people's champion. Now he has a bodyguard, and he's afraid of them.
+
+Meanwhile, page by page along the bottom edge, the dog comes up through the same five, the other way. For her it's simple. She knows which people are good.
+
+They meet on the fourth terrace, among the lanterns, with the fifth coming up the stairs. She transforms. It's the first time that he's seen it.
+
+**Ends.** The mountain slides. Each terrace breaks off whole, still sure of itself, and settles somewhere on the plain. At the summit Plato sits among his instruments in clear air, with nothing under him. Aristotle is already walking. "Which was the best floor?" the Seeker asks. "The first." "And which would you live on?" Aristotle doesn't answer.
+
+**The picture:** the whole mountain cut open like a doll's house, five cities one above another, with a man falling from the top and a dog climbing from the bottom.
+
+**From the books:** the order of decline is Plato's own (*Republic* VIII, *doc*).
+
+**Differs from:** all the others, which are a stay followed by a fall. This is one long chase, and it's the most like manga. **Its weakness** is D20: the setting only breathes in glimpses.
+
+## My favourite
+**Opus5.6-b-P6-4, the dog takes the children home.** The dog does it, and she does it by being exactly what Plato asked for. Nobody argues a modern case. It answers the author's comment about the woman and her baby without a word of explanation. And the first crack is love, just where Aristotle said it would be. **P6-1, the wrong note**, is second, and its howling army is the funniest serious picture I have.

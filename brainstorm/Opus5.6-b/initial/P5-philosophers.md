@@ -60,7 +60,7 @@ The pieces drift east and south as well. Every ruler here has a *method* of rule
 ### Opus5.6-b-P5-3: One war
 A tight list for a series with one long plot. Each ruler *conquers the one before*, using that ruler's own idea. The Seeker is always arriving either just before or just after. It's the author's third ending (D31) turned into an engine.
 
-**Twelve names, eleven cities.**
+**Thirteen names, twelve cities.**
 
 | | What he or she is now | Power | City | How it falls to the next |
 |---|---|---|---|---|
@@ -82,4 +82,55 @@ A tight list for a series with one long plot. Each ruler *conquers the one befor
 **Nearly included:** Burke, Comte with his religion of humanity, Fourier with his sea of lemonade, Gramsci, Kojève.
 
 ## Part B: different from what's here
-Follows once part A is committed.
+**Read for this:** Opus5.6's `P5-philosophers.md`, `looks-brainstorm.md`, `the-15-at-a-glance.md`, `enemy-side.md`, and the file on each ruler.
+
+**Where part A turned out to overlap:** P5-1 shares eight names with Opus5.6-P5-1 (Augustine, Machiavelli, Hobbes, Rousseau, Kant, Hegel, Marx, Nietzsche), and we came to nearly the same powers for Kant, Hegel, Nietzsche and Augustine. Some bodies match as well: a ninja Machiavelli, a clockwork Kant, an owl for Hegel. We're the same model, so that says little about whether they're good. The parts that are new in P5-1 are the rule of the stolen part, Diogenes, Epicurus, Bentham, Rand, and Marx as a mole. In P5-2 the only name shared with that list is Marx.
+
+### Opus5.6-b-P5-4: The ones who knew him, and one guest
+Every ruler is a Greek from the Seeker's own world or the century and a half before it. They know who he is, or could guess. Every city is a danger to his secret, and an old quarrel. The guest is Marx, and he's earned his seat: his doctoral thesis was about Democritus and Epicurus *(doc)*†.
+
+**Thirteen philosophers.**
+
+| | What he or she is now | Power | City | From the life |
+|---|---|---|---|---|
+| **Heraclitus** | A river of fire that sometimes stands up | **Flux.** Nothing can hit him twice, because neither of you is the same any more | Rebuilt every morning. Nobody owns yesterday's house | Is said to have died trying to cure himself under a heap of dung *(disp)*† |
+| **Parmenides** | A perfect black sphere, with a voice | **One.** In his presence nothing moves. You must win without moving | One room. One citizen, he says, seen from many sides | Wrote his philosophy down as a goddess's speech *(doc)*† |
+| **Zeno of Elea** | A tortoise in full armour | **Halfway.** Every blow gets half of the way to him, then half of the rest | A road that nobody has got to the end of | Bit off his tongue and spat it at a tyrant *(disp)*† |
+| **Empedocles** | A volcano wearing one bronze sandal | **Love and Strife.** He makes things rush together, or fly apart: earth, armies, families | On the slope. They worship him, and are packed | Threw himself into Etna to seem a god, and a sandal came back up *(disp)*† |
+| **Pythagoras** | A cyborg with a golden thigh, playing himself like a harp | **Ratio.** Everything has a note. He plays yours and it shatters | A silent order. New members say nothing for five years. No beans | The golden thigh, the silence and the beans are all old stories *(disp)*† |
+| **Democritus** | A laughing giant with gaps in him | **Atoms.** He turns whatever he likes into dust and empty space, laughing | Everybody's cheerful, and nobody can say why it matters | Known as the laughing philosopher *(disp)*† |
+| **Protagoras** | A tailor with a tape measure as long as a street | **Measure.** Whatever you believe is true for you, so he changes what you believe | Two suns, for those who see two | Accused of impiety, his books burned *(disp)*† |
+| **Gorgias** | A golden mouth. The rest of him is a costume | **The Word.** He describes a thing so well that it happens to you | Speeches all day, and an empty treasury | Dedicated a golden statue of himself at Delphi *(doc)*† |
+| **Aspasia** | A masked lady whose hundred pupils all speak with her voice | **Ghostwriter.** You find that you're saying her words, and they're better | A salon that has quietly run three other cities | In Plato's *Menexenus* she's the author of Pericles' speeches *(doc that he says it)*†. She kept house with the Seeker's guardian *(doc)*† |
+| **Aristippus** | A perfumed sea-slug on a silk palanquin | **Ease.** You can still fight him. You just can't think why you would | A bath house with a harbour | Spat in the face of a man who showed off his clean floors *(disp)*† |
+| **Xenophon** | A centaur captain with ten thousand men marching inside him | **The March.** He can't be stopped as long as he's going home | It moves. It's an army with wives, goats and a parliament | Wrote the handbook on hounds. He notices the dog first *(doc)* |
+| **Critias** | A poet with thirty heads, each with a signature | **Erase.** He strikes your name off the list, and everybody forgets you had rights | Three thousand citizens. Everybody else is merely there | Plato's relative. Led the Thirty, who killed many hundreds *(doc)*†. **He and the Seeker had the same teacher, and the city never forgave the teacher for the two of them** |
+| **Marx,** the guest | A hungry student with a furnace in his chest, who grows a year older each time we see him | **Swerve.** One atom out of line, and everything in motion changes course | None yet. He's reading in the others' libraries | The thesis, 1841 *(doc)*† |
+
+**What it gives the series:** one world, one war that everybody remembers, and the strangest bodies of any list. Critias is the Seeker as he could have become.
+**What it costs:** D14's French stream has only Marx left to stand for it, so he has to grow into it. And with this much shared past the secret (D35) is hard to keep.
+**Nearly included:** Diogenes, Antisthenes, Epicurus.
+**Differs from:** every list so far. They run forward from Plato. This one looks back.
+
+### Opus5.6-b-P5-5: Two to a city
+Every city has **two** philosophers at war over it, and the Seeker always gets an offer from both sides. That's his real talent. He fought for Athens, then for Sparta, then for Persia, and each of them was glad to have him. So no chapter is a tour followed by a boss. Each is a betrayal, and the only open question is whose.
+
+**Thirteen philosophers, seven cities.**
+
+| City | The two | Their powers | The quarrel, from life |
+|---|---|---|---|
+| **The Salon and the Woods** | **Voltaire,** a skeleton in a silk coat, made of lightning. **Rousseau,** a bear with a man's sad face | **Wit:** whoever is laughed at shrinks. **Tears:** whoever pities him grows roots | Wrote to Rousseau that his book made one want to walk on all fours. Exposed the abandoned children in a pamphlet *(doc)*† |
+| **The Oak and the Forge** | **Burke,** an oak tree a thousand years old, with kings asleep in it. **Mary Wollstonecraft,** a smith with one burning arm | **Inheritance:** he strikes with every blow that his forefathers struck. **Reason:** she melts anything that can't say why it exists | She answered his book on the French Revolution within weeks *(doc)*† |
+| **The Lecture Hall** | **Hegel,** a cathedral that walks. **Schopenhauer,** a gaunt ferryman with a poodle | **Next:** whatever beats him becomes his next stage. **No:** he takes away your wish to go on | Set his lectures at the same hour as Hegel's, and nobody came *(doc)*†. The poodles are real *(doc)*†. *They get on with the Seeker's dog* |
+| **The Works** | **Marx,** a mole the size of a mountain. **Bakunin,** a bear-sized man on fire | **Undermine:** whatever he digs under splits by class. **Unlock:** nothing near him stays shut | Marx had him thrown out of the International in 1872 *(doc)*† |
+| **The Clearing** | **Heidegger,** a hollow woodcutter with a forest inside. **Hannah Arendt,** a lighthouse keeper who carries her lamp | **Forgetting:** things slip away from you. **Beginning:** she can start one new thing that nothing caused | He'd been her teacher and lover. He joined the Nazis, and she fled *(doc)*† |
+| **The Closed Room** | **Popper,** a small furious knight. **Wittgenstein,** a monk with a red-hot poker | **Refute:** one counter-example breaks any spell. **Silence:** what can't be said clearly stops happening | Ten minutes in Cambridge in 1946, with a poker. What happened with it is *(disp)*† |
+| **The Bridge** | **Kierkegaard,** alone, and he's both sides | **Leap:** he crosses any gap if he doesn't look first | Wrote under a dozen invented names, who argue with one another. Broke off his engagement and never got over it *(doc)*† |
+
+**What it gives the series:** D31's "sometimes it is conquered by another" happens inside the city. It uses the best thing about the hero, which is that he can't be trusted. Three of the seven come straight out of the French Revolution, so D14 is well served.
+**What it costs:** two designs a chapter, and it's nearly all modern.
+**Nearly included:** Abelard and Heloise, Leibniz and Spinoza, Mencius and Xunzi, Sartre and Camus.
+**Differs from:** Opus5.6-P5-1, which has one pair, Sartre and Beauvoir, who are on the same side. My P5-3 has them fighting too, but one after another.
+
+## My favourite
+**Opus5.6-b-P5-1, what each of them took from the ruins.** Any agent can use the rule to make a city, the reader enjoys working it out, and Marx the mole can grow under the whole series for years before anybody sees him. I'd steal one thing for it from P5-5: in two or three of the cities, let there be a rival at the gate who makes the Seeker an offer.

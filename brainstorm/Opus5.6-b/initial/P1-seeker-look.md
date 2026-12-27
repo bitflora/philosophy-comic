@@ -46,4 +46,41 @@ He's twenty because he came back in the body that everybody fell in love with. T
 **In a fight.** This is D3 made visible. Whenever he takes something from a ruler, its sign burns itself into the empty gold, and he fights with it by turning that part of the shield to the enemy. After Plato there's one triangle. After ten cities the shield is crowded, and the signs begin to quarrel. **There's one space for one picture in the middle, and he keeps not filling it.**
 
 ## Part B: different from what's here
-Follows once part A is committed.
+**Read for this:** Opus5.6's `P1-seeker-look.md` and both picture sheets, `comic/bible/02-seeker.md`, `07-powers.md`, `alcibiades-history.md`.
+
+**Where part A turned out to overlap:** my P1-3 has the same golden shield as Opus5.6-P1-11. There it's intact and hidden in a pack, and here it's scraped bare and in plain sight. My P1-2 has a patchwork coat like Opus5.6-P1-9, but that one doesn't change.
+
+All twelve of Opus5.6's looks are rough travelling men with a pole, and all three of mine are handsome ones with a relic. So part B asks two other questions. What if he isn't dressed as a man on a journey at all? And what if you can't see his face?
+
+### Opus5.6-b-P1-4: Buried in her clothes
+**In one sentence:** a hard, lean soldier with his face painted for a funeral, in a splendid embroidered robe that was plainly made for somebody else.
+
+![Opus5.6-b-P1-4](images/P1-4.jpg)
+<sub>FLUX 3 Image Klein, seed 42. Full figure, head to feet, of an ancient Greek warrior of forty, tall and lean with hard scarred shoulders, short dark curly hair and a short beard, holding a leaf-shaped Greek bronze sword, standing in a red alien desert at dusk under two moons. His face is painted for a funeral: white lead paint over the whole face, black kohl round tired eyes, faint red on the lips, the paint cracked. Over a worn Greek leather cuirass and bronze greaves he wears a woman's burial clothes that are too small for him: a long finely pleated saffron yellow Greek dress pinned at the shoulders with gold brooches, open and burnt at the hem, and a violet embroidered shawl knotted round his shoulders. The cloth is covered in many clumsy mended seams in red thread. Solemn, frightening, dignified. Ancient Greek clothing, not Japanese.</sub>
+
+**Why it fits.** Shortly before he died, he dreamed that he was wearing his mistress's clothes, and that she was holding his head in her arms and painting his face. After the killing it was she, Timandra, who picked up the body, covered it with her own clothes and buried it as well as she could (ch. 39). So this is simply what he woke up in. He has never taken it off, and he doesn't discuss it.
+
+**In a fight.** He's already been buried, so death has no claim on him while the robe holds. Blows tear the cloth and not him. Afterwards he sits and mends it, badly at first, and better every year. The seams are the record of every fight in the series. When there's nothing left but seams, he can die again.
+
+**Differs from:** all fifteen so far. It isn't a disguise or a relic of his glory. It's the last kind thing that anybody did for him. It's also the strongest pure image, in the line of the painted warriors of Japanese theatre.
+
+**Risk:** people in some cities will laugh at him. He's used to it, and it's usually the last thing they do.
+
+### Opus5.6-b-P1-5: The statue with no face
+**In one sentence:** a walking marble statue of a beautiful man, whose face has been hacked off with a chisel.
+
+![Opus5.6-b-P1-5](images/P1-5.jpg)
+<sub>FLUX 3 Image Klein, seed 33. Full figure, head to feet, of a living marble statue of a beautiful athletic man, walking through red alien desert. He wears a worn brown traveller's cloak and a simple tunic over his white stone body, sandals on stone feet. His face has been hacked off: where the face should be there is only rough broken stone with chisel marks, no eyes, no nose. A single small smooth piece of the face has been put back, one corner of a mouth and part of a cheek, fixed in place with a seam of shining gold. Curly carved stone hair. He rests one gentle stone hand on the head of a grey dog.</sub>
+
+**Why it fits.** One night in 415 somebody went round Athens and smashed the faces of the sacred statues of Hermes. He was suspected, and it wrecked his life (ch. 18 to 22, *documented*; whether he had any part in it is *disputed*). He's come back as one of the statues.
+
+It's D39 made into a body. **Nobody can read his face, because he hasn't got one:** not the reader, not Plato, not the agents who'll write him. A sincere speech and a brilliant lie look exactly the same. All that he has is his voice and his hands, and what the dog thinks of him.
+
+**In a fight.** Stone fists, and no fear of blades. He breaks, though, and what breaks off has to be found and set again in gold.
+
+**What it does for a long series:** each city gives him back one piece of his face. After Plato it's the corner of a mouth, and we don't know whether it's smiling. The big reveal of who he is (D35) isn't a line of dialogue. It's the day that the last piece goes in, and somebody in the crowd recognises him.
+
+**Differs from:** everything so far, which all has a readable human face. **Risk:** it's harder to love a hero without eyes. The dog has to carry that.
+
+## My favourite
+**Opus5.6-b-P1-1, the arrows.** He's still a handsome man you can follow for hundreds of pages, the weapon is new and absurd in the right way, and it tells his secret in plain sight without giving it away. **P1-5** is the bolder choice, and the only one that makes D39 impossible to break.
