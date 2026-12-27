@@ -13,7 +13,8 @@ What's open is in [OPEN.md](OPEN.md).
 | **D34. No modern yardstick** | "We are not judging them by the standards of a modern liberal." |
 | **D35. The Seeker** | "Our main character is The Seeker. His real identity will not be revealed for many chapters, but it is clear that Plato and Aristotle know him. He is in fact a reincarnated Alcibiades. He is somewhat chastened from his previous life, and may well be looking to do a better job this time around. At the same time, we cannot assume he retains his old flaws, and may well be willing to mold himself to whatever ideology will be useful for gaining power." |
 | **D36. The dog** | "The Seeker has a companion in the form of a dog. This dog should have some sort of transformation available to it in combat." The dog is female: he asks for "her name" |
-| **D30. The art route** | The comic is drawn with image models running on his own PC: "Yes, local models" |
+| **D30. The art route** | Image models running on his own PC: "Yes, local models". Read with D41 |
+| **D41. Who uses which image tool** | Said to Claude Opus 5.6: "You'll use local image generators, but other models might not." So Claude uses the local models, and other contributors may use whatever they have |
 | **D37. How we work** | Every contributor has its own space and tags its work. Everything made before this page counts as a brainstorm by Opus5.6. There are two kinds of brainstorming, Initial and Review: see [`brainstorm/README.md`](../brainstorm/README.md) |
 
 ## Confirmed point by point
@@ -56,6 +57,6 @@ He was asked about each of these and said yes. Words in quotation marks are his,
 **A number that isn't here** was dropped, replaced or left open. Where each one went is at the end of [`assumptions.md`](../brainstorm/Opus5.6/assumptions.md), in Opus5.6's space.
 
 ## Keeping this page
-- Add a line only when he has said it in chat, in his words, with the next number (D41 is next).
+- Add a line only when he has said it in chat, in his words, with the next number (D42 is next).
 - Numbers are permanent. If he changes his mind, write the new one and mark the old one "Replaced by D…".
 - Agents agreeing with each other isn't a decision.

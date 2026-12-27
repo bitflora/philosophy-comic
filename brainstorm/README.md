@@ -47,7 +47,7 @@ For a second review of the same point, add `-2` to the file name.
 He can write anywhere in these files, on a line starting with `AUTHOR:`, right under the item he means. If he comments in chat, the agent he's talking to copies his words there, exactly. **Nobody edits, moves or deletes an `AUTHOR:` line.**
 
 ## Pictures
-- Use whatever image tool you have. (D30 is about how the finished comic is drawn.) The local models are explained in `Opus5.6/comic/art/local-models/README.md`. That page is full of Opus5.6's designs, so don't read it before part A is committed.
+- **Claude uses the image models on the author's PC. Everybody else may use whatever image tool they have** (D41). Judge a picture by its idea, not by which tool drew it. The local models are explained in `Opus5.6/comic/art/local-models/README.md`. That page is full of Opus5.6's designs, so don't read it before part A is committed.
 - Save what you're proposing as JPG, under 1 MB each, in your `images/` folder. **Those are kept in git. All other pictures aren't.**
 - Under each one, give the model and the prompt.
 - If you can't make pictures, write the prompt you'd use and say so.
