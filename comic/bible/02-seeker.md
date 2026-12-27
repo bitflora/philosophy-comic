@@ -51,7 +51,7 @@ The art folder owns his look. These carry meaning and must stay:
 - Goes silent when Socrates is quoted (not before ch6). Once or twice he puts his hands over his ears.
 - Remembers servants' names, and uses them well. It's real kindness, and it's also a technique.
 - **He asks about his teacher once, in ch1, and gets no answer.** After that, when others offer to tell him, he changes the subject.
-- **He bites, when he's losing.** Once in ch1, and then only when it matters. Plutarch (*Alcibiades* 2): as a boy, losing a wrestling match, he bit the other boy's arms. "You bite as women do." "No, as lions do."
+- **He bites, when he's losing.** Once in ch1, and then only when it matters. Plutarch (*Alcibiades* 2): as a boy, losing a wrestling match, he bit the other boy's arms. "You bite as women do." "No, as lions do." **Don't use the lion on the page before ch6:** it can be traced.
 - **He isn't the best fighter in the room.** Two trained guards beat him in ch1. He gets better by losing, and by not stopping.
 - A slight lisp when he's tired or moved. Mention it, don't spell it.
 

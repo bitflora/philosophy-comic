@@ -33,7 +33,7 @@ Held back for later: the woman of Melos and her child, the seven chariots, handi
 ## Clues
 | Clue | Plant from | Pays off |
 |---|---|---|
-| "Like a lion" | ch1 | Open. Only readers of Plutarch will get it |
+| Plato knows him by the way he fights: "No. I knew a man who fought like that." | ch1 | Open. "Like a lion" was cut: it can be traced |
 | Purple inside the scarf, seen only when he's cocky | ch1 | every fight |
 | Won't sleep in a house; fire; burnt palms | ch1 | ch15 |
 | "What became of him?" | ch1 | ch15 |

@@ -97,7 +97,7 @@ YOUNG GUARD: Plato. Sir. He's got no metal.
 BIG GUARD: He *bit* me! Like a dog!
 
 **01.07.3** Plato has taken the arm in both hands and bent close to look at the marks. He's gone quite still.
-PLATO: No. Like a lion.
+PLATO: No. I knew a man who fought like that.
 
 **01.07.4** The Seeker. The joy has gone out of him all at once. He's winding the scarf back round his neck, purple side in, and he's left his face bare.
 SEEKER: You've grown old. I'm glad.
@@ -600,8 +600,8 @@ PLATO: Ask me when you've seen what they've made. You'll understand it better. A
 - **Invented:** the rebirths, the planet, everyone's jobs, the people living behind the door, and nearly every word spoken.
 
 ## Choices I made
-- **They know him by the bite.** Plutarch (*Alcibiades* 2) tells it of his boyhood: losing a wrestling match, he bit the other boy's arms. "You bite as women do." "No, as lions do." Plato gives the answer here, and no one explains it. That story and this note stay out of the printed book.
-- **Nothing points at who he was** (the author, 26 Dec 2026). Lines about generals, Sparta, horses, a ruined city and Aristotle's use of him as an example are gone. "Like a lion" stays because Plato has to know him by something, and it's the one line left that a reader of Plutarch could trace.
+- **They know him by the bite.** Plutarch (*Alcibiades* 2) tells it of his boyhood: losing a wrestling match, he bit the other boy's arms. "You bite as women do." "No, as lions do." Here Plato only says that he knew a man who fought like that. The words from the story are never used on the page. That story and this note stay out of the printed book.
+- **Nothing points at who he was** (the author, 26 Dec 2026). Lines about generals, Sparta, horses, a ruined city and Aristotle's use of him as an example are gone. So is "Like a lion", which the author asked to replace because a reader of Plutarch could trace it.
 - **They let him in because he's a risk.** Everything else goes round the wheel the same way every time. Plato hopes that he might not. On page 26 he climbs down, and that's the thing that went differently.
 - **The collapse is the wheel itself, run in a day and a night.** The city would have fallen anyway.
 - **The fourteen pieces have no names on them,** and none of the later philosophers is pointed out.

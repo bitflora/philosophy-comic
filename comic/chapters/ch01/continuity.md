@@ -27,4 +27,4 @@
 
 **Threads open:** the question to Plato. The girl. The minute he held the city still. Whether it can go differently.
 
-**Clues planted:** burnt palms (p2). Purple inside the scarf (pp. 6, 15, 22, 25). "Like a lion" (p7).
+**Clues planted:** burnt palms (p2). Purple inside the scarf (pp. 6, 15, 22, 25). Plato knows him by the way he fights (p7).
