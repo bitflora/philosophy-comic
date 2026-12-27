@@ -143,3 +143,6 @@ The Nobody look needs improvement: the long closed cloak makes him a grey block.
 - Still wrong: the mother's silver disc is missing, no babies show in panels 1 to 4, the hall feels shorter than "endless rows", and the nurse is a little more cartoonish than the others.
 - **New in `refs/`:** `nursery-hall`, `nursery-wall`, `nursery-cradle`, `nurse-front`. The mother isn't there: the 48-page script wants her hair down over her ears.
 - `draw_batch.py` does the same as `draw_jobs.py` but queues everything at once, so ComfyUI doesn't reload models when another job list is running.
+
+## Chapter 1 finished pages
+The whole chapter is drawn and lettered: `comic/chapters/ch01/pages/` (start with its README.md, which has the route and the lessons).
