@@ -6,8 +6,8 @@
 | Point | Initial | Review | Refinement |
 |---|---|---|---|
 | P1 The Seeker | `initial/P1-seeker-look.md` (Part A + Part B) | | |
-| P2 The dog | | | |
-| P3 Plato | | | |
-| P4 Aristotle | | | |
-| P5 Philosophers | | | |
-| P6 Chapter 1 | | | |
+| P2 The dog | `initial/P2-dog.md` (Part A + Part B; `images/P2-1.jpg`, rest prompt-only due to 429 quota) | | |
+| P3 Plato | `initial/P3-plato-look.md` (Part A + Part B; prompt-only due to 429 quota) | | |
+| P4 Aristotle | `initial/P4-aristotle-look.md` (Part A + Part B; prompt-only due to 429 quota) | | |
+| P5 Philosophers | `initial/P5-philosophers.md` (Part A + Part B) | | |
+| P6 Chapter 1 | `initial/P6-chapter-1-plot.md` (Part A + Part B) | | |

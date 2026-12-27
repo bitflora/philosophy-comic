@@ -51,3 +51,61 @@
 **What sets it off:** When the Seeker discards a salvaged power mid-fight or draws blood without speaking a word.
 
 **What it costs:** Body heat and memory of scent — after reverting, she shivers violently and must sleep pressed against fire or warm stone until sunrise, and she can no longer track the road out of the city they just fought in.
+
+---
+
+## Part B: different from what's already here
+
+**Read for Part B (after Part A was committed):** `Gemini/initial/P2-dog.md`, `Instinct/initial/P2-dog.md`, `MuseSpark1.3/initial/P2-dog.md`, and `Opus5.6-b/initial/P2-dog.md`.
+
+*(Image note: image generation returned `HTTP 429 RESOURCE_EXHAUSTED` during Part A — quota resets in ~7 days — so Part B provides complete prompts ready to render.)*
+
+### GeminiHelium-P2-3: Orthos (The Sundial Hound)
+
+**Look:** A lean bronze-and-sandstone pariah hound with a clean bobbed stump tail, tall alert ears, pale gold-rimmed eyes, and a slender ridged dorsal fin along her spine that throws a razor-straight shadow across faint hour-notches etched into her own side.
+
+*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
+
+- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
+- **Prompt:** Full-figure manga-style design of a female bronze-and-sandstone alien sighthound ("Orthos"), standing alert in three-quarter profile, smooth tucked female underbelly, short bobbed stump tail (NO long tail). Running down the ridge of her back is a slender patinated bronze dorsal sail-fin shaped like a sundial gnomon, casting a crisp shadow line across subtle carved hour-notches on her dusty ochre flank. Pale gold-rimmed serious eyes, thin leather-and-brass collar. Crisp seinen manga ink linework and muted bronze/sandstone/ochre coloring on a pale parchment backdrop. No text, labels, speech bubbles, or watermark.
+
+**Name and why:** *Orthos* — Greek for "straight," "upright," or "true" (†), fitting a creature built like a living gnomon measuring angles of light. (Distinct from the two-headed myth dog Orthrus, though her combat form nods playfully to its symmetry.)
+
+**Combat transformation:** A towering double-headed bronze-and-obsidian sundial beast with a clean bobbed stump tail, whose dorsal sail widens into a giant sweeping shadow-blade that accelerates time inside its arc — rusting steel, stiffening hinges, and burning stamina instantly.
+
+*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
+
+- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
+- **Prompt:** Full-figure dramatic manga-style monster illustration of a colossal female hound transformation ("Orthos" transformed). A towering double-headed bronze-and-obsidian sundial hound with a short bobbed stump tail, muscular angular limbs etched with faint geometric arc lines, and a massive curving bronze gnomon sail erupting from her shoulders. Across the ground beneath her sweeps a razor-sharp dark clock-hand shadow cutting dust and light in two. Utterly serious seinen manga ink and muted bronze/obsidian washes on a pale parchment backdrop. No text, labels, speech bubbles, or watermark.
+
+**What sets it off:** Noon, twilight, or anyone naming a strict deadline aloud.
+
+**What it costs:** Every minute pushed forward inside her arc ages her own joints slightly; after a heavy fight she walks stiffly like a blind-old hound until the next sunrise resets her clock.
+
+**Differs from:** all rumor/fame dogs (`Instinct-P2-1`, `MuseSpark1.3-P2-1`, `MuseSpark1.3-P2-2`, `Opus5.6-b-P2-1`), memory/judgment dogs (`Instinct-P2-2`, `GeminiHelium-P2-2`, `Opus5.6-b-P2-3`, `Opus5.6-b-P2-5`), mirror/paper/pottery/shadow/trireme/vine dogs (`Gemini-P2-5`, `Gemini-P2-6`, `MuseSpark1.3-P2-3` to `P2-6`), and `Opus5.6-b-P2-4` (Laika). She is an instrument of **time** rather than reputation, history, or ethics.
+
+---
+
+### GeminiHelium-P2-4: Kera (The Salt-Wound Hound)
+
+**Look:** A compact, shaggy salt-crusted white-and-ochre dock hound with a clean bobbed stump tail, dark steady eyes, heavy weathered paws, and a cracked clay-and-coral collar strung with tiny dried sea-glass beads.
+
+*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
+
+- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
+- **Prompt:** Full-figure manga-style design of a compact sturdy female salt-crusted white-and-ochre dock hound ("Kera"), three-quarter standing pose, short bobbed stump tail (NO long tail). Thick damp-looking coarse fur flecked with delicate pale mineral salt crystals along her shoulders and brows, dark steady eyes, weathered paws, wearing a cracked terracotta-clay-and-coral collar strung with tiny sea-glass chips. Crisp seinen manga ink linework and muted ivory/ochre/slate-blue coloring on a pale parchment backdrop. No text, labels, speech bubbles, or watermark.
+
+**Name and why:** *Kera* — echoing *kēra* / mineral brine and the ancient Greek coastal word-root for horn or shard (†); short, hard, and unpretentious beside a silent traveler.
+
+**Combat transformation:** A towering crystalline white-salt-and-coral reef beast with jagged mineral shoulders, still keeping her bobbed stump tail, exhaling freezing brine-mist that instantly crystallizes spilled blood, sweat, and rain into razor-sharp white salt pillars — sealing lethal wounds while pinning enemies mid-stride.
+
+*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
+
+- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
+- **Prompt:** Full-figure dramatic manga-style monster illustration of a colossal female hound transformation ("Kera" transformed). A massive crystalline salt-and-coral reef beast with a short bobbed stump tail, muscular body erupting with jagged translucent white halite crystals and pale-ochre coral ridges across her neck, flanks, and jaw. Clouds of stinging white mineral brine-mist pour from her jaws and paws, crystallizing the dusty ground beneath her into sharp white spikes. Serious seinen manga ink linework with crisp pale-cyan, ivory, and terracotta washes on a pale parchment backdrop. No text, labels, speech bubbles, or watermark.
+
+**What sets it off:** The Seeker shedding blood or tasting salt water in a desperate stand.
+
+**What it costs:** Violent dehydration — after reverting, she refuses fresh water completely and pants dry until given bitter brine or damp sea-moss.
+
+**Differs from:** every fire, shadow, iron, stone, wood, or space dog (`Gemini-P2-2`, `Gemini-P2-3`, `Gemini-P2-4`, `Opus5.6-b-P2-1` to `P2-5`, `MuseSpark1.3-P2-1` to `P2-6`, `GeminiHelium-P2-1`, `GeminiHelium-P2-2`). She brings a raw, elemental **salt-and-tide healing/trapping** mechanic instead of brute tearing or rumor physics.
