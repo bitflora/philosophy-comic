@@ -5,14 +5,14 @@ He walks toward the nearest one. What do people need: safety, comfort, a strong 
 **In this volume nothing is revealed about who the Seeker was.** The *Showing* lines below are what the people in the scene see. The reader sees only their faces (`../04-secret.md`).
 
 **Ch1. Kallipolis. Plato (UPSTREAM).**
-The Seeker crosses the waste to the best city there is. Plato and Aristotle show him round it: the metals, the haulers, the school, the women who command, the nursery, the fixed lots, the small door. Everyone eats the same plain food, and nobody's hungry. A crack follows them everywhere. His guides know him and don't trust him, and hope that it might go differently this time. He opens the door, the wheel turns right round in a day and a night, and the crowd offers him the top of it. The city holds while he stands there. He climbs down, and it goes.
+The Seeker crosses the waste to the best city there is. A hauler called Daos gives him half his bread. Plato and Aristotle, who know him and don't trust him, show him round: the ramp, the school, the women who command, the nursery, the wedding lots. He finds nearly all of it admirable, and the reader sees what he walks past. A crack follows them everywhere. He's offered an iron disc and a quiet life, and he wants it. Then Daos, who was hurt on the ramp, isn't at the table. He breaks the small door to pay a man back, the wheel turns right round in a day and a night, and the crowd offers him the top of it. The city holds while he stands there. He climbs down, and it goes.
 - **On the wheel:** One good man, and then the whole wheel in a day.
-- **Wow:** Kallipolis comes open like a flower, and each piece is already turning into another city (pp. 28-29).
+- **Wow:** Kallipolis comes open like a flower, and each piece is already turning into another city (pp. 42-43).
 - **Erratum:** **D** The noble lie, the rigged lots and the children put away in secret (*Republic* III to V).
-- **Grant / not that:** "The school was right." / "Nobody gets put behind the door."
+- **Grant / not that:** "The school was right." / "But not that." He can't say why.
 - **Shape / Clause:** none in this chapter.
 - **Showing:** None.
-- **Arc:** The city breaks. The Seeker learns that he still wants the crowd. Plato won't say what became of Socrates.
+- **Arc:** The city breaks. The Seeker learns that he still wants the crowd, and that he'd have used the door himself. Plato won't say what became of Socrates.
 
 **Ch2. The Commonwealth. Hobbes (ENEMY).**
 The nearest piece is walking about. It's a giant made of its own citizens, all facing inward, and the Seeker wakes up inside its hand. It's warm in there, and nobody's ever hungry or alone. Rib turns sixteen tomorrow, when she'll be fitted into the wall for life. The war outside is shown through a window. The window's painted.

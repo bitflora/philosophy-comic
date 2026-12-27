@@ -11,6 +11,23 @@ People who know him say "him", or "you". Plato and Aristotle know him from ch1, 
 
 **He is Alcibiades of Athens:** the most gifted man of his generation, famous for his beauty, brave, funny when he wanted to be, and a catastrophe for everyone who trusted him. He has been given a second life and means to get it right. **He doesn't always succeed.** That is the engine of the series.
 
+## He's a man of his own time
+**The author's decision (26 Dec 2026):** he isn't a stand-in for modern views. "We would not expect even a chastened Alcibiades to, for example, object to slavery." Chastened means that he knows he's done harm. It doesn't mean he's read anything written since.
+
+| Ordinary to him | What can actually reach him |
+|---|---|
+| Slaves. He owned plenty, and he's kind to them as you're kind to a good servant | A debt. He's eaten the man's bread, so they're guest and host |
+| Rank by birth. A mason's boy who rises astonishes him | A wounded man left behind |
+| Women at home. A woman who commands is a joke until she hits him | Courage, in anybody at all. He honours it at once |
+| Unwanted babies left on a hillside | A promise, an oath, a name, a grave |
+| Lying to a crowd for its own good. He admires it when it's well done | Being asked something by a person he'd looked straight past |
+
+- **The reader should be ahead of him.** Put the wrong thing in the picture, let him walk past it, and don't have anybody remark on it.
+- **The objection belongs to the person it was done to** (`06`, rule 4), or to nobody. If a line of his would fit in a modern newspaper, cut it or give it to them.
+- **He changes slowly, by particular people, and he can't explain it.** At the end of ch1 he knows that the door was wrong, and he doesn't know why.
+- **Our guess (G13):** he starts to see slavery in ch8, when Doule 44 asks how many he owned, and in ch9. Until then he doesn't question it.
+- The "not that" lines planned for ch3, ch7 and ch10 were written before this rule. Check who should say them before you script those.
+
 ## Two men in one scarf
 **The author's decision:** he starts out fairly plain-looking and humble. His cockiness can come out in a fight.
 
@@ -61,7 +78,7 @@ He can talk anybody into anything, and he's afraid of it. So he's brief, plain a
 > "I'm sorry about the door."
 > "I'm nobody much. Is there anything here that wants carrying?"
 > "I know how to make them follow me. That is the trouble with it."
-> "You have built a beautiful city. Who cleans it?"
+> "What do they call you?" (to a servant, always)
 > "I have been on every side of this war. Yours has the best songs." (not before ch6)
 > "I had a teacher who could make me ashamed. Nobody else ever managed it. You're not close." (not before ch6)
 

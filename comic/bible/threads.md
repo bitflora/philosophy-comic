@@ -18,7 +18,12 @@ So this is a workbench. **Every chapter writer adds to it.** Don't settle anythi
 | Thread | Opened | State |
 |---|---|---|
 | "What became of him?" | ch1 | Plato has promised an answer. Due in ch15 |
-| The girl with the twenty-sided solid | ch1 | On one of the pieces. The Seeker has the solid |
+| The girl with the twenty-sided solid | ch1 | On one of the pieces. The Seeker has the solid. He never asked her name |
+| "Then why not that?" | ch1 | Plato asks why the door was wrong. The Seeker says, "I don't know." Every city is a try at the answer |
+| What he doesn't notice | ch1 | He stepped over the rope and never heard the hauler's question. She may remember it |
+| The bread Daos gave him | ch1 | The one gift in a city where everything's shared. Paid back, and it cost the city |
+| The old woman and "What's justice?" | ch1 | "Ask me when they've eaten." Nobody has asked her again |
+| The young man and young woman with tiles 17 and 40 | ch1 | Together, on one of the pieces |
 | The minute he held the city still | ch1 | Several future rulers were in the square. Ch1 doesn't show them. They'll want it |
 | Whether it can go differently | ch1 | He climbed down. Plato saw it |
 | The brass wheel | ch1 | Aristotle took it with him |

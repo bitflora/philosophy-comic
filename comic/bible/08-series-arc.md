@@ -2,7 +2,7 @@
 
 **The engine.** The most gifted and least reliable man in Athens has a second life. He's there when the best city in the world comes apart, and he opens the door that starts it. Fourteen philosophers come down on the horizon, each with a piece of it, each building round one true thing, and each with a door of their own. He goes to all of them, trying to get it right. To beat each one he has to accept what's true in them, and each time a wall shows everybody something that he did. He gets it right perhaps two times in three.
 
-**What it's about.** What's justice? Nobody in ch1 can say, and everybody has a one-line answer (p. 27). Each city is one of those answers, lived in. Underneath it is the wheel: does it have to go round for ever?
+**What it's about.** What's justice? Nobody in ch1 can say, and everybody has a one-line answer (p. 41). Each city is one of those answers, lived in. Underneath it is the wheel: does it have to go round for ever?
 
 **How far it's planned.** Fifteen chapters, one for each city. A city can run longer if it earns it. What comes after ch15 is open on purpose; candidates are in `threads.md`.
 
@@ -22,7 +22,7 @@
 ## How the enemy side gathers
 | Ch | Sign |
 |---|---|
-| 1 | Nothing by name. A hauler asks who cut the stone |
+| 1 | Nothing by name. A hauler asks what a library is, and isn't heard |
 | 3, 4 | A pamphlet. A cough behind a curtain |
 | 5 | Rousseau: one will, and it's everyone's |
 | 8, 9 | The crank-workers and the diggers have both read the pamphlet, and it helped them |

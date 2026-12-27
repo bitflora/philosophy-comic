@@ -30,13 +30,20 @@ When he answers something, change it here first, then in the files listed, then 
 - **Kallipolis has no luxuries.** Nobody's hungry, and everybody eats only the plainest food.
 - **Chapter 1 is about Plato's idea.** It doesn't introduce the later philosophers or tie anyone to them.
 
+**His notes on the drawn chapter 1 (26 Dec 2026)**
+- "Good first try", but it's "lacking in some ways, and doesn't really flow well."
+- **The Seeker doesn't stand in for modern viewpoints.** Even a chastened Alcibiades wouldn't object to slavery (`02`).
+- **Let the setting breathe,** "so we can show some of the implications instead of telling about them" (`06`). He likes the woman searching for her baby, and wanted it subtler.
+
 ## Our current picks (guesses)
 | # | Guess | If the author changes it, edit |
 |---|---|---|
-| G1 | **Which 15:** Plato, Aristotle, Augustine, Machiavelli, Hobbes, Descartes, Spinoza, Locke, Hume, Rousseau, Kant, Hegel, Marx, Nietzsche, Sartre and Beauvoir (one city) | `../philosophers/`, outlines, ch1 pp. 27 to 32 |
+| G1 | **Which 15:** Plato, Aristotle, Augustine, Machiavelli, Hobbes, Descartes, Spinoza, Locke, Hume, Rousseau, Kant, Hegel, Marx, Nietzsche, Sartre and Beauvoir (one city) | `../philosophers/`, outlines, ch1 pp. 42 to 48 |
 | G2 | **No narrator and no companion.** Captions give place names only. Each city supplies its own people for him to talk to | 05, templates |
 | G3 | **No chapter says his real name,** and no caption or back matter either. When the comic says who he is, and whether it says it outright, is the author's to decide | 02, 04, templates |
 | G12 | **"Several chapters" means volume 1.** Nothing about who he was before ch6 at the earliest. The Showings in ch2 to ch5 happen, but the reader sees only the faces of the people watching, never the wall | 02, 04, 07, START-HERE, outline/vol-1 |
+| G13 | **When he starts to see slavery:** ch8 and ch9, because of the people who ask him. Not in ch1 | 02, outline/vol-2 |
+| G14 | **Ch1 is 48 pages,** up from 32, so that it can be quieter | ch1 |
 | G4 | Each new power throws one true memory of his on the nearest wall, for everyone there to see (the **Showing**). These are the flashbacks | 04, 07 |
 | G5 | He died before Socrates and doesn't know what became of him. Plato won't say in ch1. He finds out in ch15 | 04, ch15 |
 | G6 | In ch1 **the crowd offers him the top of the wheel,** the city holds while he stands there, and he climbs down | ch1 |

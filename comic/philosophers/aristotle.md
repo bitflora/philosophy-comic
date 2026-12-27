@@ -30,7 +30,8 @@ Look before you theorise. A good life is an activity practised over years, not a
 - He reports that others called slavery contrary to nature and therefore unjust (Politics, Book I, part III in Jowett). So he knew the objection, and answered it.
 - He names six kinds of government, three good and three spoiled,† and gives a sequence: kings came first, then a commonwealth of equals, then "riches became the path to honor, and so oligarchies naturally grew up", and "these passed into tyrannies and tyrannies into democracies" (Politics, Book III, part XV, Jowett). **He does not say that it goes round in a circle.** That is Polybius, later.†
 - He puts most revolutions down to one cause: "Everywhere inequality is a cause of revolution" (Politics, Book V, part I).
-- He wanted a law that no deformed child should be reared (Politics, Book VII).†
+- He wanted a law that no deformed child should live (Politics, Book VII, part XVI, Jowett).
+- Against Plato: where all children are shared, love is as thin as a drop of wine in a lot of water, it's better to be somebody's real cousin than a son of that kind, and where all goods are shared nobody can be generous (Politics, Book II, parts III to V, Jowett).
 - He calls the law "reason unaffected by desire" (Politics, Book III, 16, 1287a; Jowett).
 - He conceded that natural and legal slavery do not always match, and did not draw the conclusion.
 - He ranked women as naturally ruled, having a deliberative faculty "without authority".†
@@ -64,7 +65,7 @@ Doule 44 (*doule* is Greek for an enslaved woman), the crank-worker who out-argu
 ## With the Seeker
 *Invented and only a suggestion, except what follows RECORD, which is history (sources in [alcibiades-history.md](alcibiades-history.md)). The bible wins on plot.*
 
-He and Plato know him in chapter 1 by a bite, and never say his name. He does not trust him, and is delighted to have the specimen in person. RECORD: he uses him as his example of a mere particular. Poetry tells us what a kind of man would do; history tells us "what Alcibiades did or had done to him" (*Poetics* 9). He knew for certain that Kallipolis would fall and found it interesting. When the Seeker meets him again in his own city, he is only angry when he finds the drawer marked *Slaves, natural*, and the woman at the crank asks how many he owned.
+He and Plato know him in chapter 1 by a bite, and never say his name. He does not trust him, and is delighted to have the specimen in person. RECORD: he uses him as his example of a mere particular. Poetry tells us what a kind of man would do; history tells us "what Alcibiades did or had done to him" (*Poetics* 9). He knew for certain that Kallipolis would fall and found it interesting. When the Seeker meets him again in his own city, he sees nothing odd in the drawer marked *Slaves, natural*, until the woman at the crank asks how many he owned.
 
 ## Sources
 **Opened for this file, unless a line says otherwise**

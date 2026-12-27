@@ -20,6 +20,13 @@
 
 **Test:** cover the picture and read the line aloud. If it would get a laugh by undercutting the scene, cut it.
 
+**Let the setting breathe (the author's decision, 26 Dec 2026)**
+- Show what a city's idea does to people, and don't tell us. A gesture, an object, who's missing from the table.
+- Give the place some pages with no argument in them. Wide pictures, work, meals, evening.
+- **Plant a thing, let it go by, and bring it back.** A stop on a tour that nothing later depends on should be cut.
+- When a scene's sad, take words out. In ch1 a mother looks for her child and nobody ever says so.
+- Don't have the guide state the idea and the Seeker object to it, page after page. If two pages in a row have that shape, change one.
+
 **Craft**
 - Lead with the picture. If an idea can be a monster, a building or a fight move, it shouldn't be a speech.
 - Balloons hold 25 words at most, panels 45. Nobody gets two balloons of argument in a row without something changing in the picture.

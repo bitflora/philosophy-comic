@@ -58,6 +58,8 @@ You may change a ruler, a plot, a joke or a fight from the volume outline if you
 - [ ] "I'll grant you that" and "But not that" each land once.
 - [ ] One Showing, silent or nearly, that matches the table in `04-secret.md` and the recorded history. Somebody sees it who matters.
 - [ ] He's plain and humble until a fight or a crowd brings the other man out, and it costs something (`02-seeker.md`).
+- [ ] He never speaks for a modern reader. What he finds ordinary, he walks past, and the picture shows it (`02`).
+- [ ] At least one important thing in the chapter is shown and never explained by anybody. The setting gets some quiet pages (`06`).
 - [ ] He tried to get it right. It's clear whether he did, and who paid if not.
 - [ ] Read all the dialogue aloud. No banter in fights, no line that undercuts a serious or beautiful moment.
 - [ ] No narrator. Captions give place names only.

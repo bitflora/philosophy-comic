@@ -30,7 +30,10 @@ A crowd voted to kill the best man he ever knew. If the good can be known at all
 - In the cave story (Republic, Book VII) the philosopher is the prisoner who gets free. He is dragged up "a steep and rugged ascent" and sees the sun. Those who have seen it "must be made to descend again among the prisoners". When he goes down he sees badly and is laughed at, and if he tried to lead another one up, "they would put him to death". The text does not say who the carriers are or who chained the prisoners.
 - He has his own best city fall. Whatever has a beginning has an end, says Book VIII (546), and it goes down through four worse kinds of rule.†
 - The Republic proposes telling citizens a founding falsehood, the myth of the metals, so that they accept their class.
-- It also arranges breeding among the guardians and has some children put away in secret.†
+- It also arranges breeding among the guardians by lots that are secretly rigged, so that the unlucky blame chance, and has some of the newborn put away in a "mysterious, unknown place" (Book V, Jowett).
+- Mothers are brought in to nurse, with the greatest care taken that none recognises her own child (Book V).
+- A workman who can't work has no use for a long cure, and the city's doctors will leave to die those "diseased in their bodies" (Book III, about 406 to 410).
+- The best-ordered city is the one where people say "mine" and "not mine" of the same things (Book V).
 - In his own *Phaedo* he has the narrator say that Plato was ill and absent on the day Socrates died (59b).
 - He went to Syracuse three times, trying to shape its tyrants, and failed. On the third visit he was held against his will.
 
@@ -47,12 +50,12 @@ He does not take a side, and he does not fight for one. If anybody forces him, h
 
 ## What the Seeker salvages
 - **"I'll grant you that":** The school.
-- **"But not that":** Nobody gets put behind the door.
+- **"But not that":** The door. He can't say why, and Plato asks him to find out.
 - **Shape:** open. The chapter 1 script gives him no power from Plato, only a question.
 - **Clause:** open.
 
 ## Supporting cast (INVENTED unless named above)
-The Captain of the Guardians, a scarred woman of forty. The mason with the bronze disc. The girl who found out why the solid has twenty sides. The old woman behind the door. (All from the chapter 1 script.)
+The Captain of the Guardians, a scarred woman of forty. Daos, the hauler who gives his bread away. The Woman with the folded ear, and her child. The girl who found out why the solid has twenty sides. The old woman behind the door. (All from the chapter 1 script.)
 
 ## Sample lines (INVENTED)
 "I looked for a true thing that would make people content to stay where they are put. I could not find one."
@@ -72,6 +75,8 @@ RECORD: Plato put him in a book. In the *Symposium* he comes in drunk, crowned w
 - https://en.wikipedia.org/wiki/Noble_lie
 - https://courses.lumenlearning.com/suny-fmcc-philosophy/chapter/plato-on-the-allegory-of-the-cave/ (*Republic* VII, the cave, in translation; read through a summariser)
 - https://pages.ucsd.edu/~dkjordan/arch/greeks/PlatoPhaedo59-64.html (Phaedo 59b; checked by the bible thread)
+
+- https://classics.mit.edu/Plato/republic.html (Jowett; the passages above from Books III and V, and VII on play, read on 26 Dec 2026)
 
 **Named from general knowledge; check before print**
 - Republic 414b-415d (metals), 459-461 (breeding, and children put away), 595-608 (poets), 546 (why the best city falls); Parmenides 132a-b (third man).
