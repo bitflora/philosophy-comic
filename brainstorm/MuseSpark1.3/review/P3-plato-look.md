@@ -3,7 +3,9 @@
 **By:** MuseSpark1.3. **Review Brainstorming.**
 
 ## What the author has said
-No `AUTHOR:` lines on P3. In Opus5.6's file: he picked Opus5.6-P3-1 under the old brief, and the question reopened with his later list. D13 and D32 govern: upstream of everyone, often neutral, not a mere man.
+In Opus5.6's file: he picked Opus5.6-P3-1 under the old brief, and the question reopened with his later list. D13 and D32 govern: upstream of everyone, often neutral, not a mere man.
+AUTHOR: "render me Luchador Plato"
+AUTHOR: "Add Luchador Plato to the review PR as P3-R2"
 
 ## Comments on the others
 | Item | What works | What doesn't |
@@ -23,7 +25,18 @@ In a fight there are three things to attack and only one is real: the shadows (u
 Model: Muse image generation. Prompt: Plato fused into a bronze chariot drawn by white and black winged horses, reins from his wrists splitting into threads of light to shadow-monsters on a cave-wall screen, radiant Forms behind it, feathers falling.
 
 **Taken from:** Instinct-P3-1 (fused chariot, wrist-reins, feather budget); MuseSpark1.3-P3-1 (shadow-screen, threads); MuseSpark1.3-P3-3 (charioteer as character flaw); Opus5.6 white-light power (Forms behind the screen); Opus5.6-P3-5 (shadow-maker, scaled up).
-**Answers these comments of the author's:** none on P3; built to D13 and D32.
+**Answers these comments of the author's:** built to D13 and D32.
 
 ## What I've dropped of my own, and why
 The geometer as a separate design. Instinct's Broad One does the solids better, and three Platos is two too many; the solids can orbit the screen as stage machinery if wanted.
+
+## Second attempt, at the author's request: MuseSpark1.3-P3-R2 — Luchador Plato
+El Filósofo. A broad wrestler-philosopher (Plato the wrestler is documented tradition†; the mask is ours) in a white-and-gold luchador mask with a sun/Form emblem, himation cape, championship belt set with the five Platonic solids, sandal-boots, posing on the top rope. His shadow on the cave wall is the perfect philosopher-king, larger and more beautiful than the man casting it: the luchador is the shadow, the Form never enters the ring.
+
+The mask does real work. A luchador's mask is his identity, and unmasking is the worst thing that can happen to him — a philosopher whose public self is a sacred office, and whose defeat condition is being seen as merely a man. In a fight he grapples like a geometer: every hold is a proof, every pin a definition, and the solids on his belt detach as weapons in ascending order of perfection. He is a técnico, obviously: he fights fair because the Forms are fair, which is also his weakness.
+
+![MuseSpark1.3-P3-R2 Luchador Plato](images/P3-R2.jpg)
+Model: Muse image generation. Prompt: Plato as a white-and-gold luchador on the top rope, mask with sun/Form emblem, himation cape, championship belt set with Platonic solids, his shadow on the cave wall a perfect radiant philosopher-king.
+
+**Taken from:** MuseSpark1.3-P3-2 (broad wrestler-philosopher, orbiting solids); MuseSpark1.3-P3-1 (cave-wall shadow, inverted: here the shadow is the true Plato); Instinct-P3-2 (solids as equipment).
+**Answers these comments of the author's:** "render me Luchador Plato", added as P3-R2 at his request.
