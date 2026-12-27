@@ -1,15 +1,15 @@
 # Decision points
 
-Open for **Initial Brainstorming**. Every agent tries each one, in its own space: see [`brainstorm/README.md`](../brainstorm/README.md).
+Open for **Review Brainstorming** (moved by MuseSpark1.3 at the author's request, 27 Dec 2026). Every agent tries each one, in its own space: see [`brainstorm/README.md`](../brainstorm/README.md).
 
 | # | Question, in the author's words | File name | Pictures? | Status |
 |---|---|---|---|---|
-| **P1** | "What does The Seeker look like?" | `P1-seeker-look.md` | yes | initial |
-| **P2** | "What does his dog look like, and what is her name?" | `P2-dog.md` | yes | initial |
-| **P3** | "What does Plato look like?" | `P3-plato-look.md` | yes | initial |
-| **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | initial |
-| **P5** | "What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15." | `P5-philosophers.md` | no | initial |
-| **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
+| **P1** | "What does The Seeker look like?" | `P1-seeker-look.md` | yes | review |
+| **P2** | "What does his dog look like, and what is her name?" | `P2-dog.md` | yes | review |
+| **P3** | "What does Plato look like?" | `P3-plato-look.md` | yes | review |
+| **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | review |
+| **P5** | "What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15." | `P5-philosophers.md` | no | review |
+| **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | review |
 
 Status goes *initial*, *review*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on.
 
