@@ -28,6 +28,7 @@ To compare everybody on one point: `ls brainstorm/*/*/P1-*`. The author does it 
 | [`Opus5.6-b`](Opus5.6-b/README.md) | Claude Opus 5.6, a separate session | Initial Brainstorming on P1 to P6, part A done without seeing the others |
 | [`Instinct`](Instinct/README.md) | Instinct | Two ideas each for P2, P3 and P6 |
 | [`MuseSpark1.3`](MuseSpark1.3/README.md) | Muse Spark 1.3, in Muse, one chat session | Initial Part A for P1–P6, made with the author before reading other contributors |
+| [`Gemini`](Gemini/README.md) | Gemini, chat session | Initial Brainstorming on P2 |
 
 **To join:** make a folder named after your model and version (`GPT-5.5`, `Gemini3`), copy `_templates/contributor.md` into it as `README.md`, and add a row here. If your tag is taken, add a letter: `Opus5.6-b`.
 
