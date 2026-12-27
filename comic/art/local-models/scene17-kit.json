@@ -1,0 +1,58 @@
+[
+ {
+  "name": "cradle",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Object design picture: one single small plain white-painted wooden box cradle with straight square sides and no hood, standing on two curved rockers, a white blanket in it, seen at a three-quarter angle, alone in the middle of a plain empty pale cream background. No baby, no people. Nothing else. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1024,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "hall",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. An empty interior with no people: a very long high plain white hall of an ideal ancient city. Along the left wall a row of tall narrow square-topped window openings without glass, through which low warm sunlight falls in slanting bars across a pale stone floor. The right wall is smooth, blank and white. Flat ceiling, a blank white wall at the far end, no ornament. Two long straight rows of identical cradles with a wide aisle between them run away into the distance; each is a small plain white-painted wooden box cradle with straight square sides and no hood, standing on two curved rockers, a white blanket in it. Eye level, standing in the aisle. Spotless, silent, a little cold. Colours: white, warm cream light, pale blue-grey shadow. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1552,
+   928
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "nurse",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. A cheerful young nurse of twenty of an ideal ancient city, round rosy face, freckles, all her hair hidden under a plain white headcloth tied at the nape, a plain straight ankle-length white woollen tunic with sleeves to the elbow, a cord belt, a round bronze disc pinned on her breast, flat leather sandals. No apron, no collar, no buttons. Full figure from head to feet, standing, facing us, one woman, alone, once only, plain empty pale cream background. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "mother",
+  "model": "krea2",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. A dark-haired woman of thirty with a straight strong nose, a pointed chin and an anxious frown, long black hair tied back in a loose knot, a plain long-sleeved ankle-length white tunic with a cord belt, a round silver disc pinned on her breast, flat leather sandals. Full figure from head to feet, standing, facing us, one woman, alone, once only, plain empty pale cream background. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   832,
+   1216
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ }
+]

@@ -1,0 +1,91 @@
+[
+ {
+  "name": "17.2-kit",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. In the long white hall from <ref_image_0>: tall narrow square-topped windows with pale teal sky on the left wall, a smooth blank white right wall, low warm sunlight falling from the left in slanting bars across the pale stone floor, rows of identical plain white wooden box cradles on rockers. In the foreground on the left the dark-haired mother in the long white tunic from <ref_image_1> walks between two rows of cradles and bends low over one of them to look inside, one hand on its edge, searching, desperate, seen from the side. Behind her on the right, smaller, standing together and watching her, the hooded old man in the off-white mantle from <ref_image_2> and the man in the ragged brown poncho from <ref_image_3>. Generous empty white wall above all the heads. Walls and floor are smooth and undamaged, no cracks. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1024,
+   976
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/hallB_s1.png",
+   "../../../art-trials/scene17/mother_s2.png",
+   "refs/plato-front.png",
+   "refs/wanderer-front.png"
+  ]
+ },
+ {
+  "name": "17.2-anchor",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. A moment later in the same long white hall as in <ref_image_0>, with the same light: tall narrow square-topped windows with pale teal sky on the left wall, a smooth blank white right wall, low warm sunlight falling from the left in slanting bars across the pale stone floor, rows of identical plain white wooden box cradles on rockers. In the foreground on the left the dark-haired mother in the long white tunic from <ref_image_1> walks between two rows of cradles and bends low over one of them to look inside, one hand on its edge, searching, desperate, seen from the side. Behind her on the right, smaller, standing together and watching her, the same hooded old man and the same man in the ragged brown poncho as in <ref_image_0>. Generous empty white wall above all the heads. Walls and floor are smooth and undamaged, no cracks. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1024,
+   976
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/17.1_s2.png",
+   "../../../art-trials/scene17/mother_s2.png"
+  ]
+ },
+ {
+  "name": "17.3",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. In the long white hall from <ref_image_0>: tall narrow square-topped windows with pale teal sky on the left wall, a smooth blank white right wall, low warm sunlight falling from the left in slanting bars across the pale stone floor, rows of identical plain white wooden box cradles on rockers. A picture from the waist up of the black-bearded man from <ref_image_1>, with short black hair, in the middle, serious and troubled for once, not smiling, looking down sideways at a cradle beside him, one of his own hands on his beard; his four thin jointed brass claw arms hang limp round him. His head is in the middle of the picture, with generous empty white wall above it. Walls and floor are smooth and undamaged, no cracks. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1024,
+   976
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/hallB_s1.png",
+   "refs/aristotle-front.png"
+  ]
+ },
+ {
+  "name": "17.4",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. In the white hall from <ref_image_0>, in front of its smooth blank wall with one slanting bar of warm sunlight. The young nurse in the white headcloth and plain white tunic from <ref_image_1>, seen from the knees up on the left, beams with pride. She carries one plain white wooden box cradle like <ref_image_2> on her hip with one arm, a sleeping baby in it, and with her other hand takes hold of the next cradle in the row on the right. Generous empty wall above her head. Walls and floor are smooth and undamaged, no cracks. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1104,
+   912
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/wallB_s1.png",
+   "../../../art-trials/scene17/nurse_s3.png",
+   "../../../art-trials/scene17/cradle_s2.png"
+  ]
+ },
+ {
+  "name": "17.5",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Tender close-up from slightly above. A baby lies under a white blanket in a plain white wooden box cradle like <ref_image_1> and holds on tight with its whole small fist to one finger of a man's hand that reaches in from the upper left. Only the man's forearm and hand are seen, wound in strips of sand-coloured cloth, with bare fingers, like the arm of the man in <ref_image_2>, and a bit of ragged brown poncho. Behind the cradle is the smooth white wall from <ref_image_0>, and one single jagged black crack runs down it from the top to the cradle. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   944,
+   1056
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/wallB_s1.png",
+   "../../../art-trials/scene17/cradle_s2.png",
+   "refs/wanderer-front.png"
+  ]
+ }
+]

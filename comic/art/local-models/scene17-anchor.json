@@ -1,0 +1,22 @@
+[
+ {
+  "name": "17.1",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. A wide panel in the long white hall from <ref_image_0>: tall narrow square-topped windows with pale teal sky on the left wall, a smooth blank white right wall, low warm sunlight falling from the left in slanting bars across the pale stone floor, rows of identical plain white wooden box cradles on rockers. In the foreground on the right half, seen from head to feet, two men stand side by side in the aisle: first the hooded old man in the off-white mantle from <ref_image_1>, explaining calmly with one open hand, and to his right the man in the ragged brown poncho from <ref_image_2>, uneasy, looking along the cradles, arms hanging, empty hands. Far down the aisle, small, two nurses dressed like the woman in <ref_image_3> walk between the rows. The heads of the two men are below the middle of the picture, with much empty white wall above them. Walls and floor are smooth and undamaged, no cracks. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1552,
+   944
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../../../art-trials/scene17/hallB_s1.png",
+   "refs/plato-front.png",
+   "refs/wanderer-front.png",
+   "../../../art-trials/scene17/nurse_s3.png"
+  ]
+ }
+]

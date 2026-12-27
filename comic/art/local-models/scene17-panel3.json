@@ -1,0 +1,20 @@
+[
+ {
+  "name": "17.3b",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. A close picture from the chest up, his belt and legs below the picture's edge, of the black-bearded man from <ref_image_1>, short black hair, leather harness. He is troubled and serious, brows drawn together, eyes cast down to the side, his own fingers on his beard. Behind his shoulders rise all four of his thin jointed brass arms, two on the left and two on the right, their claws drooping sadly downward. Behind him, further off, the long white hall from <ref_image_0>: tall narrow square-topped windows with pale teal sky on the left wall, a smooth blank white right wall, low warm sunlight falling from the left in slanting bars across the pale stone floor, rows of identical plain white wooden box cradles on rockers. His head is in the lower middle of the picture, with generous empty wall and ceiling above it. Walls and floor are smooth and undamaged, no cracks. Exactly the same clothes, faces, equipment, cradles and ink line as in the reference pictures. Ancient dress only, no aprons, no buttons. No text, no lettering, no numbers, no speech balloons, no border.",
+  "size": [
+   1024,
+   976
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "refs": [
+   "../../../art-trials/scene17/hallB_s1.png",
+   "refs/aristotle-front.png"
+  ]
+ }
+]

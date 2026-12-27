@@ -129,3 +129,17 @@ The Nobody look needs improvement: the long closed cloak makes him a grey block.
 - **Design a face large, then use it as a second reference.** Asking for a scar and more age on a small full figure did nothing on Krea and FLUX 3, and klein painted a pink stripe.
 - The scar on `captain-face` and `captain-front` was inked by a small Python script. `captain-front` still looks a little younger than the face, so pass `captain-face` with it.
 - The panel numbers are from the 32-page script. In the 48-page script the fight is page 20 and the kneeling panel 21.1.
+
+## Scene test: one kit for a whole scene, old page 17 (2026-12-26)
+
+`scene17/comparison.jpg` puts the nursery page as drawn from words beside the same page drawn from shared references. `scene17/page-17-new.jpg` is the new page. Jobs: `scene17-*.json`; every picture is in `art-trials/scene17`. FLUX 3 Klein for the panels, two or three tries each, judged by eye. The author has not approved it. The words are from the 32-page script: in the 48-page script the nursery is pages 22-23, with other panels.
+
+- **A picture of the empty place holds the place.** Windows, light, floor and cradles stayed the same in all 16 panel pictures. Up to three people and a place at once (four references) were not mixed up in 5 of 5.
+- **The order that worked:** 1. Krea 2 draws the empty room, the key prop and each new person from words. 2. FLUX 3 redraws the room clean with the prop as a second reference, and once more from another side. 3. The widest panel. 4. The rest, each with the room, the prop if it's close, and whoever is in it.
+- **The finished wide panel is not needed as a reference.** Panel 2 held as well from the kit alone (2 of 2) as from the wide panel (2 of 2). The wide panel does keep people standing in the same spots.
+- **The room picture also fixes the camera.** Panels 1, 2 and 3 all look down the hall from nearly the same place. Draw a third and fourth view (low, high, close to a window) before a longer scene.
+- Say "no cracks" in every panel that shouldn't have one: Krea put cracks in the first empty room. The single crack in panel 5 came out right in 1 of 2.
+- For a close picture of Aristotle, count his brass arms and say where they are ("two on the left and two on the right"). Without that he lost two of them or was drawn full length.
+- Still wrong: the mother's silver disc is missing, no babies show in panels 1 to 4, the hall feels shorter than "endless rows", and the nurse is a little more cartoonish than the others.
+- **New in `refs/`:** `nursery-hall`, `nursery-wall`, `nursery-cradle`, `nurse-front`. The mother isn't there: the 48-page script wants her hair down over her ears.
+- `draw_batch.py` does the same as `draw_jobs.py` but queues everything at once, so ComfyUI doesn't reload models when another job list is running.

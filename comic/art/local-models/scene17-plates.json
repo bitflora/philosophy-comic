@@ -1,0 +1,36 @@
+[
+ {
+  "name": "hallB",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. The same long white hall as in <ref_image_0>, seen from the same place, empty of people. Along the left wall the same row of tall narrow square-topped window openings, through them only plain pale teal sky. Low warm sunlight falls through them in slanting bars across the pale stone floor. The right wall is smooth, blank and white, the flat ceiling plain, a blank white wall at the far end. Two long straight rows of identical cradles with a wide aisle between them run away into the distance; every cradle is the plain white wooden box cradle on two rockers from <ref_image_1>. White, warm cream light, pale blue-grey shadow. All walls and floors are smooth, new, spotless and undamaged, no cracks, no stains. Exactly the same ink line as in the reference pictures. No people, no text, no lettering, no border.",
+  "size": [
+   1552,
+   928
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/hall_s1.png",
+   "../../../art-trials/scene17/cradle_s2.png"
+  ]
+ },
+ {
+  "name": "wallB",
+  "model": "flux3",
+  "prompt": "Full-colour European science-fiction adventure comic illustration, confident black ink outlines with varied line weight, spotted blacks, flat muted colours with a few hatched shadows. Inside the long white hall from <ref_image_0>, now looking straight at its blank right-hand wall from the aisle, side view. Three identical cradles, each the plain white wooden box cradle on two rockers from <ref_image_1>, stand in a row close to the wall, seen from the side at waist height. The wall behind them is large, smooth, empty and white; one slanting bar of warm sunlight lies across it. Pale stone floor. White, warm cream light, pale blue-grey shadow. All walls and floors are smooth, new, spotless and undamaged, no cracks, no stains. Exactly the same ink line as in the reference pictures. No people, no text, no lettering, no border.",
+  "size": [
+   1216,
+   1008
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "../../../art-trials/scene17/hall_s1.png",
+   "../../../art-trials/scene17/cradle_s2.png"
+  ]
+ }
+]
