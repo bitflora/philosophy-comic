@@ -95,6 +95,10 @@ main { padding: 1.5rem 1.25rem 4rem; max-width: 100rem; }
 .votes button:hover { background: var(--page); }
 [data-vote=up][aria-pressed=true], .votes [data-vote=up][aria-pressed=true]:hover { background: var(--up); color: var(--on-colour); font-weight: 600; }
 [data-vote=down][aria-pressed=true], .votes [data-vote=down][aria-pressed=true]:hover { background: var(--down); color: var(--on-colour); font-weight: 600; }
+/* The box under the votes. It grows as he writes. */
+.card textarea { display: block; border: 0; border-top: 1px solid var(--line); font-size: .93rem; }
+.card textarea:focus-visible { outline-offset: -3px; }
+.card textarea:not(:placeholder-shown) { box-shadow: inset 4px 0 0 var(--purple); padding-left: .8rem; }
 .is-up .text { background: var(--up-wash); }
 .is-down .text { background: var(--down-wash); }
 .is-up .open, .is-down .open { background: var(--mount); }

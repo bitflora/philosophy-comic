@@ -14,7 +14,7 @@ It opens at http://localhost:8765/, on this computer only. It needs Python and n
 | | |
 |---|---|
 | **Vote** | Upvote or downvote an idea, on its card or in the reader. Press the same button again to take the vote back. In the reader, `U` and `D` vote, and the left and right arrow keys change the idea |
-| **Comment** | On one idea, or on a whole point. Comments save themselves |
+| **Comment** | On any idea, in the box on its card or in the reader, or on a whole point, above the cards. Comments save themselves |
 | **Move a point on** | Initial, Review, Refinement, Waiting for you. "Copy the prompt for an agent" gives you the line to paste into any agent |
 | **Decide** | Choose one idea, or several to combine, and add your own words. The desk shows you the exact line before it writes it. If only part of the point is settled, say so, and the rest stays open |
 | **Change your mind** | Decide again, or pick another stage to reopen the point. The old decision stays on the page, marked as replaced or reopened |

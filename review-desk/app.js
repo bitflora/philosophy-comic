@@ -49,7 +49,7 @@ async function call(action, data) {
 }
 
 let queue = Promise.resolve();                  // one change at a time, in order
-function save(key, change) {
+function save(key, change, box) {
   status('Saving…');
   queue = queue.then(async () => {
     const result = await call('vote', { key, ...change });
@@ -57,7 +57,11 @@ function save(key, change) {
     S.uncommitted = result.uncommitted;
     status('Saved');
     paint();
-  }).catch(e => status(e.message, true));
+  }).catch(e => {
+    status(e.message, true);
+    // Keep what he wrote, and try again at the next chance.
+    if (box && !typing.has(key)) typing.set(key, [0, box]);
+  });
   return queue;
 }
 
@@ -75,8 +79,10 @@ async function change(action, data) {           // a change after which everythi
 }
 
 const typing = new Map();                       // comments that aren't saved yet: key -> [timer, box]
-function commentBox(key, id, placeholder) {
-  const box = el('textarea', { id, rows: 1, placeholder, value: S.votes[key]?.comment ?? '' });
+function commentBox(key, props) {
+  const waiting = typing.get(key);
+  const box = el('textarea', { rows: 1, 'data-key': key, ...props, value: waiting?.[1].value ?? S.votes[key]?.comment ?? '' });
+  if (waiting) waiting[1] = box;
   box.addEventListener('input', () => {
     clearTimeout(typing.get(key)?.[0]);
     typing.set(key, [setTimeout(() => send(key), 700), box]);
@@ -90,7 +96,7 @@ function send(key) {
   const [timer, box] = typing.get(key);
   clearTimeout(timer);
   typing.delete(key);
-  return save(key, { comment: box.value });
+  return save(key, { comment: box.value }, box);
 }
 function flush() {
   [...typing.keys()].forEach(send);
@@ -129,9 +135,9 @@ function card(idea) {
         el('p', { className: 'tag' }, idea.tag, idea.stage === 'initial' ? '' : ` · ${idea.stage}`,
           idea.favourite ? ` · ★ ${idea.contributor}'s favourite` : ''),
         el('p', { className: 'summary' }, idea.summary),
-        idea.author.map(said => el('p', { className: 'said' }, el('b', {}, 'You said: '), said)),
-        el('p', { className: 'said', 'data-comment': idea.tag, hidden: true }))),
-    voteButtons(idea.tag));
+        idea.author.map(said => el('p', { className: 'said' }, el('b', {}, 'You said: '), said)))),
+    voteButtons(idea.tag),
+    commentBox(idea.tag, { placeholder: 'Your comment', 'aria-label': `Your comment on ${idea.name}` }));
 }
 
 // Brings votes, comments and counts up to date without drawing the page again.
@@ -143,10 +149,10 @@ function paint() {
     c.classList.toggle('is-up', voteOf(c.dataset.card) === 'up');
     c.classList.toggle('is-down', voteOf(c.dataset.card) === 'down');
   }
-  for (const p of document.querySelectorAll('[data-comment]')) {
-    const text = S.votes[p.dataset.comment]?.comment;
-    p.hidden = !text;
-    p.replaceChildren(el('b', {}, 'You said: '), text ?? '');
+  // An idea has a box on its card and one in the reader. Never touch one that he's writing in.
+  for (const box of document.querySelectorAll('textarea[data-key]')) {
+    const { key } = box.dataset;
+    if (!typing.has(key) && box !== document.activeElement) box.value = S.votes[key]?.comment ?? '';
   }
   for (const b of document.querySelectorAll('[data-count]')) {
     b.textContent = `${b.dataset.label} ${point.ideas.filter(i => matches(i, b.dataset.count, filter.by)).length}`;
@@ -200,7 +206,7 @@ function draw() {
       el('p', { className: d.stands ? '' : 'gone', html: `<strong>${d.number}${d.part ? ', in part' : ''}</strong>. ${d.html}` }))) : null,
     el('div', { className: 'whole' },
       el('label', { htmlFor: 'whole' }, 'Your comment on the whole point'),
-      commentBox(point.id, 'whole', 'For example, what all of these are missing')),
+      commentBox(point.id, { id: 'whole', placeholder: 'For example, what all of these are missing' })),
     point.comments.length ? el('details', {}, el('summary', {}, `What you said earlier about this point (${point.comments.length})`),
       point.comments.map(c => el('p', { className: 'said' }, `${c.text} `, el('span', { className: 'tag' }, `in ${c.contributor}'s file`)))) : null,
     el('div', { className: 'filters' },
@@ -270,7 +276,7 @@ function read(idea) {
       voteButtons(idea.tag),
       el('div', { className: 'comment' },
         el('label', { htmlFor: 'comment' }, 'Your comment'),
-        commentBox(idea.tag, 'comment', 'What to keep, what to change')),
+        commentBox(idea.tag, { id: 'comment', placeholder: 'What to keep, what to change' })),
       el('button', { type: 'button', className: 'main', onclick: () => { reader.close(); decide(idea); } }, 'Choose as final…')));
   paint();
   if (!reader.open) reader.showModal();
