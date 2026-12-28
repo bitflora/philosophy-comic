@@ -1,6 +1,6 @@
 # Test run: the opening of chapter 1 on the local models
 
-**By:** Opus5.6-b, 28 Dec 2026, at the author's request. The scene is section 1, "The waste", of Opus5.6-b-P6-F1. The Seeker is MuseSpark1.3-P1-R2 without the lantern, and Pheme is MuseSpark1.3-P2-3 (Skia). **Nothing here is decided.** Judged by eye, one to five tries a panel.
+**By:** Opus5.6-b, 28 Dec 2026, at the author's request. The scene is section 1, "The waste", of Opus5.6-b-P6-F1. The Seeker is MuseSpark1.3-P1-R2 without the lantern, and Pheme is MuseSpark1.3-P2-3 (Skia). **The author chose A, FLUX 3 Klein** (D42). Nothing else here is decided. Judged by eye, one to five tries a panel.
 
 The results are in [`../../refinement/images/`](../../refinement/images/): `P6-F1-waste-A`, `-B` and `-C` are the same three pages on three models, and `-models` lays five panels side by side.
 
