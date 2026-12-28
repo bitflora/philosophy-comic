@@ -68,6 +68,8 @@ Your opening, with one man added.
 
 *He climbs back into his jar.*
 
+**Drawn as a test** on 28 Dec 2026, with the Seeker of MuseSpark1.3-P1-R2 and Pheme from MuseSpark1.3-P2-3. The same three pages on three local models: [A, FLUX 3 Klein](images/P6-F1-waste-A-flux3.jpg), [B, FLUX.2 Klein](images/P6-F1-waste-B-flux2-klein.jpg), [C, Krea 2 Edit](images/P6-F1-waste-C-krea2-edit.jpg), and [side by side](images/P6-F1-waste-models.jpg). How they were made, with the prompts: [art-trials/ch01-opening](../art-trials/ch01-opening/README.md).
+
 ### 2. The gate
 **Yours, as you wrote it, down to** "Come closer and get to know me better, friend." *Pheme growls at the guard, and her tail begins to sprout.* One small addition:
 

@@ -1,0 +1,29 @@
+{
+ "1.1": "out/kit-flux3-r2/1.1-kit_flux3_s1.png",
+ "1.2": "out/r4/1.2-kit_flux3_s3.png",
+ "1.3": "out/kit-flux3/1.3-kit_flux3_s1.png",
+ "2.1": "out/kit-flux3-r2/2.1-kit_flux3_s2.png",
+ "2.2": "out/kit-flux3-r2/2.2-kit_flux3_s1.png",
+ "2.3": "out/kit-flux3-r2/2.3-kit_flux3_s2.png",
+ "2.4": "out/kit-flux3/2.4-kit_flux3_s1.png",
+ "3.1": "out/kit-flux3/3.1-kit_flux3_s1.png",
+ "3.2": "out/kit-flux3/3.2-kit_flux3_s1.png",
+ "3.3": "out/kit-flux3/3.3-kit_flux3_s1.png",
+ "3.4": "out/greylay-flux3-r3/3.4-greylay_flux3_s3.png",
+ "3.1 balloons": [
+  [
+   0.93,
+   0.86,
+   0.74,
+   0.8
+  ]
+ ],
+ "3.4 balloons": [
+  [
+   0.45,
+   0.13,
+   0.655,
+   0.33
+  ]
+ ]
+}

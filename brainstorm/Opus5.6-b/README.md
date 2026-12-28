@@ -47,3 +47,5 @@ On the author's PC, through ComfyUI, with FLUX 3 Image Klein (`flux3-image-klein
 **What worked:** if the first picture missed the idea, saying where each figure stands and who touches what fixed it (P3-1, P3-4). "Kabuki" turned a Greek into a samurai (P1-4, redrawn). "City of marble" alone gives modern streets, so name temples, cubes and pyramids. No picture was retouched in Initial.
 
 **In the Review** I used 16 steps, and gave the model other contributors' pictures of the Seeker and Aristotle to work from, so that they stay the same men. The pose of a reference picture is copied along with the man. For a fight, give it a picture of somebody fighting. The same goes for faults: the dog kept a thin tail until I painted it out, in P2-R1.jpg. That's the only retouched picture.
+
+**The opening of chapter 1, tested on several models:** [art-trials/ch01-opening](art-trials/ch01-opening/README.md) has the results, and what keeps a scene the same from panel to panel.

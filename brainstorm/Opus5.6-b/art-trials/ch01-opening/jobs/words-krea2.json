@@ -1,0 +1,41 @@
+[
+ {
+  "name": "1.1-words",
+  "model": "krea2",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place: a dark red cliff with one tall black cave mouth. Wide view. The young man (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) steps out of the tall black cave mouth into blinding noon light, one hand raised to shade his eyes, the bare staff in his other hand. The small knee-high black dog (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) walks close at his heel on the right. They are small against the dark red cliff. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": []
+ },
+ {
+  "name": "2.4-words",
+  "model": "krea2",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Two men face to face in profile, seen from the waist up, standing close. On the left the young man (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it), facing right, one eyebrow raised. On the right the old man (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet), facing left, holds the dark unlit iron lantern up by its ring at arm's length, right in front of the young man's face. The lantern is exactly between the two faces. Empty sky above their heads. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": []
+ },
+ {
+  "name": "3.3-words",
+  "model": "krea2",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. The young man (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) spreads both arms wide with open palms, chin lifted, showing himself off with a proud lazy half smile, lips closed. The bare staff leans in the crook of his elbow. Seen from the knees up, from slightly below, empty sky above him. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": []
+ }
+]

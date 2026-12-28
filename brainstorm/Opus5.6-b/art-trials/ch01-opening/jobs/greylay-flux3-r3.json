@@ -1,0 +1,22 @@
+[
+ {
+  "name": "3.4-greylay",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. <ref_image_0> is only a blurred grey layout: it shows where each figure and thing stands, how big it is and its pose. Follow that layout, but draw everything sharp, in full colour and in full detail. The place: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. All the colours of the place are those in <ref_image_4>: bright orange-red terracotta jars, red-orange ground, pale green-teal sky. Every person, the dog, their clothes and the lantern come from the other reference pictures. Wide view. On the right the old man from <ref_image_1> (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet) climbs back into the round black mouth of the hut-sized clay jar, seen from behind: his head and shoulders are already inside in the dark, his face is hidden, we see only his bent back in the cloak, his bare legs and bare feet, and the dark unlit lantern hanging from his hand. On the left, far from him, the young man from <ref_image_2> (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) stands still in side view and looks after him. The small knee-high black dog from <ref_image_3> (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) sits at his feet. Rows of small clay jars between them. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   3,
+   6
+  ],
+  "refs": [
+   "out/roughs/3.4g.png",
+   "diogenes",
+   "seeker-side",
+   "pheme-stand",
+   "place-jar"
+  ]
+ }
+]
