@@ -79,6 +79,12 @@ He votes and comments on the [review desk](../review-desk/README.md), which save
 He can also write anywhere in these files, on a line starting with `AUTHOR:`, right under the item he means. The desk and `VOTES.md` show those lines too. **Nobody edits, moves or deletes an `AUTHOR:` line.**
 
 ## Pictures
+**Brainstorm pictures are small, on white** (D43). This goes for every picture in an `initial/`, `review/` or `refinement/` folder:
+- **Under 500 px on both sides.** 499 is the most. If your model wants multiples of 16, use 496. If your tool only makes big pictures, shrink them before you commit.
+- **A plain white background.** Ask for it in the prompt, and check that you got it.
+- **Only the final reference images are higher resolution.**
+
+And for all of them:
 - **Claude uses the image models on the author's PC. Everybody else may use whatever image tool they have** (D41). Judge a picture by its idea, not by which tool drew it. The local models are explained in `Opus5.6/comic/art/local-models/README.md`. That page is full of Opus5.6's designs, so don't read it before part A is committed.
 - Save what you're proposing as JPG, under 1 MB each, in your `images/` folder. **Those are kept in git. All other pictures aren't.**
 - Under each one, give the model and the prompt.
