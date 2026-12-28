@@ -317,6 +317,8 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 *The Seeker gets up.*
 
+**Drawn as a test** on 28 Dec 2026, from the mask to here, with the Seeker of MuseSpark1.3-P1-R1 and the Plato of MuseSpark1.3-P3-R2. The same four pages on three local models: [A, FLUX 3 Klein](images/P6-F1-fall-A-flux3.jpg), [B, FLUX.2 Klein](images/P6-F1-fall-B-flux2-klein.jpg), [C, Krea 2 Edit](images/P6-F1-fall-C-krea2-edit.jpg), and [side by side](images/P6-F1-fall-models.jpg). How they were made, with the prompts: [art-trials/ch01-first-fall](../art-trials/ch01-first-fall/README.md).
+
 **SECOND FALL: THE MAN**
 
 *Plato spreads his arms. Two horses of light rear up behind him, one white and one black. The reins aren't on the horses. They're on the Seeker's wrists.*

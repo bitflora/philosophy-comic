@@ -1,0 +1,73 @@
+[
+ {
+  "name": "1.1-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in <ref_image_0>: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. Wide view across the round marble floor. In the middle the old man from <ref_image_1> (seventy, broad-shouldered but stooped, short white beard, short white hair, tired grave eyes, a plain long grey tunic) stands alone, head bowed, and raises the empty white and gold wrestling mask in both hands to his bare face, about to put it on. In the left foreground, seen from behind and cut off at the knees, stands the young man from <ref_image_2> (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots), his right hand on a long plain knotty wooden staff, as tall as he is, with nothing hanging from it, watching him. Behind the flower ropes the whole crowd is down on its knees with bowed heads. Total silence. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1408,
+   640
+  ],
+  "seeds": [
+   2,
+   3
+  ],
+  "refs": [
+   "place-wide",
+   "plato-old",
+   "seeker-back"
+  ]
+ },
+ {
+  "name": "3.1-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in <ref_image_0>: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. Extreme low view from the floor, tilted camera. The giant masked wrestler from <ref_image_1> (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots) stands with his legs braced wide, muscles straining, mouth open in a roar, and holds the young man from <ref_image_2> (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) high above his head at the full stretch of both arms: the young man lies helpless on his back across the giant's two raised hands, face to the sky, arms and legs hanging down, coat and scarf streaming. The young man has no weapon. Two pale moons right behind them. The giant is twice as tall as the young man: the young man's head only reaches the giant's belt. Explosive manga action: heavy black speed lines, motion streaks, flying chips of marble and flower petals, violent foreshortening. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   832
+  ],
+  "seeds": [
+   2,
+   3
+  ],
+  "refs": [
+   "place-low",
+   "plato-lift",
+   "seeker-air"
+  ]
+ },
+ {
+  "name": "3.2-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in <ref_image_0>: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. The moment of impact, seen from the floor at the very edge of the crater. The giant masked wrestler from <ref_image_1> (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots), bent far forward, mouth open in a roar, drives the young man from <ref_image_2> (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) down on his back into the marble floor with both hands. The whole floor explodes: a deep crater, giant marble slabs thrown up all round them and hurtling at the camera, black cracks racing toward us in every direction, a ring-shaped shock wave of white dust, the columns leaning away. One of the flower ropes bursts and its petals fill the air. The young man's back is bent in the crater, his arms flung out, his mouth open, his coat blown open. He has no weapon. Explosive manga action: heavy black speed lines, motion streaks, flying chips of marble and flower petals, violent foreshortening. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   1088
+  ],
+  "seeds": [
+   2,
+   3
+  ],
+  "refs": [
+   "place-wide",
+   "plato-lift",
+   "seeker-air"
+  ]
+ },
+ {
+  "name": "4.2-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in <ref_image_0>: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. Low view across broken marble. The young man from <ref_image_1> (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) is getting up out of the crater: one knee and one fist on the broken slabs, white dust in his hair and on his coat, a thin line of blood at the corner of his mouth, his head raised, looking up at somebody out of the picture and grinning with one side of his mouth. In the near foreground on the right, cut off by the edge of the picture, are only one enormous gold laced sandal-boot and a corner of a white cape with a gold Greek key border. Petals drift down. Smoke and dust behind him. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1280,
+   1072
+  ],
+  "seeds": [
+   2,
+   3
+  ],
+  "refs": [
+   "place-wide",
+   "seeker-kneel"
+  ]
+ }
+]

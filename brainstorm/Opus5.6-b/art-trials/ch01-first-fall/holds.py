@@ -1,0 +1,11 @@
+"""A hold is a prop: the two bodies locked together get their own clean picture before any panel is drawn."""
+from cast import *
+from kit import PLAIN
+P, S = PLATO.format(r=" from <ref_image_0>"), SEEKER.format(r=" from <ref_image_1>")
+Z = " The giant is twice as big as the young man in every way; his hand is as big as the young man's head. Only these two people, each seen once, each with exactly two arms and two hands. No staff, no lantern." + PLAIN
+def J(n, t, size, refs=("plato-stand", "seeker-fight0")): return dict(name=n, model="flux3", prompt=STYLE+t+Z, size=size, seeds=[1, 2, 3], refs=list(refs))
+JOBS = [
+ J("hold-wrist", f"Two men seen from the waist up, side by side. On the right, {P}. On the left, much smaller, {S}. The giant has caught the young man by the wrist, the way a father catches a child's wrist: the young man's right arm is stretched up toward the giant, and the giant's huge hand is wrapped all the way round the young man's forearm, thumb over fingers. Above the giant's hand only the young man's own small open hand sticks out, its fingers spread wide. The young man looks up at his caught wrist, eyes wide, teeth clenched. The giant looks down at him calmly.", [1024, 1024]),
+ J("hold-elbow", f"A wrestling arm bar, full bodies, seen from the side. {P} stands on the right, upright and calm. In front of him on the left {S} is bent forward at the waist, his face toward the ground, his right arm pulled out straight behind him and up. The giant holds that one straight arm with both hands: one hand round the wrist, the other hand pressing down on the back of the elbow. The young man is up on the toes of his boots, face twisted with pain, his free left hand reaching for the ground.", [1216, 1024]),
+ J("hold-shoulder", f"A wrestling hold, both men seen from the chest up, facing us. {S} is in front. {P} stands close behind him, his masked head beside and above the young man's head. The giant's huge bare left arm lies across the young man's collarbones from behind like an iron bar and lifts him. The giant's right hand holds the young man's right wrist and forces that arm straight up beside the young man's ear. The young man's head is pushed to one side, his eyes squeezed half shut, his teeth bared and clenched in pain, veins standing out on his neck, sweat flying.", [1344, 896]),
+]

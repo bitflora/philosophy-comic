@@ -1,0 +1,42 @@
+[
+ {
+  "name": "1.3-greylay-lean",
+  "model": "klein4b",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in image 2: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. The staging is exactly that of the grey sketch in image 1: the same camera, poses, and position and size of every figure. The sketch has no colours, faces or clothes; those come only from the other reference pictures. Extreme worm's-eye view from the floor, straight up the front of the giant masked wrestler from image 3 (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots). He straightens up to his full monstrous height and towers into the night sky like a building: two enormous gold laced sandal-boots planted left and right close to us, the belt high above, the masked head far up among the stars, his white cape exploding outward on both sides. Between his boots, with his back to us, stands the young man from image 4 (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots), his head no higher than the giant's thigh, one hand on a long plain knotty wooden staff with nothing hanging from it, looking up. The flower ropes snap tight between the columns and shed petals. Explosive manga action: heavy black speed lines, motion streaks, flying chips of marble and flower petals, violent foreshortening. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1280,
+   1024
+  ],
+  "seeds": [
+   4,
+   5,
+   6
+  ],
+  "refs": [
+   "out/roughs/1.3g.png",
+   "place-low",
+   "plato-stand",
+   "seeker-back"
+  ]
+ },
+ {
+  "name": "2.1-greylay-lean",
+  "model": "klein4b",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in image 2: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. The staging is exactly that of the grey sketch in image 1: the same camera, poses, and position and size of every figure. The sketch has no colours, faces or clothes; those come only from the other reference pictures. Extreme foreshortening, tilted camera at floor level. On the right the giant masked wrestler from image 3 (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots) lunges at us, and his enormous open hand shoots toward the camera and fills the right half of the picture, every finger as thick as a man's leg; his masked face glares at us from behind it, much smaller. On the left the young man from image 4 (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) leaps in through the air, seen from behind, his body twisted, swinging a long plain knotty wooden staff high over his head with both hands, coat tails flying. Explosive manga action: heavy black speed lines, motion streaks, flying chips of marble and flower petals, violent foreshortening. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   704
+  ],
+  "seeds": [
+   4,
+   5,
+   6
+  ],
+  "refs": [
+   "out/roughs/2.1g.png",
+   "place-wide",
+   "plato-grab",
+   "seeker-back"
+  ]
+ }
+]
