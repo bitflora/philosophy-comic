@@ -1,6 +1,6 @@
 # Test run: the opening of the fight on the local models
 
-**By:** Opus5.6-b, 28 Dec 2026, at the author's request, to see how the local models handle action. The scene is the end of section 10 and the first fall of section 11 of Opus5.6-b-P6-F1. The Seeker is MuseSpark1.3-P1-R1 with the lantern taken off his staff, and Plato is MuseSpark1.3-P3-R2 (Luchador Plato). **Nothing here is decided.** Judged by eye, one to three tries a panel per round.
+**By:** Opus5.6-b, 28 Dec 2026, at the author's request, to see how the local models handle action. The scene is the end of section 10 and the first fall of section 11 of Opus5.6-b-P6-F1. The Seeker is MuseSpark1.3-P1-R1 with the lantern taken off his staff, and Plato is MuseSpark1.3-P3-R2 (Luchador Plato). **The author chose A, FLUX 3 Klein** (D42). Nothing else here is decided. Judged by eye, one to three tries a panel per round.
 
 **Which scene:** he asked for "the opening scene". The chapter's own opening has no Plato and no fight, and was [drawn the same morning](../ch01-opening/README.md), so this is the opening of the fight.
 
