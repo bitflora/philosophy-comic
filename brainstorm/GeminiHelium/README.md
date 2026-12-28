@@ -10,4 +10,4 @@
 | P3 Plato | `initial/P3-plato-look.md` (Part A + Part B; prompt-only due to 429 quota) | | |
 | P4 Aristotle | `initial/P4-aristotle-look.md` (Part A + Part B; prompt-only due to 429 quota) | | |
 | P5 Philosophers | `initial/P5-philosophers.md` (Part A + Part B) | | |
-| P6 Chapter 1 | `initial/P6-chapter-1-plot.md` (Part A + Part B) | | |
+| P6 Chapter 1 | `initial/P6-chapter-1-plot.md` (Part A + Part B) | `review/P6-chapter-1-plot.md` | |
