@@ -232,10 +232,10 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 **Nothing said yet** on 24 of 24: Opus5.6-b-P6-F1, GeminiHelium-P6-R1, Instinct-P6-R1, MuseSpark1.3-P6-R1, Opus5.6-b-P6-R1, GeminiHelium-P6-1, GeminiHelium-P6-2, GeminiHelium-P6-3, GeminiHelium-P6-4, Instinct-P6-1, Instinct-P6-2, MuseSpark1.3-P6-1, MuseSpark1.3-P6-2, MuseSpark1.3-P6-3, Opus5.6-P6-1, Opus5.6-P6-2, Opus5.6-P6-3, Opus5.6-P6-4, Opus5.6-P6-5, Opus5.6-b-P6-1, Opus5.6-b-P6-2, Opus5.6-b-P6-3, Opus5.6-b-P6-4, Opus5.6-b-P6-5
 
-## P8: 20 important Western philosophers
+## P8: 20 important Western philosophers", and "another section that does the same for important theologians
 **Stage:** initial
 
-**Nothing said yet** on 20 of 20: Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-4, Opus5.6-c-P8-5, Opus5.6-c-P8-6, Opus5.6-c-P8-7, Opus5.6-c-P8-8, Opus5.6-c-P8-9, Opus5.6-c-P8-10, Opus5.6-c-P8-11, Opus5.6-c-P8-12, Opus5.6-c-P8-13, Opus5.6-c-P8-14, Opus5.6-c-P8-15, Opus5.6-c-P8-16, Opus5.6-c-P8-17, Opus5.6-c-P8-18, Opus5.6-c-P8-19, Opus5.6-c-P8-20
+**Nothing said yet** on 40 of 40: Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-4, Opus5.6-c-P8-5, Opus5.6-c-P8-6, Opus5.6-c-P8-7, Opus5.6-c-P8-8, Opus5.6-c-P8-9, Opus5.6-c-P8-10, Opus5.6-c-P8-11, Opus5.6-c-P8-12, Opus5.6-c-P8-13, Opus5.6-c-P8-14, Opus5.6-c-P8-15, Opus5.6-c-P8-16, Opus5.6-c-P8-17, Opus5.6-c-P8-18, Opus5.6-c-P8-19, Opus5.6-c-P8-20, Opus5.6-c-P8-21, Opus5.6-c-P8-22, Opus5.6-c-P8-23, Opus5.6-c-P8-24, Opus5.6-c-P8-25, Opus5.6-c-P8-26, Opus5.6-c-P8-27, Opus5.6-c-P8-28, Opus5.6-c-P8-29, Opus5.6-c-P8-30, Opus5.6-c-P8-31, Opus5.6-c-P8-32, Opus5.6-c-P8-33, Opus5.6-c-P8-34, Opus5.6-c-P8-35, Opus5.6-c-P8-36, Opus5.6-c-P8-37, Opus5.6-c-P8-38, Opus5.6-c-P8-39, Opus5.6-c-P8-40
 
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4
