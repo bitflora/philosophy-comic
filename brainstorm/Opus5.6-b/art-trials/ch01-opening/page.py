@@ -25,7 +25,7 @@ def main(art, out, picks=None):
                 w = w1 if len(keys) == 1 else w2; f = picks.get(k) or next(iter(sorted(glob.glob(os.path.join(art, k+"*.png")))), None)
                 if f:
                     f = f if os.path.exists(f) else os.path.join(art, f)
-                    im.paste(L.fit(Image.open(f).convert("RGB"), w, h, *FOCUS.get(k, (.5, .5))), (x, y))
+                    im.paste(L.fit(Image.open(f).convert("RGB"), w, h, *picks.get(k+" focus", FOCUS.get(k, (.5, .5)))), (x, y))
                 d.rectangle((x-3, y-3, x+w+2, y+h+2), outline=L.INK, width=6); boxes[k] = (x, y, w, h); x += w+G
             y += h+G
         for k, (x, y, w, h) in boxes.items():

@@ -1,0 +1,4 @@
+"""Krea's staging of the field (rows and scale), FLUX 3's colours, and lids on the pots."""
+from kit import STYLE, J
+JOBS = [J("jars2", "flux3", STYLE + "Exactly the view in <ref_image_0>: the same enormous old terracotta jar lying on its side at the right with its round dark mouth open, the same straight rows of tiny pots running away to the horizon, every pot at the same place and just as small, the same sky with one faint thin ring. "
+  "One change: every tiny pot is upright and closed with a flat round clay lid with a knob, like the small lidded jars in <ref_image_1>, so no pot shows an open mouth. All colours are those of <ref_image_1>: bright orange-red terracotta, red-orange cracked ground, pale green-teal sky. High noon, short shadows. Nobody is there. No text, no border.", [1344, 896], [1, 2, 3], ["out/kit2/jars_krea2_s1.png", "place-jar"])]

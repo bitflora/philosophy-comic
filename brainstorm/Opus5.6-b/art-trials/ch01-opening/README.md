@@ -4,6 +4,16 @@
 
 The results are in [`../../refinement/images/`](../../refinement/images/): `P6-F1-waste-A`, `-B` and `-C` are the same three pages on three models, and `-models` lays five panels side by side.
 
+## The fixed pages, 29 Dec 2026
+The author asked for the faults in A to be fixed. By then the Seeker's design was final (D45), so he was redrawn in every panel from [`decisions/reference/seeker/`](../../../../decisions/reference/seeker/README.md), without the lantern. Small versions, under 500 px (D43), are `P6-F1-waste-final-p1` to `-p3` in the same folder. Full size: `out/pages-final.jpg`, only on the author's PC.
+
+- **Fixed:** the hand is back over his eyes in 1.2. The cape is on his left shoulder only, everywhere, and the book is there. The small jars are ankle-high.
+- **How:** new pictures of him walking, standing, with arms spread and shading his eyes (`prep_final.py`, `kit_final.py`). FLUX 3 wouldn't shrink the jars in a finished picture (0 of 3). Krea 2 drew the field in rows from words, and FLUX 3 added the lids and colours (`jars2.py`). Panels: `final.py`, picks in `picks-final.json`.
+- **A cut from an old panel works as a prop.** FLUX 3 put the old man on top of his jar until it was given a cut-out of him climbing in (`climb.py`). Then 2 of 2 were right.
+- **Say what the hand holds.** The staff vanished in 2.4 until the text said that his right hand grips it.
+- **Still wrong:** the old man's eyes are very pale (asking for grey irises changed nothing, 0 of 2), and Pheme stands in the last panel where she should sit.
+- **Still open:** Pheme is Skia, as he asked for this test. His favourite in P2 has since moved to a grown-up version, Opus5.6-b-P2-R1.
+
 ## The models
 | Model | Median time (1 / 2 / 3 / 4 / 5 references) | Holds the designs | Weak at |
 |---|---|---|---|
@@ -22,7 +32,7 @@ The results are in [`../../refinement/images/`](../../refinement/images/): `P6-F
 7. **One picture can hold a whole page** (`onepage.py`). Four panels came out with the same cast twice in two tries. The panels are small, and he falls back into his reference pose, so it's for roughs.
 8. Draw a panel in the shape it has on the page. A square close-up cropped to a strip loses the chin.
 
-## Still wrong
+## Still wrong in the first version
 - FLUX 3: the leopard hide covers both shoulders in the last panel, and one only in the others. The raised hand is missing in the close-up. The old man's eyes are very pale in his close-up.
 - The small jars are bigger than a loaf.
 - The dog's sitting reference grew a tail in 2 of 2, so only the standing one is used.
