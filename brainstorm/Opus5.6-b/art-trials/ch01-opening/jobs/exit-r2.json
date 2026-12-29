@@ -1,0 +1,55 @@
+[
+ {
+  "name": "0.1-exit",
+  "model": "flux3",
+  "size": [
+   1536,
+   576
+  ],
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "refs": [
+   "sil-bust"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. The camera is inside a rough natural cave tunnel, following close behind a man. Wide low picture, nine tenths of it solid black ink: the tunnel is pitch dark and its walls can hardly be seen. Left of the middle, very close to us, the head and shoulders of the solid black silhouette of <ref_image_0>, seen from directly behind: tousled curly hair, a torn ragged cape hanging from his left shoulder on the left of the picture, a tall knotty hooked staff upright in his right hand on the right of the picture, nothing hanging from it. Far ahead, beyond his head, in the empty black space between his head and the staff, the end of the tunnel is one small ragged spot of blinding white light, the size of his ear. Only a few thin broken dark red scratches of rock close around that spot catch its light. Everything else is black. He is completely black, a flat ink shape without any colour, pattern or detail inside it; only a hair-thin rim of white light runs along his outline. He walks away from us and never turns his head. Nobody else is there. Serious mood. No text, no lettering, no speech balloons, no border."
+ },
+ {
+  "name": "0.3-exit",
+  "model": "flux3",
+  "size": [
+   1024,
+   1056
+  ],
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "refs": [
+   "sil-bust"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. The camera is inside a rough natural cave tunnel, following close behind a man. He is stepping through the cave mouth in mid-stride. Very close to us, cut off at the hips, his head near the top edge and his shoulders and cape filling half the width, the solid black silhouette of <ref_image_0>, seen from directly behind: tousled curly hair, a torn ragged cape hanging from his left shoulder on the left of the picture, a tall knotty hooked staff upright in his right hand on the right of the picture, nothing hanging from it. The light is now overwhelming: pure white paper fills almost the whole picture around him, with no landscape to be seen in it, and it eats into the edges of his outline, so that his hair, cape and arm grow thin and frayed at the rim. Only at the far left and right edges a last narrow strip of jagged cave rock, black with dark red hatching. He is completely black, a flat ink shape without any colour, pattern or detail inside it; only a hair-thin rim of white light runs along his outline. He walks away from us and never turns his head. Nobody else is there. Serious mood. No text, no lettering, no speech balloons, no border."
+ },
+ {
+  "name": "0.4-exit",
+  "model": "flux3",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "refs": [
+   "shade",
+   "seeker",
+   "pheme-stand"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Now we see him from the front, in full colour and hard white noon sunlight, for the first time. The young man from <ref_image_1>, whose face, hair and raised hand are those in <ref_image_0>, has just stepped out of a huge black cave mouth in a dark red cliff. Low view from in front, he is seen from the knees up, large, in the middle of the picture, the pitch-black cave opening directly behind him. He shades his eyes: his right hand is raised to his brow like the peak of a cap, palm down, fingers straight and together, and throws a hard band of shadow across both narrowed eyes. His left arm is stretched out to the side, away from his body, and his left fist is closed tightly around the middle of his tall plain knotty wooden staff, which he plants upright on the ground on the right of the picture. Nothing hangs from the staff. There is only this one staff, and nothing stands on the left of the picture. He looks past us at something far away. Mouth closed, a straight hard line, no smile. Grim, proud, hungry. Black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white pleated coat with gold trim, black chest panel edged in gold with two columns of gold buttons, white belt with a silver buckle, boxy brown satchel at his right hip on the left of the picture, one thick brown book on a dark chain at his left hip. The ragged patchwork cape of leopard hide, red, blue and black cloth hangs only from his left shoulder, on the right of the picture, and stirs in the wind; his other shoulder is bare white coat. On the left of the picture at his heel, half still in the black shadow of the cave, the small knee-high black dog from <ref_image_2> (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail). Bleached dust and glare around the edges. Each of them appears only once. Same clothes, colours and ink line as in the reference pictures. Serious mood. No text, no lettering, no speech balloons, no border."
+ }
+]

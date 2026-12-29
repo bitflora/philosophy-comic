@@ -14,6 +14,14 @@ The author asked for the faults in A to be fixed. By then the Seeker's design wa
 - **Still wrong:** the old man's eyes are very pale (asking for grey irises changed nothing, 0 of 2), and Pheme stands in the last panel where she should sit.
 - **Still open:** Pheme is Skia, as he asked for this test. His favourite in P2 has since moved to a grown-up version, Opus5.6-b-P2-R1.
 
+## The very first page, 29 Dec 2026
+The author asked for a page before page 1: "a series of panels of following the Seeker, close up from behind, exiting the cave. We should only see his silhouette as he walks out into the blinding light, until he finally emerges, hand shielding his eyes." It has four panels and no words. Small version: `P6-F1-waste-final-p0` in the same folder. Full size: `out/page-exit.jpg`, only on the author's PC.
+
+- **How:** `prep_exit.py` fills his outline from the final back view with black, and that is the only reference in the silhouette panels, so no costume colour can leak in. `exit.py` holds the prompts, `page_exit.py picks-exit.json` lays out the page and crushes the outline to solid black.
+- **The face in the reference beats the words.** The last panel smirked in 7 of 7 with `shade.png`, whatever the text said, so it now gets the grim face from panel 1.2 (3 of 3 without a smirk).
+- **Say where the staff is and which hand holds it.** Otherwise it stood by itself (4 of 4). With the arm described, 3 of 3 held it. It changes to his left hand here, because the right one shades his eyes.
+- **Pheme appears only in the last panel.** In the close-ups from behind she is below the frame.
+
 ## The models
 | Model | Median time (1 / 2 / 3 / 4 / 5 references) | Holds the designs | Weak at |
 |---|---|---|---|
@@ -43,3 +51,5 @@ How Diogenes looks, the thin ring in the sky (it's in Opus5.6's bible), and the 
 ## Running it
 ComfyUI must be running (see Opus5.6's `local-models/README.md`). Pictures aren't in git.
 `prep_refs.py` cuts the author's two pictures. `draw.py kit.py out/kit` draws the rest of the kit (`side.py` the profile), and the best ones are copied into `refs/`. `build.py METHOD MODEL PANELS SEEDS > jobs/x.json`, then `draw.py jobs/x.json OUTDIR`. `page.py out OUT.jpg picks-MODEL.json` letters the pages, and `compare.py` makes the comparison. The job files keep every prompt and seed that was used.
+
+For the first page: `prep_exit.py`, then `exit.py PANELS SEEDS > jobs/x.json`, `draw.py jobs/x.json out/exit`, and `page_exit.py picks-exit.json`. `jobs/exit.json`, `exit-r2.json` and `exit-r3.json` are its three rounds.

@@ -1,0 +1,21 @@
+[
+ {
+  "name": "0.4-exit",
+  "model": "flux3",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   21,
+   22,
+   23
+  ],
+  "refs": [
+   "shade-grim",
+   "seeker",
+   "pheme-stand"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Now we see him from the front, in full colour and hard white noon sunlight, for the first time. The young man from <ref_image_1>, whose face, hair and raised hand are those in <ref_image_0>, has just stepped out of a huge black cave mouth in a dark red cliff. Low view from in front, he is seen from the knees up, large, in the middle of the picture, the pitch-black cave opening directly behind him. He shades his eyes: his right hand is raised to his brow like the peak of a cap, palm down, fingers straight and together, and throws a hard dark band of shadow across both eyes and the bridge of his nose, while the sun burns white on his cheek, chin and shoulders. Blinded after the long dark, he squints painfully, eyes screwed almost shut, brows drawn together, chin lowered. His left arm is stretched out to the side, away from his body, and his left fist is closed tightly around the middle of his tall plain knotty wooden staff, which he plants upright on the ground on the right of the picture. Nothing hangs from the staff. There is only this one staff, and nothing stands on the left of the picture. Mouth closed, corners turned down, jaw set, no smile at all. Grim and proud. Black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white pleated coat with gold trim, black chest panel edged in gold with two columns of gold buttons, white belt with a silver buckle, boxy brown satchel at his right hip on the left of the picture, one thick brown book on a dark chain at his left hip. The ragged patchwork cape of leopard hide, red, blue and black cloth hangs only from his left shoulder, on the right of the picture, and stirs in the wind; his other shoulder is bare white coat. On the left of the picture at his heel, half still in the black shadow of the cave, the small knee-high black dog from <ref_image_2> (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail). The light is so strong that the ground and the rock at the edges of the picture bleach out to white paper. Each of them appears only once. Same clothes, colours and ink line as in the reference pictures. Serious mood. No text, no lettering, no speech balloons, no border."
+ }
+]

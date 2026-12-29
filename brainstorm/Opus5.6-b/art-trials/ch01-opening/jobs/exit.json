@@ -1,0 +1,77 @@
+[
+ {
+  "name": "0.1-exit",
+  "model": "flux3",
+  "size": [
+   1536,
+   576
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "sil-bust"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. The camera is inside a rough natural cave tunnel, following close behind a man. Wide low picture, almost all of it deep black. In the middle, very close to us, the head and shoulders of the solid black silhouette of <ref_image_0>, seen from directly behind: tousled curly hair, a torn ragged cape hanging from his left shoulder on the left of the picture, a tall knotty hooked staff upright in his right hand on the right of the picture, nothing hanging from it. Far ahead, beyond his head, the end of the tunnel is one small ragged spot of blinding white light, partly hidden behind his curls. Its weak light only just catches the edges of the wet dark red-brown rock walls in thin hatched lines. He is completely black, a flat ink shape without any colour, pattern or detail inside it; only a hair-thin rim of white light runs along his outline. He walks away from us and never turns his head. Nobody else is there. Serious mood. No text, no lettering, no speech balloons, no border."
+ },
+ {
+  "name": "0.2-exit",
+  "model": "flux3",
+  "size": [
+   1024,
+   1056
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "sil-bust"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. The camera is inside a rough natural cave tunnel, following close behind a man. In the middle, close to us, cut off at the waist, the solid black silhouette of <ref_image_0>, seen from directly behind: tousled curly hair, a torn ragged cape hanging from his left shoulder on the left of the picture, a tall knotty hooked staff upright in his right hand on the right of the picture, nothing hanging from it. The ragged cave mouth ahead is now much nearer, a big glaring white opening behind his head and shoulders, about half as wide as the picture. Hard white rays fan out past him through drifting dust. The dark red rock walls frame the opening on all sides, black near us, lit in scratchy red-brown hatching near the light. He is completely black, a flat ink shape without any colour, pattern or detail inside it; only a hair-thin rim of white light runs along his outline. He walks away from us and never turns his head. Nobody else is there. Serious mood. No text, no lettering, no speech balloons, no border."
+ },
+ {
+  "name": "0.3-exit",
+  "model": "flux3",
+  "size": [
+   1024,
+   1056
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "sil-back"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. The camera is inside a rough natural cave tunnel, following close behind a man. He is stepping through the cave mouth in mid-stride. Close to us, from the knees up and filling the height of the picture, the solid black silhouette of <ref_image_0>, seen from directly behind: tousled curly hair, a torn ragged cape hanging from his left shoulder on the left of the picture, a tall knotty hooked staff upright in his right hand on the right of the picture, nothing hanging from it. The light is now overwhelming: pure white paper fills almost the whole picture around him, with no landscape to be seen in it, and it eats into the edges of his outline, so that his hair, cape and arm grow thin and frayed at the rim. Only at the far left and right edges a last strip of black jagged cave rock. He is completely black, a flat ink shape without any colour, pattern or detail inside it; only a hair-thin rim of white light runs along his outline. He walks away from us and never turns his head. Nobody else is there. Serious mood. No text, no lettering, no speech balloons, no border."
+ },
+ {
+  "name": "0.4-exit",
+  "model": "flux3",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "refs": [
+   "shade",
+   "seeker",
+   "place-cave",
+   "pheme-stand"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Now we see him from the front, in full colour and hard white noon sunlight, for the first time. The young man from <ref_image_1>, whose face, hair and raised hand are those in <ref_image_0>, has just stepped out of a huge black cave mouth in a dark red cliff, the red rock of <ref_image_2>. Low view from in front, he is seen from the knees up, large, in the middle of the picture, the pitch-black cave opening directly behind him. He shades his eyes: his right hand is raised to his brow like the peak of a cap, palm down, fingers straight and together, and throws a hard band of shadow across both narrowed eyes. His left hand grips his tall plain knotty wooden staff, from which nothing hangs. He looks past us at something far away. Mouth closed, a straight hard line, no smile. Grim, proud, hungry. Black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white pleated coat with gold trim, black chest panel edged in gold with two columns of gold buttons, white belt with a silver buckle, boxy brown satchel at his right hip on the left of the picture, one thick brown book on a dark chain at his left hip. The ragged patchwork cape of leopard hide, red, blue and black cloth hangs only from his left shoulder, on the right of the picture, and stirs in the wind; his other shoulder is bare white coat. At his heel, half still in the black shadow of the cave, the small knee-high black dog from <ref_image_3> (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail). Bleached dust and glare around the edges. Each of them appears only once. Same clothes, colours and ink line as in the reference pictures. Serious mood. No text, no lettering, no speech balloons, no border."
+ }
+]

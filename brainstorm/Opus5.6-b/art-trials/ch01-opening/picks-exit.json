@@ -1,0 +1,6 @@
+{
+ "0.1": "out/exit/0.1-exit_flux3_s13.png", "0.1 levels": [36, 235, 1.35], "0.1 tint": [1.0, 0.68, 0.62], "0.1 crop": [0.06, 0.0, 0.94, 0.93],
+ "0.2": "out/exit/0.2-exit_flux3_s3.png", "0.2 levels": [28, 245, 1.05],
+ "0.3": "out/exit/0.3-exit_flux3_s11.png", "0.3 levels": [55, 240, 1.0],
+ "0.4": "out/exit/0.4-exit_flux3_s21.png", "0.4 focus": [0.5, 0.0]
+}

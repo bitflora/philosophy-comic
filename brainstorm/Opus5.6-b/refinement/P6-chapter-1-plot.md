@@ -72,6 +72,8 @@ Your opening, with one man added.
 
 **Fixed on 29 Dec 2026,** in FLUX 3 Klein (D42), with the final Seeker (D45): page [1](images/P6-F1-waste-final-p1.jpg), [2](images/P6-F1-waste-final-p2.jpg) and [3](images/P6-F1-waste-final-p3.jpg).
 
+**A new first page, 29 Dec 2026,** at the author's request: [page 0](images/P6-F1-waste-final-p0.jpg). We follow him close behind through the cave, only a silhouette, until he comes out with a hand over his eyes. No words. Drawn in FLUX 3 Klein; the prompts are in [exit.py](../art-trials/ch01-opening/exit.py).
+
 ### 2. The gate
 **Yours, as you wrote it, down to** "Come closer and get to know me better, friend." *Pheme growls at the guard, and her tail begins to sprout.* One small addition:
 
