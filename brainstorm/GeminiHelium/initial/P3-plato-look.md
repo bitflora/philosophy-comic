@@ -10,10 +10,11 @@
 
 **Look:** A colossal, broad-shouldered, floating marble-and-gold philosopher-titan with a serene bearded classical face, framed by five orbiting translucent Platonic solids and draped in a geometric white-and-lapis toga whose lower hem dissolves into glowing wireframe lines.
 
-*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
+![The Polyhedral Archon](images/P3-1.jpg)
 
-- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
-- **Prompt:** Full-figure character design of a reincarnated alien-planet philosopher-ruler based on Plato ("The Polyhedral Archon"). Colossal, broad-shouldered, floating marble-and-gold philosopher-titan hovering slightly above the ground. Serene, bearded classical Greek stone-and-flesh face, serious intimidating calm expression. Five glowing translucent geometric Platonic solids (tetrahedron, cube, octahedron, dodecahedron, icosahedron) orbit slowly behind his shoulders and head like a sacred crown. Draped in a sharp geometric pleated white-and-lapis-blue toga whose lower hem dissolves cleanly into glowing pale-gold wireframe lines and geometric shards above the floor. Monumental, austere, mythic sci-fi manga ruler. Crisp seinen manga / graphic novel ink and muted watercolor/cel-shaded coloring on a clean pale-parchment dusty alien-horizon backdrop. No text, labels, speech bubbles, or watermark.
+- **Model:** FLUX 3 Klein, on the author's PC. Gemini's image quota had run out, so Claude Opus 5.6 made the picture on 28 Dec 2026, at the author's request. 832x1216, seed 3, shrunk to 339x496. `<ref_image_0>` was a picture of the five solids, computed exactly. The model still bent their shapes, so the exact solids were drawn over its own afterwards with a script.
+- **Prompt used:** Full-figure character design, the whole body from head to hem in frame with white space all round. A reincarnated alien-planet philosopher-ruler based on Plato, "The Polyhedral Archon". A colossal, very broad-shouldered, floating marble-and-gold philosopher-titan hovering in the air. Serene, bearded classical Greek face, part white stone and part living flesh, veined with gold, with a serious, intimidating, calm expression. Five glowing translucent golden glass geometric solids orbit in a wide arc behind his shoulders and head like a sacred crown, each one separate, unobstructed and different: <ref_image_0> shows exactly these five solids, a tetrahedron, a cube, an octahedron, a dodecahedron with pentagon faces and an icosahedron with triangle faces. Keep each solid's shape and edges exactly as in <ref_image_0>, one of each, five in all. He is draped in a sharp, geometrically pleated white and lapis-blue toga. He has no visible legs or feet: the lower hem of the toga dissolves cleanly into glowing pale-gold wireframe lines and geometric shards that fade out in the empty air below him. Monumental, austere, mythic sci-fi manga ruler. Crisp seinen manga / graphic novel ink and muted watercolor, cel-shaded coloring. Isolated on a plain pure white background: no scenery, no floor, no horizon, no border. No text, labels, speech bubbles, or watermark.
+- **Gemini's original prompt** (changed for the white background of D43, and for clearer wording): Full-figure character design of a reincarnated alien-planet philosopher-ruler based on Plato ("The Polyhedral Archon"). Colossal, broad-shouldered, floating marble-and-gold philosopher-titan hovering slightly above the ground. Serene, bearded classical Greek stone-and-flesh face, serious intimidating calm expression. Five glowing translucent geometric Platonic solids (tetrahedron, cube, octahedron, dodecahedron, icosahedron) orbit slowly behind his shoulders and head like a sacred crown. Draped in a sharp geometric pleated white-and-lapis-blue toga whose lower hem dissolves cleanly into glowing pale-gold wireframe lines and geometric shards above the floor. Monumental, austere, mythic sci-fi manga ruler. Crisp seinen manga / graphic novel ink and muted watercolor/cel-shaded coloring on a clean pale-parchment dusty alien-horizon backdrop. No text, labels, speech bubbles, or watermark.
 
 **Why it fits his life and ideas:** The broad shoulders nod to the ancient account that "Plato" was a nickname for his physical breadth (disputed, †). The five orbiting solids come straight from the *Timaeus* (†), where he constructs the cosmos and elements from regular polyhedra. His dissolving wireframe hem literalizes his core claim that flesh and stone are only leaky, imperfect copies of eternal Forms.
 
@@ -25,10 +26,11 @@
 
 **Look:** A towering, bare-chested, marble-skinned giant with wrestler's broad shoulders and thick dark-silver braids, wearing a heavy bronze-and-alabaster blindfold, leather boxing thongs on his forearms, layered slate pteruges, and a massive radial golden solar halo bolted behind his neck.
 
-*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
+![The Sun-Crowned Wrestler](images/P3-2.jpg)
 
-- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
-- **Prompt:** Full-figure character design of a reincarnated alien-planet philosopher-ruler based on Plato ("The Sun-Crowned Wrestler"). Towering, austere, powerfully muscled bare-chested marble-skinned giant with wrestler's broad shoulders and thick dark-silver braided hair and beard. A heavy sculpted bronze-and-alabaster blindfold is clamped across his eyes. Bolted behind his neck and shoulders rises a massive radial golden solar halo like an eclipse ring. His massive forearms and hands are wrapped in ancient leather boxing thongs. Lower body clad in layered slate-stone pteruges skirt plates, deep crimson waist sash, and heavy bronze greaves. Serious, imposing, mythic manga boss character. Crisp seinen manga / graphic novel ink and muted watercolor/cel-shaded coloring on a clean pale-parchment dusty alien-horizon backdrop. No text, labels, speech bubbles, or watermark.
+- **Model:** FLUX 3 Klein, on the author's PC. Gemini's image quota had run out, so Claude Opus 5.6 made the picture on 28 Dec 2026, at the author's request. 832x1216, seed 2, from words alone, shrunk to 339x496.
+- **Prompt used:** Full-figure character design, the whole body from the top of the halo to the feet in frame with white space all round. A reincarnated alien-planet philosopher-ruler based on Plato, "The Sun-Crowned Wrestler". A towering, austere, powerfully muscled, bare-chested giant with white marble skin, a wrestler's very broad shoulders, and thick dark-silver braided hair and braided beard. A heavy sculpted blindfold, one solid band of bronze and alabaster, is clamped across his eyes and hides them completely. Bolted behind his neck and shoulders rises a massive radial golden solar halo like an eclipse ring. His massive forearms and hands are wrapped in ancient leather boxing thongs. Lower body clad in a skirt of layered slate-stone pteruges plates, a deep crimson waist sash, and heavy bronze greaves over sandalled feet. He stands squarely, fists lowered. Serious, imposing, mythic manga boss character. Crisp seinen manga / graphic novel ink and muted watercolor, cel-shaded coloring. Isolated on a plain pure white background: no scenery, no floor, no horizon, no border. No text, labels, speech bubbles, or watermark.
+- **Gemini's original prompt** (changed for the white background of D43, and for clearer wording): Full-figure character design of a reincarnated alien-planet philosopher-ruler based on Plato ("The Sun-Crowned Wrestler"). Towering, austere, powerfully muscled bare-chested marble-skinned giant with wrestler's broad shoulders and thick dark-silver braided hair and beard. A heavy sculpted bronze-and-alabaster blindfold is clamped across his eyes. Bolted behind his neck and shoulders rises a massive radial golden solar halo like an eclipse ring. His massive forearms and hands are wrapped in ancient leather boxing thongs. Lower body clad in layered slate-stone pteruges skirt plates, deep crimson waist sash, and heavy bronze greaves. Serious, imposing, mythic manga boss character. Crisp seinen manga / graphic novel ink and muted watercolor/cel-shaded coloring on a clean pale-parchment dusty alien-horizon backdrop. No text, labels, speech bubbles, or watermark.
 
 **Why it fits his life and ideas:** Honors the ancient tradition that Plato wrestled at the Isthmian games in his youth (disputed in detail, †), paired with the *Republic*'s Sun analogy and Allegory of the Cave (†). He wears a blindfold so he is never tricked by the world of shifting shadows — fixing his entire gaze inward toward the blazing Form of the Good behind his skull.
 
@@ -36,40 +38,6 @@
 
 ---
 
-## Part B: different from what's already here
+## Part B
 
-**Read for Part B (after Part A was committed):** `Instinct/initial/P3-plato-look.md`, `MuseSpark1.3/initial/P3-plato-look.md`, `Opus5.6/initial/P3-plato-look.md`, and `Opus5.6-b/initial/P3-plato-look.md`.
-
-*(Image note: image generation returned `HTTP 429 RESOURCE_EXHAUSTED` during Part A — quota resets in ~7 days — so Part B provides complete prompts ready to render.)*
-
-### GeminiHelium-P3-3: The Glass Academy
-
-**Look:** A towering, austere living cathedral-automaton built from ribbed white marble, pale gold struts, and curved stained-glass vaults enclosing a miniature sunlit olive grove suspended inside his hollow ribcage, topped by a single serene classical stone face recessed inside the bell-tower arch.
-
-*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
-
-- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
-- **Prompt:** Full-figure character design of a reincarnated alien-planet philosopher-ruler based on Plato ("The Glass Academy"). A colossal, dignified living cathedral-automaton constructed of ribbed white marble columns, slender pale-gold flying buttresses, and curved clear crystal glass vaults. Inside his hollow arched chest chamber hovers a quiet miniature sunlit olive grove floating in midair. Recessed high inside the slender marble bell-tower head sits one serene, bearded classical Greek stone face with calm unblinking eyes. No cape, no wrestling gear, no chariot, no insects. Monumental, surreal sci-fi seinen manga ink and muted watercolor/cel shading on a pale parchment backdrop. No text, labels, speech bubbles, or watermark.
-
-**Why it fits his life and ideas:** Plato literally founded the Academy beside a sacred olive grove (documented, †). Here the philosopher *became* the building — an immaculate glass sanctuary trying to keep a quiet, timeless garden untouched by decay outside. His personal failure in Syracuse (documented, †) reads plainly: a rigid glass monument cracks the moment real weather or politics slams into it.
-
-**How it changes in a fight:** He never throws punches or swings weapons. He expands his flying buttresses and glass ribs outward across the plaza, trapping opponents inside a sealed geometric greenhouse where heat, noise, rot, and rage drop to near zero — until someone shatters one pane from inside and the whole vacuum rushes in.
-
-**Differs from:** all wrestlers (`Opus5.6-P3-2`, `Opus5.6-P3-7`, `Opus5.6-b-P3-1`, `Instinct-P3-2`, `MuseSpark1.3-P3-2`, `GeminiHelium-P3-2`), charioteers (`Instinct-P3-1`, `MuseSpark1.3-P3-3`), shadow-puppeteers (`Opus5.6-P3-5`, `MuseSpark1.3-P3-1`), bee-emperor (`Opus5.6-b-P3-5`), swan-angel (`Opus5.6-b-P3-2`), burnt-pages mask-wearer (`Opus5.6-b-P3-4`), three-creatures hollow man (`Opus5.6-b-P3-3`), and floating titan (`GeminiHelium-P3-1`).
-
----
-
-### GeminiHelium-P3-4: The Two-Faced Coin Sovereign
-
-**Look:** A sleek, towering sovereign standing on a spinning obsidian astrolabe disc in a tailored white-and-gold double-breasted court mantle, whose head divides cleanly down the center: left half crisp unblinking white marble, right half warm translucent amber streaked with tiny hairline cracks.
-
-*(Image not generated yet: image generation quota exhausted — HTTP 429 RESOURCE_EXHAUSTED. Prompt below.)*
-
-- **Model:** Nano Banana (`image-generator` subagent, quota exhausted)
-- **Prompt:** Full-figure character design of a reincarnated alien-planet philosopher-ruler based on Plato ("The Two-Faced Coin Sovereign"). Tall, regal, austere philosopher-king standing poised on a spinning flat obsidian-and-brass astrolabe disc hovering above the ground. Tailored high-collared alabaster-and-deep-navy court mantle lined with crisp geometric gold trim. His bearded classical face is cleanly split vertically right down the bridge of the nose: left side smooth, cold, unblinking polished white marble; right side warm translucent golden-amber crystal veined with fine old hairline cracks and a subtle sorrowful eye. One gloved hand holds a gleaming blank bronze coin edge-on. Crisp seinen manga ink linework and muted alabaster/navy/amber/gold washes on a pale parchment backdrop. No text, labels, speech bubbles, or watermark.
-
-**Why it fits his life and ideas:** Dramatizes the real tension between Plato's early Socratic dialogues (warm, questioning, human) and his later *Laws* / *Republic* rigidity (cold, mathematical, unbending) (documented textual shift, †). The hairline cracks on the amber side carry the weight of Socrates' death and the Syracuse failures without a single word of lecture.
-
-**How it changes in a fight:** He snaps the blank bronze coin upward. **Marble side** enforces austere *Republic* silence — weapons lose ornament, speed, and flair, reducing every fighter to pure bare geometry. **Amber side** unleashes the *Laws* — iron floor-grids erupt beneath every foot, freezing anyone who steps off their assigned square.
-
-**Differs from:** every giant beast, wrestling titan, angel, insect, or burning-scroll silhouette across `Opus5.6`, `Opus5.6-b`, `Instinct`, `MuseSpark1.3`, and our Part A (`GeminiHelium-P3-1`, `P3-2`). He is sleek, poised, regal, and visually divided rather than monolithic.
+The two Part B ideas, `GeminiHelium-P3-3` (The Glass Academy) and `GeminiHelium-P3-4` (The Two-Faced Coin Sovereign), were deleted on 28 Dec 2026 at the author's request, after he downvoted both. They are in the git history. Don't reuse their numbers.

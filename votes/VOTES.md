@@ -68,10 +68,10 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 11 of 29: Instinct-P1-R1, MuseSpark1.3-P1-R1, MuseSpark1.3-P1-R2, Opus5.6-b-P1-R1, GeminiHelium-P1-1, GeminiHelium-P1-2, GeminiHelium-P1-3, GeminiHelium-P1-4, GeminiHelium-P1-5, GeminiHelium-P1-6, Opus5.6-b-P1-5
 
 ## P2: What does his dog look like, and what is her name?
-**Stage:** review
+**Stage:** refinement
 
 ### On the whole point
-> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, something elegant like Instinct's Mneme or Muse's Skia is the way to go.
+> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star. Render her in her normal form
 
 > "Next up: His dog companion. Of course it will have a bobbed tail, but otherwise go nuts making it a more fantastical creature. Maybe it even transforms." *(in Instinct's file)*
 
@@ -87,6 +87,8 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 ### Upvoted
 - **[Opus5.6-b-P2-R1](../brainstorm/Opus5.6-b/review/P2-dog.md)**: Pheme, with two sides to her tail
+  > Favorite of the refinement phase
+
 - **[Gemini-P2-5](../brainstorm/Gemini/initial/P2-dog.md)**: Elenchus
   > elegant, but drop the rings
 
@@ -120,8 +122,6 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
   > Horse concept is good, your second one does it better
 
 ### Downvoted
-- **[GeminiHelium-P3-3](../brainstorm/GeminiHelium/initial/P3-plato-look.md)**: The Glass Academy
-- **[GeminiHelium-P3-4](../brainstorm/GeminiHelium/initial/P3-plato-look.md)**: The Two-Faced Coin Sovereign
 - **[MuseSpark1.3-P3-1](../brainstorm/MuseSpark1.3/initial/P3-plato-look.md)**: The shadow-puppeteer
   > I've decided against the shadow aspect
 
@@ -140,12 +140,14 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[Opus5.6-b-P3-1](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The wrestler who never touches you
   > This is a great fight concept, but probably won't fit into this chapter.
 
-**Nothing said yet** on 7 of 21: MuseSpark1.3-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, Instinct-P3-2, MuseSpark1.3-P3-2, MuseSpark1.3-P3-3, Opus5.6-b-P3-2
+**Nothing said yet** on 7 of 19: MuseSpark1.3-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, Instinct-P3-2, MuseSpark1.3-P3-2, MuseSpark1.3-P3-3, Opus5.6-b-P3-2
 
 ## P7: What does Plato look like in his luchador form?
 **Stage:** review
 
 ### On the whole point
+> Base his look on Plato's Republic 588c statement about man as a "many-headed beast, a lion and a man, joined together"
+
 > "render me Luchador Plato" *(in MuseSpark1.3's file)*
 
 > "Add Luchador Plato to the review PR as P3-R2" *(in MuseSpark1.3's file)*
@@ -213,3 +215,6 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 > "I think we need to have more time letting the setting breathe, so we can show some of the implications instead of telling about them. For example, I like the image of the woman searching for her baby, but it would better if more subtle." (the same day, on the same version) *(in Opus5.6's file)*
 
 **Nothing said yet** on 24 of 24: Opus5.6-b-P6-F1, GeminiHelium-P6-R1, Instinct-P6-R1, MuseSpark1.3-P6-R1, Opus5.6-b-P6-R1, GeminiHelium-P6-1, GeminiHelium-P6-2, GeminiHelium-P6-3, GeminiHelium-P6-4, Instinct-P6-1, Instinct-P6-2, MuseSpark1.3-P6-1, MuseSpark1.3-P6-2, MuseSpark1.3-P6-3, Opus5.6-P6-1, Opus5.6-P6-2, Opus5.6-P6-3, Opus5.6-P6-4, Opus5.6-P6-5, Opus5.6-b-P6-1, Opus5.6-b-P6-2, Opus5.6-b-P6-3, Opus5.6-b-P6-4, Opus5.6-b-P6-5
+
+## Votes on ideas that are gone
+Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4
