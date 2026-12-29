@@ -73,7 +73,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Stage:** decided (D48)
 
 ### On the whole point
-> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the docked tail clearly visible. Instinct's P2 have the best versions. Rounded docked tail, all black. Her fur coat should be starry. Two differently colored eyes.
+> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. She is elegant, with the docked tail clearly visible. Instinct's P2 have the best versions. Rounded docked tail, all black. Her fur coat should be starry. Two differently colored eyes.
 
 > "Next up: His dog companion. Of course it will have a bobbed tail, but otherwise go nuts making it a more fantastical creature. Maybe it even transforms." *(in Instinct's file)*
 
