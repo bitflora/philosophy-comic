@@ -6,7 +6,7 @@ Comments are his exact words. **No vote only means that he hasn't said.** It isn
 If you're doing part A of Initial Brainstorming, stop here: this page gives away the others' ideas.
 
 ## P1: What does The Seeker look like?
-**Stage:** review
+**Stage:** decided (D45)
 
 ### On the whole point
 > "The Seeker is too young and generic anime." *(in Instinct's file)*
@@ -32,6 +32,8 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 > "Further character work on the seeker. Take the man from the first picture and give him the fancy coat from the second." *(in MuseSpark1.3's file)*
 
 > "Add this to the review PR as P1-R2" *(in MuseSpark1.3's file)*
+
+> "I have chosen this as the final character design. Make images of him from multiple angles and in multiple positions for us to use as references. Then submit them in a PR. Keep the background plain white." *(in MuseSpark1.3's file)*
 
 ### Upvoted
 - **[MuseSpark1.3-P1-2](../brainstorm/MuseSpark1.3/initial/P1-seeker-look.md)**: The same man, chastened
