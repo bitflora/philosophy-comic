@@ -70,10 +70,10 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 11 of 29: Instinct-P1-R1, MuseSpark1.3-P1-R1, MuseSpark1.3-P1-R2, Opus5.6-b-P1-R1, GeminiHelium-P1-1, GeminiHelium-P1-2, GeminiHelium-P1-3, GeminiHelium-P1-4, GeminiHelium-P1-5, GeminiHelium-P1-6, Opus5.6-b-P1-5
 
 ## P2: What does his dog look like, and what is her name?
-**Stage:** refinement
+**Stage:** decided (D48)
 
 ### On the whole point
-> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star-flecked body. Render her in her normal form only.
+> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the docked tail clearly visible. Instinct's P2 have the best versions. Rounded docked tail, all black. Her fur coat should be starry. Two differently colored eyes.
 
 > "Next up: His dog companion. Of course it will have a bobbed tail, but otherwise go nuts making it a more fantastical creature. Maybe it even transforms." *(in Instinct's file)*
 
@@ -87,7 +87,19 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 > "Intriguing ideas, give me a few more" *(in MuseSpark1.3's file)*
 
+> "Of course it will have a bobbed tail" *(in MuseSpark1.3's file)*
+
+> "Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, something elegant like Instinct's Mneme or Muse's Skia is the way to go." *(in MuseSpark1.3's file)*
+
+> "Open a pr with some final submissions for the dog's appearance" *(in MuseSpark1.3's file)*
+
 ### Upvoted
+- **[Instinct-P2-F1](../brainstorm/Instinct/refinement/P2-dog.md)**: Pheme, side on
+  > This has the best coat, but the tail is not obviously docked
+
+- **[Instinct-P2-F2](../brainstorm/Instinct/refinement/P2-dog.md)**: Pheme, grown-up Skia
+  > Use the tail from this one
+
 - **[Opus5.6-b-P2-R1](../brainstorm/Opus5.6-b/review/P2-dog.md)**: Pheme, with two sides to her tail
   > Favorite of the review phase. The bob tail needs to be more visible.
 
@@ -111,7 +123,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[GeminiHelium-P2-1](../brainstorm/GeminiHelium/initial/P2-dog.md)**: Ananke
 - **[Opus5.6-b-P2-2](../brainstorm/Opus5.6-b/initial/P2-dog.md)**: Mina, who cost him everything he had left
 
-**Nothing said yet** on 15 of 26: Instinct-P2-R1, MuseSpark1.3-P2-R1, Gemini-P2-6, GeminiHelium-P2-2, GeminiHelium-P2-3, GeminiHelium-P2-4, MuseSpark1.3-P2-1, MuseSpark1.3-P2-2, MuseSpark1.3-P2-4, MuseSpark1.3-P2-5, MuseSpark1.3-P2-6, Opus5.6-b-P2-1, Opus5.6-b-P2-3, Opus5.6-b-P2-4, Opus5.6-b-P2-5
+**Nothing said yet** on 19 of 32: Instinct-P2-F3, MuseSpark1.3-P2-F1, MuseSpark1.3-P2-F2, MuseSpark1.3-P2-F3, Instinct-P2-R1, MuseSpark1.3-P2-R1, Gemini-P2-6, GeminiHelium-P2-2, GeminiHelium-P2-3, GeminiHelium-P2-4, MuseSpark1.3-P2-1, MuseSpark1.3-P2-2, MuseSpark1.3-P2-4, MuseSpark1.3-P2-5, MuseSpark1.3-P2-6, Opus5.6-b-P2-1, Opus5.6-b-P2-3, Opus5.6-b-P2-4, Opus5.6-b-P2-5
 
 ## P3: What does Plato look like normally?
 **Stage:** refinement
@@ -230,20 +242,24 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 > "I think we need to have more time letting the setting breathe, so we can show some of the implications instead of telling about them. For example, I like the image of the woman searching for her baby, but it would better if more subtle." (the same day, on the same version) *(in Opus5.6's file)*
 
-**Nothing said yet** on 24 of 24: Opus5.6-b-P6-F1, GeminiHelium-P6-R1, Instinct-P6-R1, MuseSpark1.3-P6-R1, Opus5.6-b-P6-R1, GeminiHelium-P6-1, GeminiHelium-P6-2, GeminiHelium-P6-3, GeminiHelium-P6-4, Instinct-P6-1, Instinct-P6-2, MuseSpark1.3-P6-1, MuseSpark1.3-P6-2, MuseSpark1.3-P6-3, Opus5.6-P6-1, Opus5.6-P6-2, Opus5.6-P6-3, Opus5.6-P6-4, Opus5.6-P6-5, Opus5.6-b-P6-1, Opus5.6-b-P6-2, Opus5.6-b-P6-3, Opus5.6-b-P6-4, Opus5.6-b-P6-5
+**Nothing said yet** on 29 of 29: Opus5.6-b-P6-F1, GeminiHelium-P6-R1, Instinct-P6-R1, MuseSpark1.3-P6-R1, Opus5.6-b-P6-R1, GPT-6.3-Astra-P6-1, GPT-6.3-Astra-P6-2, GPT-6.3-Astra-P6-3, GPT-6.3-Astra-P6-4, GPT-6.3-Astra-P6-5, GeminiHelium-P6-1, GeminiHelium-P6-2, GeminiHelium-P6-3, GeminiHelium-P6-4, Instinct-P6-1, Instinct-P6-2, MuseSpark1.3-P6-1, MuseSpark1.3-P6-2, MuseSpark1.3-P6-3, Opus5.6-P6-1, Opus5.6-P6-2, Opus5.6-P6-3, Opus5.6-P6-4, Opus5.6-P6-5, Opus5.6-b-P6-1, Opus5.6-b-P6-2, Opus5.6-b-P6-3, Opus5.6-b-P6-4, Opus5.6-b-P6-5
 
 ## P8: 20 important Western philosophers
 **Stage:** initial
 
 ### Upvoted
+- **[Opus5.6-c-P8-4](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Seneca (c. 4 BC–AD 65)
 - **[Opus5.6-c-P8-5](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Augustine (354–430)
 
-**Nothing said yet** on 19 of 20: Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-4, Opus5.6-c-P8-6, Opus5.6-c-P8-7, Opus5.6-c-P8-8, Opus5.6-c-P8-9, Opus5.6-c-P8-10, Opus5.6-c-P8-11, Opus5.6-c-P8-12, Opus5.6-c-P8-13, Opus5.6-c-P8-14, Opus5.6-c-P8-15, Opus5.6-c-P8-16, Opus5.6-c-P8-17, Opus5.6-c-P8-18, Opus5.6-c-P8-19, Opus5.6-c-P8-20
+**Nothing said yet** on 58 of 60: GPT-6.3-Astra-P8-1, GPT-6.3-Astra-P8-2, GPT-6.3-Astra-P8-3, GPT-6.3-Astra-P8-4, GPT-6.3-Astra-P8-5, GPT-6.3-Astra-P8-6, GPT-6.3-Astra-P8-7, GPT-6.3-Astra-P8-8, GPT-6.3-Astra-P8-9, GPT-6.3-Astra-P8-10, GPT-6.3-Astra-P8-11, GPT-6.3-Astra-P8-12, GPT-6.3-Astra-P8-13, GPT-6.3-Astra-P8-14, GPT-6.3-Astra-P8-15, GPT-6.3-Astra-P8-16, GPT-6.3-Astra-P8-17, GPT-6.3-Astra-P8-18, GPT-6.3-Astra-P8-19, GPT-6.3-Astra-P8-20, MuseSpark1.3-P8-1, MuseSpark1.3-P8-2, MuseSpark1.3-P8-3, MuseSpark1.3-P8-4, MuseSpark1.3-P8-5, MuseSpark1.3-P8-6, MuseSpark1.3-P8-7, MuseSpark1.3-P8-8, MuseSpark1.3-P8-9, MuseSpark1.3-P8-10, MuseSpark1.3-P8-11, MuseSpark1.3-P8-12, MuseSpark1.3-P8-13, MuseSpark1.3-P8-14, MuseSpark1.3-P8-15, MuseSpark1.3-P8-16, MuseSpark1.3-P8-17, MuseSpark1.3-P8-18, MuseSpark1.3-P8-19, MuseSpark1.3-P8-20, Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-6, Opus5.6-c-P8-7, Opus5.6-c-P8-8, Opus5.6-c-P8-9, Opus5.6-c-P8-10, Opus5.6-c-P8-11, Opus5.6-c-P8-12, Opus5.6-c-P8-13, Opus5.6-c-P8-14, Opus5.6-c-P8-15, Opus5.6-c-P8-16, Opus5.6-c-P8-17, Opus5.6-c-P8-18, Opus5.6-c-P8-19, Opus5.6-c-P8-20
 
 ## P9: Important theologians
 **Stage:** initial
 
-**Nothing said yet** on 22 of 22: Opus5.6-c-P9-1, Opus5.6-c-P9-2, Opus5.6-c-P9-3, Opus5.6-c-P9-4, Opus5.6-c-P9-5, Opus5.6-c-P9-6, Opus5.6-c-P9-7, Opus5.6-c-P9-8, Opus5.6-c-P9-9, Opus5.6-c-P9-10, Opus5.6-c-P9-11, Opus5.6-c-P9-12, Opus5.6-c-P9-13, Opus5.6-c-P9-14, Opus5.6-c-P9-15, Opus5.6-c-P9-16, Opus5.6-c-P9-17, Opus5.6-c-P9-18, Opus5.6-c-P9-19, Opus5.6-c-P9-20, Opus5.6-c-P9-21, Opus5.6-c-P9-22
+### Downvoted
+- **[Opus5.6-c-P9-8](../brainstorm/Opus5.6-c/initial/P9-theologian-facts.md)**: Joachim of Fiore (c. 1135–1202)
+
+**Nothing said yet** on 61 of 62: GPT-6.3-Astra-P9-1, GPT-6.3-Astra-P9-2, GPT-6.3-Astra-P9-3, GPT-6.3-Astra-P9-4, GPT-6.3-Astra-P9-5, GPT-6.3-Astra-P9-6, GPT-6.3-Astra-P9-7, GPT-6.3-Astra-P9-8, GPT-6.3-Astra-P9-9, GPT-6.3-Astra-P9-10, GPT-6.3-Astra-P9-11, GPT-6.3-Astra-P9-12, GPT-6.3-Astra-P9-13, GPT-6.3-Astra-P9-14, GPT-6.3-Astra-P9-15, GPT-6.3-Astra-P9-16, GPT-6.3-Astra-P9-17, GPT-6.3-Astra-P9-18, GPT-6.3-Astra-P9-19, GPT-6.3-Astra-P9-20, Instinct-P9-1, Instinct-P9-2, Instinct-P9-3, Instinct-P9-4, Instinct-P9-5, Instinct-P9-6, Instinct-P9-7, Instinct-P9-8, Instinct-P9-9, Instinct-P9-10, Instinct-P9-11, Instinct-P9-12, Instinct-P9-13, Instinct-P9-14, Instinct-P9-15, Instinct-P9-16, Instinct-P9-17, Instinct-P9-18, Instinct-P9-19, Instinct-P9-20, Opus5.6-c-P9-1, Opus5.6-c-P9-2, Opus5.6-c-P9-3, Opus5.6-c-P9-4, Opus5.6-c-P9-5, Opus5.6-c-P9-6, Opus5.6-c-P9-7, Opus5.6-c-P9-9, Opus5.6-c-P9-10, Opus5.6-c-P9-11, Opus5.6-c-P9-12, Opus5.6-c-P9-13, Opus5.6-c-P9-14, Opus5.6-c-P9-15, Opus5.6-c-P9-16, Opus5.6-c-P9-17, Opus5.6-c-P9-18, Opus5.6-c-P9-19, Opus5.6-c-P9-20, Opus5.6-c-P9-21, Opus5.6-c-P9-22
 
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4

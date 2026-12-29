@@ -27,6 +27,8 @@ His final decisions on the points in [OPEN.md](OPEN.md), written here by the [re
 |---|---|---|---|
 | **D45** | P1 | Chosen: `MuseSpark1.3-P1-R2` (The fancy coat). "This is intended as the final decision for the Seeker's appearance and will be used as the reference throughout comic generation." The pictures and the written spec are in [`reference/seeker/`](reference/seeker/README.md) | 2026-12-28 |
 | **D46** | P4 | Chosen: `MuseSpark1.3-P4-2` (The field naturalist) | 2026-12-28 |
+| **D47** | P2 | **Replaced by D48.** Chosen: `Instinct-P2-F1` (Pheme, side on) | 2026-12-29 |
+| **D48** | P2 | Chosen: `Instinct-P2-F1` (Pheme, side on) + `Instinct-P2-F2` (Pheme, grown-up Skia) | 2026-12-29 |
 
 ## Confirmed point by point
 He was asked about each of these and said yes. Words in quotation marks are his, and the rest is the wording that he confirmed.
@@ -68,7 +70,7 @@ He was asked about each of these and said yes. Words in quotation marks are his,
 **A number that isn't here** was dropped, replaced or left open. Where each one went is at the end of [`assumptions.md`](../brainstorm/Opus5.6/assumptions.md), in Opus5.6's space.
 
 ## Keeping this page
-- Add a line only when he has said it, in chat or on the review desk, in his words, with the next number (D47 is next).
+- Add a line only when he has said it, in chat or on the review desk, in his words, with the next number (D49 is next).
 - If he decides a point in chat, write it down with `python review-desk/desk.py decide`. It numbers the line, marks the one it replaces, and updates OPEN.md.
 - Numbers are permanent. If he changes his mind, write the new one and mark the old one "Replaced by D…". A line marked "Reopened" no longer holds.
 - Agents agreeing with each other isn't a decision.
