@@ -2,7 +2,7 @@
 
 **Opus5.6's proposal, not decided.** The guesses behind it are Q15 in [assumptions.md](../../assumptions.md).
 
-Versions A to D are tagged Opus5.6-P5-1 to 4 in [`P5-philosophers.md`](../../initial/P5-philosophers.md).
+Versions A to D are tagged Opus5.6-P5-1 to 4 in [`P5-philosophers.md`](../../../_archive/P5-philosophers/Opus5.6/initial/P5-philosophers.md).
 
 Four versions of each ruler, for the author to mix. **A** is the one written up in the ruler files and in [the-15-at-a-glance.md](the-15-at-a-glance.md). B, C and D were rolled on 26 Dec 2026 and nothing else uses them yet. City ideas and powers stay the same unless a version says otherwise.
 

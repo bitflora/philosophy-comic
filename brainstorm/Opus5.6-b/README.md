@@ -9,7 +9,7 @@
 | P2 The dog | [P2-dog.md](initial/P2-dog.md) | [P2-dog.md](review/P2-dog.md) | |
 | P3 Plato | [P3-plato-look.md](initial/P3-plato-look.md) | [P3-plato-look.md](review/P3-plato-look.md) | |
 | P4 Aristotle | [P4-aristotle-look.md](initial/P4-aristotle-look.md) | [P4-aristotle-look.md](review/P4-aristotle-look.md) | |
-| P5 Philosophers | [P5-philosophers.md](initial/P5-philosophers.md) | [P5-philosophers.md](review/P5-philosophers.md) | |
+| P5 Philosophers | [P5-philosophers.md](../_archive/P5-philosophers/Opus5.6-b/initial/P5-philosophers.md) | [P5-philosophers.md](../_archive/P5-philosophers/Opus5.6-b/review/P5-philosophers.md) | |
 | P6 Chapter 1 | [P6-chapter-1-plot.md](initial/P6-chapter-1-plot.md) | [P6-chapter-1-plot.md](review/P6-chapter-1-plot.md) | [P6-chapter-1-plot.md](refinement/P6-chapter-1-plot.md) |
 
 ## My favourites

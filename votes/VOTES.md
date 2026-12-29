@@ -214,18 +214,6 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 **Nothing said yet** on 13 of 21: Instinct-P4-R1, Opus5.6-b-P4-R1, GeminiHelium-P4-1, GeminiHelium-P4-2, GeminiHelium-P4-3, GeminiHelium-P4-4, MuseSpark1.3-P4-1, MuseSpark1.3-P4-3, Opus5.6-P4-2, Opus5.6-P4-3, Opus5.6-P4-5, Opus5.6-P4-6, Opus5.6-b-P4-5
 
-## P5: What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15.
-**Stage:** review
-
-### On the whole point
-> "cyborgs, aliens, ninjas, bear-riders, dinosaurs" *(in Instinct's file)*
-
-> "cyborgs, aliens, ninjas, bear-riders, dinosaurs" (in Opus5.6's file, asking for the rulers to be more awesome) *(in MuseSpark1.3's file)*
-
-> "cyborgs, aliens, ninjas, bear-riders, dinosaurs" (26 Dec 2026, asking for the rulers to be more awesome. The first set below is the answer to it) *(in Opus5.6's file)*
-
-**Nothing said yet** on 17 of 17: Instinct-P5-R1, MuseSpark1.3-P5-R1, Opus5.6-b-P5-R1, GeminiHelium-P5-1, GeminiHelium-P5-2, GeminiHelium-P5-3, GeminiHelium-P5-4, MuseSpark1.3-P5-1, Opus5.6-P5-1, Opus5.6-P5-2, Opus5.6-P5-3, Opus5.6-P5-4, Opus5.6-b-P5-1, Opus5.6-b-P5-2, Opus5.6-b-P5-3, Opus5.6-b-P5-4, Opus5.6-b-P5-5
-
 ## P6: Sketch the plot of the first chapter.
 **Stage:** initial
 
@@ -243,6 +231,11 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 > "I think we need to have more time letting the setting breathe, so we can show some of the implications instead of telling about them. For example, I like the image of the woman searching for her baby, but it would better if more subtle." (the same day, on the same version) *(in Opus5.6's file)*
 
 **Nothing said yet** on 24 of 24: Opus5.6-b-P6-F1, GeminiHelium-P6-R1, Instinct-P6-R1, MuseSpark1.3-P6-R1, Opus5.6-b-P6-R1, GeminiHelium-P6-1, GeminiHelium-P6-2, GeminiHelium-P6-3, GeminiHelium-P6-4, Instinct-P6-1, Instinct-P6-2, MuseSpark1.3-P6-1, MuseSpark1.3-P6-2, MuseSpark1.3-P6-3, Opus5.6-P6-1, Opus5.6-P6-2, Opus5.6-P6-3, Opus5.6-P6-4, Opus5.6-P6-5, Opus5.6-b-P6-1, Opus5.6-b-P6-2, Opus5.6-b-P6-3, Opus5.6-b-P6-4, Opus5.6-b-P6-5
+
+## P8: 20 important Western philosophers
+**Stage:** initial
+
+**Nothing said yet** on 20 of 20: Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-4, Opus5.6-c-P8-5, Opus5.6-c-P8-6, Opus5.6-c-P8-7, Opus5.6-c-P8-8, Opus5.6-c-P8-9, Opus5.6-c-P8-10, Opus5.6-c-P8-11, Opus5.6-c-P8-12, Opus5.6-c-P8-13, Opus5.6-c-P8-14, Opus5.6-c-P8-15, Opus5.6-c-P8-16, Opus5.6-c-P8-17, Opus5.6-c-P8-18, Opus5.6-c-P8-19, Opus5.6-c-P8-20
 
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4

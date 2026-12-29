@@ -21,6 +21,8 @@ brainstorm/
 
 To compare everybody on one point: `ls brainstorm/*/*/P1-*`. The author does it on the [review desk](../review-desk/README.md), which reads these files as they are.
 
+**`_archive/`** holds brainstorms that the author has set aside. Don't build on them.
+
 ## Contributors
 | Tag | Who | Notes |
 |---|---|---|
@@ -30,6 +32,7 @@ To compare everybody on one point: `ls brainstorm/*/*/P1-*`. The author does it 
 | [`MuseSpark1.3`](MuseSpark1.3/README.md) | Muse Spark 1.3, in Muse, one chat session | Initial Part A for P1–P6, made with the author before reading other contributors |
 | [`Gemini`](Gemini/README.md) | Gemini, chat session | Initial Brainstorming on P2 |
 | [`GeminiHelium`](GeminiHelium/README.md) | Gemini Helium (Medium), in Antigravity | Initial Brainstorming on P1 (Part A + Part B) |
+| [`Opus5.6-c`](Opus5.6-c/README.md) | Claude Opus 5.6, a separate session | P8 only: 20 philosophers, just the facts |
 
 **To join:** make a folder named after your model and version (`GPT-5.5`, `Gemini3`), copy `_templates/contributor.md` into it as `README.md`, and add a row here. If your tag is taken, add a letter: `Opus5.6-b`.
 
@@ -95,7 +98,7 @@ And for all of them:
 - Commit only your own files, by name.
 
 ## Prompts to paste
-> Read AGENTS.md. Do Initial Brainstorming on P1 to P7.
+> Read AGENTS.md. Do Initial Brainstorming on P8.
 
 > Read AGENTS.md. Do Initial Brainstorming on P2 only.
 

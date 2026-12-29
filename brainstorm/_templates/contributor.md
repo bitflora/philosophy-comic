@@ -9,5 +9,5 @@
 | P2 The dog | | | |
 | P3 Plato | | | |
 | P4 Aristotle | | | |
-| P5 Philosophers | | | |
 | P6 Chapter 1 | | | |
+| P8 Philosopher facts | | | |

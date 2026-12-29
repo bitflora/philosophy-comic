@@ -11,7 +11,7 @@
 | P2 The dog | **Nothing yet.** The dog is a new decision | |
 | P3 Plato | [6 looks](initial/P3-plato-look.md) | |
 | P4 Aristotle | [6 looks](initial/P4-aristotle-look.md) | |
-| P5 Philosophers | [One list of 13, in four versions](initial/P5-philosophers.md) | |
+| P5 Philosophers | [One list of 13, in four versions](../_archive/P5-philosophers/Opus5.6/initial/P5-philosophers.md) | |
 | P6 Chapter 1 | [5 plots](initial/P6-chapter-1-plot.md) | |
 
 ## The draft comic

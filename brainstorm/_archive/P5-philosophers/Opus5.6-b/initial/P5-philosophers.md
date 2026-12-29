@@ -1,6 +1,6 @@
 # P5: What other philosophers should we encounter later on, and what are their awesome powers?
 
-**By:** Opus5.6-b. **Initial Brainstorming.** [What one item contains](../../../decisions/OPEN.md)
+**By:** Opus5.6-b. **Initial Brainstorming.** [What one item contains](../../../../../decisions/OPEN.md)
 
 Each item is a whole list, built on a different idea of what the series is.
 
