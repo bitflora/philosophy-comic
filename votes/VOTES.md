@@ -71,7 +71,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Stage:** refinement
 
 ### On the whole point
-> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star. Render her in her normal form
+> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star-flecked body. Render her in her normal form
 
 > "Next up: His dog companion. Of course it will have a bobbed tail, but otherwise go nuts making it a more fantastical creature. Maybe it even transforms." *(in Instinct's file)*
 
@@ -87,7 +87,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 ### Upvoted
 - **[Opus5.6-b-P2-R1](../brainstorm/Opus5.6-b/review/P2-dog.md)**: Pheme, with two sides to her tail
-  > Favorite of the refinement phase
+  > Favorite of the review phase
 
 - **[Gemini-P2-5](../brainstorm/Gemini/initial/P2-dog.md)**: Elenchus
   > elegant, but drop the rings
@@ -183,8 +183,17 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 - **[Opus5.6-b-P4-1](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: Four arms, four causes
 - **[Opus5.6-b-P4-3](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: The walking cabinet
+  > Interesting concept, it does help get across his collector aspect well.
 
-**Nothing said yet** on 17 of 21: Instinct-P4-R1, Opus5.6-b-P4-R1, GeminiHelium-P4-1, GeminiHelium-P4-2, GeminiHelium-P4-3, GeminiHelium-P4-4, MuseSpark1.3-P4-1, MuseSpark1.3-P4-3, Opus5.6-P4-1, Opus5.6-P4-2, Opus5.6-P4-3, Opus5.6-P4-4, Opus5.6-P4-5, Opus5.6-P4-6, Opus5.6-b-P4-2, Opus5.6-b-P4-4, Opus5.6-b-P4-5
+### Downvoted
+- **[Opus5.6-P4-1](../brainstorm/Opus5.6/initial/P4-aristotle-look.md)**: Dandy
+- **[Opus5.6-P4-4](../brainstorm/Opus5.6/initial/P4-aristotle-look.md)**: Anatomist
+- **[Opus5.6-b-P4-2](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: The doctor from the tide pool
+  > He looks like a villain
+
+- **[Opus5.6-b-P4-4](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: The arms that belonged to other people
+
+**Nothing said yet** on 13 of 21: Instinct-P4-R1, Opus5.6-b-P4-R1, GeminiHelium-P4-1, GeminiHelium-P4-2, GeminiHelium-P4-3, GeminiHelium-P4-4, MuseSpark1.3-P4-1, MuseSpark1.3-P4-3, Opus5.6-P4-2, Opus5.6-P4-3, Opus5.6-P4-5, Opus5.6-P4-6, Opus5.6-b-P4-5
 
 ## P5: What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15.
 **Stage:** review
