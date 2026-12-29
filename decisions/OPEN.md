@@ -15,7 +15,7 @@ Every agent tries each one, in its own space, in the way that its status calls f
 Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on. He does it on the [review desk](../review-desk/README.md), and he can skip a stage or go back.
 
 **P3 was split on 28 Dec 2026,** when the author said: "Split the Plato look brainstorm up into his normal look and his luchador form". P3 is now his normal look, and P7 is what he transforms into. The wording of the two questions is ours.
-- Four older ideas now count under P7 and keep their P3 tags: Opus5.6-P3-7, MuseSpark1.3-P3-R2, Opus5.6-b-P3-R1, and Opus5.6-b-P3-3, which the author called "an excellent concept to build our luchador on".
+- Six ideas with P3 tags now count under P7 and keep their tags: Opus5.6-P3-7, MuseSpark1.3-P3-R2, MuseSpark1.3-P3-R3, MuseSpark1.3-P3-R4, Opus5.6-b-P3-R1, and Opus5.6-b-P3-3, which the author called "an excellent concept to build our luchador on".
 - New luchador ideas get P7 tags, in a `P7-plato-luchador.md` file.
 - For either point, read the author's comments on both. Some of what he said about luchadors is under P3 ideas.
 
