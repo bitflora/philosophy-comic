@@ -8,7 +8,7 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | **P2** | "What does his dog look like, and what is her name?" | `P2-dog.md` | yes | refinement |
 | **P3** | What does Plato look like normally? | `P3-plato-look.md` | yes | review |
 | **P7** | What does Plato look like in his luchador form? | `P7-plato-luchador.md` | yes | review |
-| **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | review |
+| **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | decided (D46) |
 | **P5** | "What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15." | `P5-philosophers.md` | no | review |
 | **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
 

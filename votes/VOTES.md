@@ -89,7 +89,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 ### Upvoted
 - **[Opus5.6-b-P2-R1](../brainstorm/Opus5.6-b/review/P2-dog.md)**: Pheme, with two sides to her tail
-  > Favorite of the review phase
+  > Favorite of the review phase. The bob tail needs to be more visible.
 
 - **[Gemini-P2-5](../brainstorm/Gemini/initial/P2-dog.md)**: Elenchus
   > elegant, but drop the rings
@@ -101,7 +101,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
   > nice dog, very elegant looking
 
 - **[MuseSpark1.3-P2-3](../brainstorm/MuseSpark1.3/initial/P2-dog.md)**: Skia, the Shadow Hound
-  > the puppy may be the winner
+  > love the puppy
 
 ### Downvoted
 - **[Gemini-P2-1](../brainstorm/Gemini/initial/P2-dog.md)**: Lysis
@@ -165,7 +165,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 2 of 4: Opus5.6-b-P3-R1, Opus5.6-P3-7
 
 ## P4: What does Aristotle look like?
-**Stage:** review
+**Stage:** decided (D46)
 
 ### On the whole point
 > "Our Aristotle is a sort of steampunk doctor character, with robot arms coming out his back. Draw a few possible looks for him." *(in Instinct's file)*
