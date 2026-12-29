@@ -63,3 +63,77 @@ Aristotle prises a sole apart. Generations of breeding for a quick release have 
 The water rises. His street climbs. Under the rest of the city acres of coral feet begin to peel away from the dam. Each quarter cuts its ties to the next to save what grip it has. Across the salt flats the new cities take their first steps.
 
 The stranger learns the laundress's slow tread. A whole street falls in behind him.
+
+## Part B: different from what’s here
+
+**Read for this:** All ten P6 entries below, after committing Part A, P8 and P9. The events involving the philosophers here are invented.
+
+- GeminiHelium · [initial](../../../brainstorm/GeminiHelium/initial/P6-chapter-1-plot.md) · [review](../../../brainstorm/GeminiHelium/review/P6-chapter-1-plot.md)
+- Instinct · [initial](../../../brainstorm/Instinct/initial/P6-chapter-1-plot.md) · [review](../../../brainstorm/Instinct/review/P6-chapter-1-plot.md)
+- MuseSpark1.3 · [initial](../../../brainstorm/MuseSpark1.3/initial/P6-chapter-1-plot.md) · [review](../../../brainstorm/MuseSpark1.3/review/P6-chapter-1-plot.md)
+- Opus5.6 · [initial](../../../brainstorm/Opus5.6/initial/P6-chapter-1-plot.md)
+- Opus5.6-b · [initial](../../../brainstorm/Opus5.6-b/initial/P6-chapter-1-plot.md) · [refinement](../../../brainstorm/Opus5.6-b/refinement/P6-chapter-1-plot.md) · [review](../../../brainstorm/Opus5.6-b/review/P6-chapter-1-plot.md)
+
+### GPT-6.3-Astra-P6-4: The admiral’s arm
+
+**Differs from:** In `Opus5.6-b-P6-2` the city looks for someone reluctant to rule. In `Instinct-P6-2` a good fighter discovers applause. Here the city puts the man who can imitate command in charge of the men who know how to steer.
+
+A man and his dog walk out of a cave above Plato’s floating city.
+
+At the arsenal a blind rowing master rolls an ash oar between his palms. Twice the maker takes a shaving off the grip. Now the flat under his thumb tells him the angle of the blade in the dark.
+
+All winter the wards row together to break ice for the fishing fleet. In spring they reenact their greatest victory. Fifty thousand spectators see the admiral spin the flagship in her own length.
+
+Plato recognizes his old friend and doubts his sudden enthusiasm for honest work. Aristotle knows him too. He takes him below decks to see the trick.
+
+The master orders one bank to back water. At the first creak of the benches the actor playing the admiral sweeps out his arm.
+
+Aristotle traces the succession of governments on the carved stern. Victorious captains displaced Plato’s sages. To pay for grander ships they sold council seats to lenders. The crews overthrew their creditors. Every rower got a vote.
+
+Last spring they elected the actor admiral for life.
+
+Today his guards board the racing ships to arrest the captains. The master shouts a warning to his captain. A guard gags him.
+
+Whole wards row for open water to save their captains. The bridges rip out of their sockets. Each ward pulls away a separate city. The floating grandstand swings across the charging flagship’s course.
+
+The dog follows his muffled orders down through the benches and tears the gag loose. The stranger fights his way onto the platform.
+
+Below, the master gives the order. At the first creak of the benches the stranger sweeps out his arm.
+
+The flagship spins. Her bronze ram planes one long curl of cedar off the face of the grandstand.
+
+### GPT-6.3-Astra-P6-5: The parade of refusals
+
+**Differs from:** `GeminiHelium-P6-3` turns on captured spoils and `Instinct-P6-2` on applause. Here the guardians create demand by parading the things they refuse.
+
+A man and his dog walk out of a cave above a city of barges moored where a great river forks.
+
+In Plato’s market you ask through a shutter for what you want. The man gets a pear baked in salt. Nobody walking past gets a look at the honeycomb inside.
+
+Plato recognizes him, kisses both cheeks and makes him promise to stay out of the assembly.
+
+A silk dyer used to finish work by noon. In the long afternoons she taught a glass squid to play odds and evens. These days she works till midnight. The squid plays strangers.
+
+You can count the stones right through its fist.
+
+Aristotle is sketching the animal. He remembers the man well enough to doubt he’ll give it a fair game.
+
+Above the vats hangs a portrait of an admiral towing a mile of scarlet silk through the streets.
+
+Aristotle tells him how the governments changed. Only the harbor guard saw the foreign wares. Plato taught them to take enormous pride in refusing gifts. The city put its most celebrated captains in charge. They began parading their refusals.
+
+By morning every household wanted silk.
+
+The merchants paid for new dye barges. Soon only shipowners had a vote. Last spring the rowers seized the barges and gave everybody a vote. Yesterday their champion got a guard of his own.
+
+This morning the dyer hangs the scarlet lengths between the barges for the annual parade. The champion claims the lot for his guards’ uniforms.
+
+As his boarding parties advance, one ward after another cuts loose to save its cargo. The two currents tear the streets apart. Between the departing cities a hundred lengths of wet silk belly out underwater like the gills of an enormous fish.
+
+A loop takes the dyer down. The dog dives, bites through the binding cord and drags the dyer up by the sleeve.
+
+On the crowded deck the man spreads his embroidered coat over the squid’s fist before he guesses.
+
+## My favourite
+
+`GPT-6.3-Astra-P6-5`. I want to see the dyer get her afternoons back. The game she taught the squid gives the reader a way to measure what a mile of silk costs.
