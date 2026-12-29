@@ -41,3 +41,39 @@ Model: Instinct's image generator. Prompt (summarised): plain white, anglerfish 
 **In a fight.** He charges. It's an argument you can't answer with words, aimed straight at a philosopher who lives by definitions. Each time Plato improves the definition, the bird changes to fit it, and gets worse *(invented)*.
 
 Model: Instinct's image generator. Prompt (summarised): plain white, old Diogenes on a giant featherless rooster rearing like a warhorse, a long pole with a blazing bronze lantern held as a jousting lance.
+
+## Part B: different from what's here
+**Read for this, after Part A was committed:** [Opus5.6-d's five looks](../../Opus5.6-d/initial/P10-diogenes-look.md) with pictures, and searches for his name in the rest of the repo, which turned up the archived GeminiHelium hound-man and Opus5.6-b's chapter 1 art, where he hands on the lantern.
+
+**Where Part A overlaps:** P10-1's jar is close to Opus5.6-d-P10-3 and to the hound-man's barrel. P10-3 uses the same plucked bird as Opus5.6-d-P10-1, except that he rides it and isn't it.
+
+### Instinct-P10-4: The bought master
+**In one sentence:** an old man in a broken slave collar, lounging on the auction block while four lords carry it on their shoulders, his lantern held high.
+
+![Instinct-P10-4](images/P10-4.jpg)
+
+**Why.** He was captured and put up for sale. Asked what he could do, he said "Govern men", and asked whether anybody wanted to buy a master *(documented, DL 6.29)*.
+
+**In a fight.** He never gets down. Anyone who tries to own, hire or command him finds himself under the block, carrying it *(invented)*. The more they have, the heavier it gets. He can be beaten by somebody who wants nothing from him.
+
+**The hard part.** A man who says he's free in chains has no quarrel with chains. And somebody is still carrying him.
+
+**Differs from:** everything here so far. The fantastic part is the people under him, and they change from city to city.
+
+Model: Instinct's image generator. Prompt (summarised): plain white, barefoot old beggar with a broken iron collar on a stone auction block borne by four straining lords in purple and gold, lantern held high.
+
+### Instinct-P10-5: Citizen of the world
+**In one sentence:** a wanderer on legs as tall as towers, in a cloak patched from maps, who steps over city walls with a lantern like a low moon.
+
+![Instinct-P10-5](images/P10-5.jpg)
+
+**Why.** Asked where he came from, he said, "I am a citizen of the world" *(documented, DL 6.63)*. He fits in no city, so he's too big for one. The Seeker goes from city to city, and here is a man who belongs to none of them.
+
+**In a fight.** He doesn't care about walls. At night the lantern is the moon, and whoever it passes over has to say where their loyalty really lies *(invented)*. He's hard to reach and easy to topple, if you can get him to stop and care about one place.
+
+**Differs from:** everything here so far. He has no jar, dog, bird or throne, and his size is the idea.
+
+Model: Instinct's image generator. Prompt (summarised): plain white, colossal old beggar on stilt-long bare legs, patchwork map cloak, round bronze lantern, a tiny walled city at his ankle.
+
+## My favourite
+Instinct-P10-4. It reads at a glance, and it gives a fight that no amount of strength wins.
