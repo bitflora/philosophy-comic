@@ -271,7 +271,8 @@ function read(idea) {
         idea.reviews.length ? el('div', {}, el('h3', {}, 'What the other agents say'), idea.reviews.map(r =>
           el('div', {}, el('p', {}, el('strong', {}, r.by), r.shared ? ` on ${r.shared}, together` : ''),
             el('ul', {}, r.said.map(s => el('li', {}, el('em', {}, s.head + ': '), el('span', { html: s.html }))))))) : null,
-        S.rest[idea.file] ? el('section', { className: 'rest' }, el('h3', {}, `Also in ${idea.contributor}'s file`),
+        S.rest[idea.file] ? el('details', { className: 'rest' },
+          el('summary', {}, `Notes for ${idea.contributor}'s whole file: ${S.rest[idea.file].map(part => part.name).join(', ')}`),
           S.rest[idea.file].map(part => el('div', {}, el('h4', {}, part.name), el('div', { className: 'prose-body', html: part.html })))) : null,
         el('p', {}, el('a', { href: '/doc/' + idea.file, target: '_blank' }, `Open ${idea.contributor}'s whole file`)))),
     el('footer', {},

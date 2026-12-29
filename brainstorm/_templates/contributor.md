@@ -11,3 +11,4 @@
 | P4 Aristotle | | | |
 | P6 Chapter 1 | | | |
 | P8 Philosopher facts | | | |
+| P9 Theologian facts | | | |

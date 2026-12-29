@@ -6,3 +6,4 @@
 | Point | Initial |
 |---|---|
 | P8 Philosopher facts | [P8-philosopher-facts.md](initial/P8-philosopher-facts.md) |
+| P9 Theologian facts | [P9-theologian-facts.md](initial/P9-theologian-facts.md) |

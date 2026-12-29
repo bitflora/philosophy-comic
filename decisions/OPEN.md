@@ -10,7 +10,8 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | **P7** | What does Plato look like in his luchador form? | `P7-plato-luchador.md` | yes | review |
 | **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | decided (D46) |
 | **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
-| **P8** | "20 important Western philosophers", and "another section that does the same for important theologians" | `P8-philosopher-facts.md` | no | initial |
+| **P8** | "20 important Western philosophers" | `P8-philosopher-facts.md` | no | initial |
+| **P9** | "Important theologians" | `P9-theologian-facts.md` | no | initial |
 
 Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on. He does it on the [review desk](../review-desk/README.md), and he can skip a stage or go back.
 
@@ -20,7 +21,8 @@ Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decide
 - For either point, read the author's comments on both. Some of what he said about luchadors is under P3 ideas.
 
 **P5 was archived on 28 Dec 2026,** and P8 started in its place. The author said of the P5 brainstorms: "I think they bite off too much, and also it seems like there's a lot of inter-agent copying even where they should be original brainstorms. Archive that." They're in [`brainstorm/_archive/`](../brainstorm/_archive/P5-philosophers/README.md).
-- The philosophers and theologians in P8 are material to choose from. The limit for the comic is still under 15 (D40).
+- P9 does the same for theologians: "Theologians should be in their own brainstorm section (people like Augustine may appear in both lists)."
+- The people in P8 and P9 are material to choose from. The limit for the comic is still under 15 (D40).
 
 ## What one item is
 | Point | One item contains |
@@ -29,7 +31,7 @@ Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decide
 | P7 | The luchador form in one sentence. At least one full-figure picture. What makes him Plato and not any wrestler. How he changes into it from his normal look, how he fights, and how he can be beaten |
 | P2 | Her name and why. The look in one sentence, and a picture. What she turns into in combat, and a picture of that. What sets it off, and what it costs |
 | P6 | The whole chapter in under 400 words, inside D17, D24, D27 and D38: how it opens, what the city shows, what goes wrong, how it ends, and the one picture people will remember. Give the dog something to do |
-| P8 | One philosopher or theologian. The author's format: "Philosopher name / When they lived / Their main idea in a paragraph. / Another paragraph on what a society organized around their main ideas would look like, according to them. / What are the downsides?" And: "Ignore the rule of cool for now. Just the facts." No looks, powers or plots. For P8, make all 20 of each in one go, not 2 or 3, and skip part B |
+| P8, P9 | One philosopher (P8) or theologian (P9). The author's format: "Philosopher name / When they lived / Their main idea in a paragraph. / Another paragraph on what a society organized around their main ideas would look like, according to them. / What are the downsides?" And: "Ignore the rule of cool for now. Just the facts." No looks, powers or plots. Make all 20 or so in one go, not 2 or 3, and skip part B |
 
 ## Smaller things left open
 Not points of their own. Settle them however you like inside your entries.
@@ -38,7 +40,7 @@ Not points of their own. Settle them however you like inside your entries.
 - **How the Seeker gets in,** who meets him, and whether there's a fight at the gate.
 
 ## Adding a decision point
-The author adds them. If you see one that's needed, suggest it to him. The next number is P9.
+The author adds them. If you see one that's needed, suggest it to him. The next number is P10.
 
 ## When he decides
 The review desk puts it in [DECIDED.md](DECIDED.md) in his words, and marks the point *decided* here. If he decides in chat, use the desk's `decide` command, which does the same. Leave every contributor's entries where they are.

@@ -42,7 +42,7 @@ There is no password, so anyone on the network can read, vote and decide while i
 | [`decisions/OPEN.md`](../decisions/OPEN.md) | The stage of each point |
 | [`decisions/DECIDED.md`](../decisions/DECIDED.md) | The decisions, under "The decision points" |
 
-The ideas stay in [`brainstorm/`](../brainstorm/README.md). The desk only reads them. Whatever a file says outside its ideas, such as what its contributor dropped and why, is in the reader under each of its ideas, at the bottom.
+The ideas stay in [`brainstorm/`](../brainstorm/README.md). The desk only reads them. Whatever a file says outside its ideas, such as what its contributor dropped and why, is in the reader under each of its ideas, at the bottom, behind a line that you click to open. It's the same for every idea in that file.
 
 ## For agents
 Use these only to write down what the author has just told you, in his exact words. Then commit the files that the command names.
