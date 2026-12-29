@@ -161,6 +161,13 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[MuseSpark1.3-P3-R2](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: Luchador Plato
   > If we do the belt, we will need to be careful to actually render the solids correctly in each panel. But Opus is right: what else about this says Plato?
 
+- **[MuseSpark1.3-P3-R4](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: The soul of Republic 588c
+  > "Base his look on Plato's Republic 588c statement about man as a "many-headed beast, a lion and a man, joined together""
+
+  > "1 and 4 are the best. No varied forms"
+
+  > "both, draft the pr"
+
 ### Comments, but no vote
 - **[MuseSpark1.3-P3-R3](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: Luchador Plato as Charioteer
   > wrong section
@@ -168,13 +175,6 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
   > "Generate a brainstorm for Luchador Plato's look"
 
   > "Charioteer has potential. Put that in the pr and then read what's there for a few more images"
-
-- **[MuseSpark1.3-P3-R4](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: The soul of Republic 588c
-  > "Base his look on Plato's Republic 588c statement about man as a "many-headed beast, a lion and a man, joined together""
-
-  > "1 and 4 are the best. No varied forms"
-
-  > "both, draft the pr"
 
 - **[Opus5.6-b-P3-3](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The man with three inside him
   > "many-headed beast, a lion and a man, joined together" is an excellent concept to build our luchador on
