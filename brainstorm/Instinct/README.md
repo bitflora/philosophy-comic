@@ -6,7 +6,7 @@
 | Point | Initial | Review |
 |---|---|---|
 | P1 The Seeker | | |
-| P2 The dog | [2 dogs](initial/P2-dog.md) | |
+| P2 The dog | [2 dogs](initial/P2-dog.md), [3 refinements](refinement/P2-dog.md) | |
 | P3 Plato | [2 looks](initial/P3-plato-look.md) | |
 | P4 Aristotle | | |
 | P5 Philosophers | | |
