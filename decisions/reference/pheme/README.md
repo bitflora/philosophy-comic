@@ -15,10 +15,11 @@
 | Sitting | [pose-sitting.jpg](pose-sitting.jpg) |
 | Running | [pose-running.jpg](pose-running.jpg) |
 | Resting | [pose-resting.jpg](pose-resting.jpg) |
-| Tail, angelic | [tail-angelic.jpg](tail-angelic.jpg) |
-| Tail, demonic | [tail-demonic.jpg](tail-demonic.jpg) |
+| Preparing to pounce | [action-preparing-to-pounce.jpg](action-preparing-to-pounce.jpg) |
+| Pouncing | [action-pouncing.jpg](action-pouncing.jpg) |
+| Fighting | [action-fighting.jpg](action-fighting.jpg) |
 
-Model: Muse image generation, three sheets (turnaround, moods, poses) generated from the P2-F1 sheet and cut into single-figure files; tail-demonic is the P2-F1 demonic picture.
+Model: Muse image generation, four sheets (turnaround, moods, poses, action) generated from the P2-F1 sheet and cut into single-figure files. No tail transformation is drawn in this reference set, at the author's direction.
 
 ## Written spec
 
@@ -32,4 +33,3 @@ This describes what the pictures show, and governs where a picture drifts. Left 
 | **Eyes** | One amber, one moon-white |
 | **Collar** | A thin purple cord, knotted at her throat with short dangling ends |
 | **Tail at rest** | A bobbed stump. No tail |
-| **Tail in combat** | One gigantic plume growing from the stump. Angelic: white-gold feathers, each bearing a golden eye, arching over her like a wing. Demonic: the same plume rolled over — ragged black feathers with red mouths and tongues underneath, rearing to strike. Which side shows depends on what the crowd is saying about him; she stays calm and her own size either way |
