@@ -126,7 +126,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 19 of 32: Instinct-P2-F3, MuseSpark1.3-P2-F1, MuseSpark1.3-P2-F2, MuseSpark1.3-P2-F3, Instinct-P2-R1, MuseSpark1.3-P2-R1, Gemini-P2-6, GeminiHelium-P2-2, GeminiHelium-P2-3, GeminiHelium-P2-4, MuseSpark1.3-P2-1, MuseSpark1.3-P2-2, MuseSpark1.3-P2-4, MuseSpark1.3-P2-5, MuseSpark1.3-P2-6, Opus5.6-b-P2-1, Opus5.6-b-P2-3, Opus5.6-b-P2-4, Opus5.6-b-P2-5
 
 ## P3: What does Plato look like normally?
-**Stage:** refinement
+**Stage:** decided (D49)
 
 ### Upvoted
 - **[Instinct-P3-R1](../brainstorm/Instinct/review/P3-plato-look.md)**: The broad driver
