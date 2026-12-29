@@ -13,6 +13,7 @@ A comic about the Seeker, who travels an alien planet where every city is ruled 
 | Place | What it holds |
 |---|---|
 | [`decisions/DECIDED.md`](decisions/DECIDED.md) | What's settled, in the author's words. Outranks everything |
+| [`decisions/reference/`](decisions/reference/seeker/README.md) | The final designs, in pictures and words. Draw from these. So far: the Seeker |
 | [`decisions/OPEN.md`](decisions/OPEN.md) | The decision points, P1 onwards |
 | [`votes/VOTES.md`](votes/VOTES.md) | What he thinks of each idea so far: his upvotes, downvotes and comments. **Not for part A of Initial Brainstorming,** because it gives away the others' ideas |
 | [`brainstorm/`](brainstorm/README.md) | One space per contributor. **Nothing in it is decided,** however sure it sounds |

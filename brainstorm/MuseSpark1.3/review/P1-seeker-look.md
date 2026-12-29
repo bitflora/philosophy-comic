@@ -69,6 +69,6 @@ Model: Muse image generation, editing the P1-R2 picture. Prompt: four head-and-s
 **Taken from:** MuseSpark1.3-P1-R2, the author's chosen final design.
 **Answers these comments of the author's:** "I have chosen this as the final character design" — reference images from multiple angles and in multiple positions, plain white background.
 
-### Consistency spec (author's call, 28 Dec 2026)
+### Written spec
 
-Vetting the first sheets found the satchel strap appearing only in fighting figures, a second satchel-shaped object overlapping the book in some views, and the book changing size. Canonical spec, chosen because it is easiest for later image generation to hold: **one satchel hanging from his belt at his right hip, no chest strap and no shoulder strap; one blank book chained from his belt at his left hip, always about as tall as his forearm with its top at belt height; cape over his left shoulder; lantern-staff in his right hand.** Sheets above regenerated to this spec. Known remaining flaws in the regenerated sheets: in the turnaround back view the book and satchel sides are swapped; in the poses sheet the chastened figure still shows a satchel flap over the book, and the seated figure shows a second chained book at his lap while he reads. The written spec, not those figures, is authoritative.
+The spec now describes what these sheets show, including where they differ from each other. It's kept in one place, with the reference images: [`decisions/reference/seeker/README.md`](../../../decisions/reference/seeker/README.md). It replaces the consistency spec that was here.
