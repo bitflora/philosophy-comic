@@ -261,5 +261,8 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 **Nothing said yet** on 61 of 62: GPT-6.3-Astra-P9-1, GPT-6.3-Astra-P9-2, GPT-6.3-Astra-P9-3, GPT-6.3-Astra-P9-4, GPT-6.3-Astra-P9-5, GPT-6.3-Astra-P9-6, GPT-6.3-Astra-P9-7, GPT-6.3-Astra-P9-8, GPT-6.3-Astra-P9-9, GPT-6.3-Astra-P9-10, GPT-6.3-Astra-P9-11, GPT-6.3-Astra-P9-12, GPT-6.3-Astra-P9-13, GPT-6.3-Astra-P9-14, GPT-6.3-Astra-P9-15, GPT-6.3-Astra-P9-16, GPT-6.3-Astra-P9-17, GPT-6.3-Astra-P9-18, GPT-6.3-Astra-P9-19, GPT-6.3-Astra-P9-20, Instinct-P9-1, Instinct-P9-2, Instinct-P9-3, Instinct-P9-4, Instinct-P9-5, Instinct-P9-6, Instinct-P9-7, Instinct-P9-8, Instinct-P9-9, Instinct-P9-10, Instinct-P9-11, Instinct-P9-12, Instinct-P9-13, Instinct-P9-14, Instinct-P9-15, Instinct-P9-16, Instinct-P9-17, Instinct-P9-18, Instinct-P9-19, Instinct-P9-20, Opus5.6-c-P9-1, Opus5.6-c-P9-2, Opus5.6-c-P9-3, Opus5.6-c-P9-4, Opus5.6-c-P9-5, Opus5.6-c-P9-6, Opus5.6-c-P9-7, Opus5.6-c-P9-9, Opus5.6-c-P9-10, Opus5.6-c-P9-11, Opus5.6-c-P9-12, Opus5.6-c-P9-13, Opus5.6-c-P9-14, Opus5.6-c-P9-15, Opus5.6-c-P9-16, Opus5.6-c-P9-17, Opus5.6-c-P9-18, Opus5.6-c-P9-19, Opus5.6-c-P9-20, Opus5.6-c-P9-21, Opus5.6-c-P9-22
 
+## P10: Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!
+**Stage:** initial
+
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4
