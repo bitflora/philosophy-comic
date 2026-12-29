@@ -1,0 +1,36 @@
+[
+ {
+  "name": "2.1-kit-noact",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in <ref_image_0>: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. Wide side view of two fighters rushing at each other across the marble floor. On the left the young man from <ref_image_1> (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) sprints to the right, coat flaring, swinging a long plain knotty wooden staff, as tall as he is, with nothing hanging from it, with a cocky grin. On the right the giant masked wrestler from <ref_image_2> (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots) lunges to the left in a low crouch, one enormous open hand reaching out to seize him. The hand is as big as the young man's chest. The giant is twice as tall as the young man: the young man's head only reaches the giant's belt. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   704
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-wide",
+   "seeker-fight0",
+   "plato-grab"
+  ]
+ },
+ {
+  "name": "2.3-kit-noact",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place is the one in <ref_image_0>: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. The young man from <ref_image_1> (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) is in the air in the middle of a flying kick from the left, his boot driving into the bare chest of the giant masked wrestler from <ref_image_2> (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots), who stands on the right and does not move back an inch. The giant holds the young man's right wrist in one hand, and his other huge hand closes round the young man's right elbow. The young man has no weapon. The giant is twice as tall as the young man: the young man's head only reaches the giant's belt. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-wide",
+   "seeker-kick",
+   "plato-grab"
+  ]
+ }
+]

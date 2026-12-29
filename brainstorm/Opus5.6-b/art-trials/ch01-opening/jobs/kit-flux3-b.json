@@ -1,0 +1,86 @@
+[
+ {
+  "name": "2.1-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in <ref_image_0>: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Wide view. The young man from <ref_image_1> (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) trudges from left to right along the rows of small clay jars, looking down at them sideways, his staff in his hand, the small knee-high black dog from <ref_image_2> (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) at his heel. The hut-sized jar lies on its side behind them on the right. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "seeker-side",
+   "pheme-stand"
+  ]
+ },
+ {
+  "name": "2.2-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in <ref_image_0>: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Low close view at ground level. The small knee-high black dog from <ref_image_1> (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) lowers her nose to one of the small lidded clay jars, no bigger than a loaf of bread, half buried in the red ground, and sniffs it gently. More small jars in a row behind it. Beside her only the worn brown boots of a man and the foot of a wooden staff, standing still. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "pheme-stand"
+  ]
+ },
+ {
+  "name": "2.3-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in <ref_image_0>: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. The old man from <ref_image_1> (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet) climbs out of the round black mouth of the hut-sized clay jar, stooping, one bare foot already on the red ground, one hand on the clay rim, the dark unlit iron lantern in the other hand. His pale eyes stare straight at us. The lantern is the one in <ref_image_2>. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "diogenes",
+   "lantern"
+  ]
+ },
+ {
+  "name": "2.4-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in <ref_image_0>: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Two men face to face in profile, seen from the waist up, standing close. On the left the young man from <ref_image_1> (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it), facing right, one eyebrow raised. On the right the old man from <ref_image_2> (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet), facing left, holds the dark unlit iron lantern up by its ring at arm's length, right in front of the young man's face. The lantern is exactly between the two faces. Empty sky above their heads. The lantern is the one in <ref_image_3>. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "seeker-side",
+   "diogenes",
+   "lantern"
+  ]
+ },
+ {
+  "name": "3.1-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. Extreme close-up. Only the sunburnt wrinkled face of the old man from <ref_image_0> (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet) beside the dark unlit iron lantern he holds up close to it. His pale unblinking eyes look straight at us past the dusty glass, searching, patient, merciless. Mouth closed. Pale bleached teal sky behind. The lantern is the one in <ref_image_1>. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   768
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "diogenes-face",
+   "lantern"
+  ]
+ }
+]

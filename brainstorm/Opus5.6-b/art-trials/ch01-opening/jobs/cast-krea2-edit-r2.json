@@ -1,0 +1,109 @@
+[
+ {
+  "name": "1.1-cast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in image 1: a high dark red cliff on the left with one huge black cave mouth, and flat empty red waste on the right. Wide view from the side. The young man from image 2 (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) walks out of the huge black cave mouth on the left into blinding noon light, in side view, going to the right. His near hand holds the staff, his far hand is raised flat above his eyes against the glare. The small knee-high black dog from image 2 (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) walks just behind his heel, half out of the darkness. They are small against the high dark red cliff, with bright empty waste ahead of them on the right. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-cave",
+   "cast-seeker-side+pheme"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "1.2-cast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. Close-up of the face of the young man from image 1 (black curly hair tied with a purple cord, gold earring, faded purple scarf, white coat with gold trim, leopard hide on one shoulder), filling the picture. He squints hard against white noon light, brows drawn down, both eyes narrowed and fixed on something far away, his flat raised hand throwing a hard band of shadow across his eyes. Hungry, proud, serious, lips closed, not smiling. Behind him only empty pale bleached teal sky. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "cast-seeker-face"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "2.1-cast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in image 1: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Wide view. The young man from image 2 (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) trudges to the right along a row of small clay jars, in side view. His head is turned down and his lowered eyes look at the small jars beside his feet. The small knee-high black dog from image 2 (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) follows at his heel. The hut-sized jar lies on its side further back on the right. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "cast-seeker-side+pheme"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "2.2-cast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in image 1: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Low close view at ground level. The small knee-high black dog from image 2 (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) lowers her nose to one of the small lidded clay jars, no bigger than a loaf of bread, half buried in the red ground, and sniffs it gently. More small jars in a row behind it. Beside her, cut off by the top of the picture at the knee, stands the young man from image 2 (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it): only the gold embroidered hem of his long white pleated coat, his two brown boots and the foot of his staff are in the picture. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "cast-pheme+seeker"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "2.3-cast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in image 1: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Seen from the front, close: the round mouth of the hut-sized clay jar fills most of the picture, black inside. The old man from image 2 (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet) crawls out of it toward us. Only his head, his bare shoulder and one long arm have come out into the sun, the arm stretched forward and setting the dark unlit iron lantern on the red ground. The rest of him is still inside, lost in the dark. His eyes stare straight at us. The lantern is the one in image 2. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "cast-diogenes+lantern"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "3.4-cast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. The place is exactly the one in image 1: an empty red waste where one old clay jar as big as a hut lies on its side, with long rows of small lidded clay jars, each the size of a loaf, half buried around it. Wide view. On the right the old man from image 2 (bald, sunburnt, lean, wild tangled grey-white beard, pale grey eyes with small black pupils, one ragged grey-brown cloak over his left shoulder, right shoulder and chest bare, bare feet) climbs back into the round black mouth of the hut-sized clay jar, seen from behind: his head and shoulders are already inside in the dark, his face is hidden, we see only his bent back in the cloak, his bare legs and bare feet, and the dark unlit lantern hanging from his hand. On the left, far from him, the young man from image 2 (black curly hair tied with a purple cord, gold earring, faded purple scarf, long white pleated coat with gold trim and gold embroidered hem, black front panel with two rows of brass buttons, white belt, ragged patchwork cape of leopard hide, red, blue and black cloth over one shoulder, brown satchel, book on a chain, brown boots, a plain knotty wooden staff with nothing hanging from it) stands still in side view and looks after him. The small knee-high black dog from image 2 (blue-black coat sprinkled with tiny white stars, very long silky drooping ears, one amber eye and one white eye, frayed purple cord round her neck, a tiny round bobbed stump instead of a tail) sits at his feet. Rows of small clay jars between them. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1344,
+   896
+  ],
+  "seeds": [
+   1
+  ],
+  "refs": [
+   "place-jar",
+   "cast-diogenes+seeker-side+pheme"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ }
+]

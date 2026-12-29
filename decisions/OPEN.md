@@ -9,7 +9,7 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | **P3** | "What does Plato look like?" | `P3-plato-look.md` | yes | review |
 | **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | review |
 | **P5** | "What other philosophers should we encounter later on, and what are their awesome powers? Keep the list under 15." | `P5-philosophers.md` | no | review |
-| **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | review |
+| **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
 
 Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on. He does it on the [review desk](../review-desk/README.md), and he can skip a stage or go back.
 

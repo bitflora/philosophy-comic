@@ -1,0 +1,61 @@
+{
+ "1.1": "out/r2/1.1-cast_krea2-edit_s3.png",
+ "1.2": "out/r1/1.2-cast_krea2-edit_s1.png",
+ "1.3": "out/r2/1.3-greycast_krea2-edit_s1.png",
+ "2.1": "out/r2/2.1-greycast_krea2-edit_s1.png",
+ "2.2": "out/r2/2.2-cast_krea2-edit_s2.png",
+ "2.3": "out/r2/2.3-cast_krea2-edit_s3.png",
+ "2.4": "out/r2/2.4-cast_krea2-edit_s3.png",
+ "3.1": "out/r2/3.1-cast_krea2-edit_s2.png",
+ "3.2": "out/r3/3.2-greycast_krea2-edit_s2.png",
+ "4.1": "out/r1/4.1-cast_krea2-edit_s1.png",
+ "4.2": "out/r1/4.2-cast_krea2-edit_s1.png",
+ "2.1 balloons": [
+  [
+   0.36,
+   0.09,
+   0.55,
+   0.4,
+   44
+  ],
+  [
+   0.07,
+   0.86,
+   0.2,
+   0.4
+  ]
+ ],
+ "2.4 balloons": [
+  [
+   0.88,
+   0.27,
+   0.67,
+   0.42,
+   19
+  ],
+  [
+   0.1,
+   0.88,
+   0.38,
+   0.42
+  ]
+ ],
+ "3.1 balloons": [
+  [
+   0.17,
+   0.2,
+   0.54,
+   0.31,
+   22
+  ]
+ ],
+ "3.2 balloons": [
+  [
+   0.2,
+   0.11,
+   0.42,
+   0.24,
+   26
+  ]
+ ]
+}

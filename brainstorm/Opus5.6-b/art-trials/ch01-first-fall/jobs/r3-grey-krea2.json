@@ -1,0 +1,40 @@
+[
+ {
+  "name": "3.2-greycast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. The staging is exactly that of the grey sketch in image 1: the same camera, poses, and position and size of every figure. The sketch has no colours, faces or clothes; those come only from the other reference pictures. The moment of impact, tilted camera on the floor. The young man from image 2 (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) has just been driven into the marble floor: he lies flat on his back, head toward us, face up, mouth open, both arms flung out toward the camera with empty open hands, his coat spread under him so that its purple and gold lining shows, and the backpack burst flat beneath him. The giant masked wrestler from image 2 (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots), enormous, comes down on top of him with his whole weight out of the night sky, both fists driving down at the young man's chest, roaring, his white cape flaring up behind him like wings. The whole floor explodes: a crater, giant marble slabs thrown up on both sides and hurtling at the camera, black cracks racing toward us, a ring-shaped shock wave of white dust, a burst rope of flowers scattering petals. No staff. Explosive manga action: heavy black speed lines, motion streaks, flying chips of marble and flower petals, violent foreshortening. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1216,
+   1088
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "out/roughs/3.2g.png",
+   "cast-plato-lift+seeker-air"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ },
+ {
+  "name": "4.2-greycast",
+  "model": "krea2-edit",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. Night, deep indigo sky, warm orange torchlight from the sides, cold blue shadows on white marble. The place: a wide round floor of white marble slabs in the middle of a Greek city square, ringed by tall white marble columns; thick ropes of white and red flowers are stretched tight from column to column all the way round, like the ropes of a wrestling ring; burning torches on the columns; behind the ropes a dark kneeling crowd; white temples, cubes and pyramids beyond. The staging is exactly that of the grey sketch in image 1: the same camera, poses, and position and size of every figure. The sketch has no colours, faces or clothes; those come only from the other reference pictures. Tilted camera on the floor among broken marble slabs. In the near foreground on the right, enormous, a single gold laced sandal-boot of the giant masked wrestler from image 2 (white and gold wrestling mask with a gold sun on the brow and a small gold wing at each ear, short white beard, hugely muscled bare chest, white cape with a gold Greek key border, wide gold champion's belt set with five coloured crystals, white tights with grey and gold geometric patterns, white cloth wraps on both wrists, gold laced sandal-boots) stands on the slabs, with the hem of his white cape and its gold Greek key border above it; the rest of him is out of the picture, his face is not seen. Past the boot, further back on the left, the young man from image 2 (black curly hair tied with a purple cord, gold earring, faded purple scarf, open white shirt, long ragged brown patched coat with a purple and gold embroidered lining, big brown cloth backpack, brown satchel, book on a chain, dark brown trousers, brown boots) pushes himself up out of the crater on one knee and one fist, white dust in his hair and on his coat, a thin line of blood at the corner of his mouth, his head raised, looking up at the giant with a crooked defiant grin. Smoke, dust and red and white petals drift in the torchlight behind him. Same faces, clothes, colours and ink line as in the reference pictures, but in new poses. Deadly serious mood. Each person appears only once. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   1280,
+   1072
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "out/roughs/4.2g.png",
+   "cast-seeker-kneel+plato-stand"
+  ],
+  "place": "beside (right of target)",
+  "boost": 1.0
+ }
+]

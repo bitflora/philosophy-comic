@@ -1,0 +1,29 @@
+{
+ "1.1": "out/kit-klein4b-r2/1.1-kit_klein4b_s1.png",
+ "1.2": "out/r4/1.2-kit_klein4b_s2.png",
+ "1.3": "out/kit-klein4b/1.3-kit_klein4b_s1.png",
+ "2.1": "out/kit-klein4b-r2/2.1-kit_klein4b_s1.png",
+ "2.2": "out/kit-klein4b-r2/2.2-kit_klein4b_s2.png",
+ "2.3": "out/kit-klein4b-r2/2.3-kit_klein4b_s2.png",
+ "2.4": "out/kit-klein4b/2.4-kit_klein4b_s1.png",
+ "3.1": "out/kit-klein4b/3.1-kit_klein4b_s1.png",
+ "3.2": "out/kit-klein4b/3.2-kit_klein4b_s2.png",
+ "3.3": "out/kit-klein4b/3.3-kit_klein4b_s1.png",
+ "3.4": "out/kit-klein4b-r2/3.4-kit_klein4b_s2.png",
+ "3.1 balloons": [
+  [
+   0.9,
+   0.13,
+   0.7,
+   0.5
+  ]
+ ],
+ "3.4 balloons": [
+  [
+   0.58,
+   0.14,
+   0.71,
+   0.27
+  ]
+ ]
+}

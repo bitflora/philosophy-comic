@@ -2,6 +2,13 @@
 
 A comic about the Seeker, who travels an alien planet where every city is ruled by a famous philosopher, reborn in a strange new form. It belongs to its author, called "the author" in these files. **We're brainstorming.** Several agents contribute, and he decides.
 
+## Style Guide
+
+ Rule of cool should always win. Pulpy, but not quippy. A cybernetic angel riding a dinosaur (this only an example) may look silly to us, but he takes what he is doing seriously. Battles should be over the top manga-style. Our hero may be cocky and arrogant, but that is different from cracking Whedon-esque jokes.
+ 
+ The ideas being discussed are serious. We take each philsophy on its own terms, and we take it seriously. That means grappling with the good and bad that come from it. Where personal failings on the part of a philosopher relate to or indict their philosophy, we show that too.
+
+
 ## Where things are
 | Place | What it holds |
 |---|---|

@@ -1,0 +1,19 @@
+[
+ {
+  "name": "1.2-kit",
+  "model": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows, cracked red-ochre ground, pale bleached teal sky. Close-up of the face of the young man from <ref_image_0> (black curly hair tied with a purple cord, gold earring, faded purple scarf, white coat with gold trim, leopard hide on one shoulder), filling the picture. He squints hard against white noon light, brows drawn down, both eyes narrowed, their dark irises clearly visible, fixed on something far away in front of him to the left, his flat raised hand throwing a hard band of shadow across his eyes. Hungry, proud, serious, lips closed, not smiling. Behind him only empty pale bleached teal sky. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border.",
+  "size": [
+   896,
+   896
+  ],
+  "seeds": [
+   3,
+   4,
+   5
+  ],
+  "refs": [
+   "seeker-face"
+  ]
+ }
+]
