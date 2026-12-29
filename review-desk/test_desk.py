@@ -161,6 +161,15 @@ class TestIdeas(Base):
     def test_comment_on_the_whole_point(self):
         self.assertEqual([c['text'] for c in self.ideas.comments], ['"More dogs."', '"Smaller."'])
 
+    def test_a_point_that_was_split(self):
+        self.put('decisions/OPEN.md', OPEN + '| **P3** | "What cat?" | `P3-cat.md` | yes | review |\n')
+        self.put('review-desk/moved.json', json.dumps({'P3': {'ideas': ['Ann-P2-1'], 'comments': ['More dogs.']}}))
+        ideas = Ideas(self.root)
+        self.assertEqual([i['tag'] for i in ideas.for_point('P3')], ['Ann-P2-1'])
+        self.assertNotIn('Ann-P2-1', [i['tag'] for i in ideas.for_point('P2')])
+        self.assertEqual([(c['point'], c['text']) for c in ideas.comments], [('P3', '"More dogs."'), ('P2', '"Smaller."')])
+        self.assertEqual(ideas.warnings, self.ideas.warnings)
+
     def test_what_no_idea_shows(self):
         rest = self.ideas.rest['brainstorm/Bob/review/P2-dog.md']
         self.assertEqual([part['name'] for part in rest],

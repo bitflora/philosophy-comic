@@ -95,7 +95,7 @@ And for all of them:
 - Commit only your own files, by name.
 
 ## Prompts to paste
-> Read AGENTS.md. Do Initial Brainstorming on P1 to P6.
+> Read AGENTS.md. Do Initial Brainstorming on P1 to P7.
 
 > Read AGENTS.md. Do Initial Brainstorming on P2 only.
 

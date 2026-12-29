@@ -33,6 +33,10 @@ class Ideas:
         reviews = []
         sheets = self.root / 'review-desk' / 'sheets.json'
         self.sheets = json.loads(sheets.read_text('utf-8')) if sheets.exists() else {}
+        moved = self.root / 'review-desk' / 'moved.json'
+        self.moved = {}        # tag, or the words of a comment -> the point it was moved to when a point was split
+        for point, what in (json.loads(moved.read_text('utf-8')) if moved.exists() else {}).items():
+            self.moved.update(dict.fromkeys(what.get('ideas', []) + what.get('comments', []), point))
         for folder in sorted((self.root / 'brainstorm').iterdir()):
             if folder.is_dir() and not folder.name.startswith('_'):
                 for stage in STAGES:
@@ -67,7 +71,9 @@ class Ideas:
             left = dict(enumerate(lines))     # the lines that nothing else on the page shows
             for i, line in enumerate(lines):
                 if m := md.AUTHOR.match(line):
-                    self.comments.append(dict(context, text=m.group(1)))
+                    text = m.group(1)
+                    at = self.moved.get(text.strip(' "“”'), point)
+                    self.comments.append(dict(context, point=at, text=text))
                     left.pop(i, None)
                 if not md.is_table(lines, i):
                     continue
@@ -139,7 +145,7 @@ class Ideas:
             self._warn(who, f'{file}: {tag} has no name')
         name = md.plain(name) or tag
         self.items[tag] = dict(
-            context, tag=tag, point=point, name=name[:1].upper() + name[1:], summary=summary(lines), images=images,
+            context, tag=tag, point=self.moved.get(tag, point), name=name[:1].upper() + name[1:], summary=summary(lines), images=images,
             html=md.render(lines, folder), favourite=None, reviews=[],
             author=[m.group(1) for m in map(md.AUTHOR.match, lines) if m])
 

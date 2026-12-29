@@ -88,9 +88,16 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 ### Upvoted
 - **[Opus5.6-b-P2-R1](../brainstorm/Opus5.6-b/review/P2-dog.md)**: Pheme, with two sides to her tail
 - **[Gemini-P2-5](../brainstorm/Gemini/initial/P2-dog.md)**: Elenchus
+  > elegant, but drop the rings
+
 - **[Instinct-P2-1](../brainstorm/Instinct/initial/P2-dog.md)**: Pheme
+  > Nice tail
+
 - **[Instinct-P2-2](../brainstorm/Instinct/initial/P2-dog.md)**: Mneme
+  > nice dog, very elegant looking
+
 - **[MuseSpark1.3-P2-3](../brainstorm/MuseSpark1.3/initial/P2-dog.md)**: Skia, the Shadow Hound
+  > the puppy may be the winner
 
 ### Downvoted
 - **[Gemini-P2-1](../brainstorm/Gemini/initial/P2-dog.md)**: Lysis
@@ -98,10 +105,44 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[Gemini-P2-3](../brainstorm/Gemini/initial/P2-dog.md)**: Aporia
 - **[Gemini-P2-4](../brainstorm/Gemini/initial/P2-dog.md)**: Kynikos
 - **[GeminiHelium-P2-1](../brainstorm/GeminiHelium/initial/P2-dog.md)**: Ananke
+- **[Opus5.6-b-P2-2](../brainstorm/Opus5.6-b/initial/P2-dog.md)**: Mina, who cost him everything he had left
 
-**Nothing said yet** on 16 of 26: Instinct-P2-R1, MuseSpark1.3-P2-R1, Gemini-P2-6, GeminiHelium-P2-2, GeminiHelium-P2-3, GeminiHelium-P2-4, MuseSpark1.3-P2-1, MuseSpark1.3-P2-2, MuseSpark1.3-P2-4, MuseSpark1.3-P2-5, MuseSpark1.3-P2-6, Opus5.6-b-P2-1, Opus5.6-b-P2-2, Opus5.6-b-P2-3, Opus5.6-b-P2-4, Opus5.6-b-P2-5
+**Nothing said yet** on 15 of 26: Instinct-P2-R1, MuseSpark1.3-P2-R1, Gemini-P2-6, GeminiHelium-P2-2, GeminiHelium-P2-3, GeminiHelium-P2-4, MuseSpark1.3-P2-1, MuseSpark1.3-P2-2, MuseSpark1.3-P2-4, MuseSpark1.3-P2-5, MuseSpark1.3-P2-6, Opus5.6-b-P2-1, Opus5.6-b-P2-3, Opus5.6-b-P2-4, Opus5.6-b-P2-5
 
-## P3: What does Plato look like?
+## P3: What does Plato look like normally?
+**Stage:** review
+
+### Upvoted
+- **[Instinct-P3-R1](../brainstorm/Instinct/review/P3-plato-look.md)**: The broad driver
+  > I like the horse concept
+
+- **[Instinct-P3-1](../brainstorm/Instinct/initial/P3-plato-look.md)**: The Charioteer
+  > Horse concept is good, your second one does it better
+
+### Downvoted
+- **[GeminiHelium-P3-3](../brainstorm/GeminiHelium/initial/P3-plato-look.md)**: The Glass Academy
+- **[GeminiHelium-P3-4](../brainstorm/GeminiHelium/initial/P3-plato-look.md)**: The Two-Faced Coin Sovereign
+- **[MuseSpark1.3-P3-1](../brainstorm/MuseSpark1.3/initial/P3-plato-look.md)**: The shadow-puppeteer
+  > I've decided against the shadow aspect
+
+- **[Opus5.6-P3-1](../brainstorm/Opus5.6/initial/P3-plato-look.md)**: Teacher
+  > Let's move away from old man and more towards luchador
+
+- **[Opus5.6-P3-2](../brainstorm/Opus5.6/initial/P3-plato-look.md)**: Old wrestler
+- **[Opus5.6-P3-3](../brainstorm/Opus5.6/initial/P3-plato-look.md)**: Geometer
+- **[Opus5.6-P3-4](../brainstorm/Opus5.6/initial/P3-plato-look.md)**: Fire-keeper
+- **[Opus5.6-P3-5](../brainstorm/Opus5.6/initial/P3-plato-look.md)**: Shadow-maker
+- **[Opus5.6-P3-6](../brainstorm/Opus5.6/initial/P3-plato-look.md)**: Host
+- **[Opus5.6-b-P3-4](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: Nobody has ever heard him speak
+- **[Opus5.6-b-P3-5](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The king of the hive
+
+### Comments, but no vote
+- **[Opus5.6-b-P3-1](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The wrestler who never touches you
+  > This is a great fight concept, but probably won't fit into this chapter.
+
+**Nothing said yet** on 7 of 21: MuseSpark1.3-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, Instinct-P3-2, MuseSpark1.3-P3-2, MuseSpark1.3-P3-3, Opus5.6-b-P3-2
+
+## P7: What does Plato look like in his luchador form?
 **Stage:** review
 
 ### On the whole point
@@ -109,7 +150,15 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 > "Add Luchador Plato to the review PR as P3-R2" *(in MuseSpark1.3's file)*
 
-**Nothing said yet** on 25 of 25: Instinct-P3-R1, MuseSpark1.3-P3-R1, MuseSpark1.3-P3-R2, Opus5.6-b-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, GeminiHelium-P3-3, GeminiHelium-P3-4, Instinct-P3-1, Instinct-P3-2, MuseSpark1.3-P3-1, MuseSpark1.3-P3-2, MuseSpark1.3-P3-3, Opus5.6-P3-1, Opus5.6-P3-2, Opus5.6-P3-3, Opus5.6-P3-4, Opus5.6-P3-5, Opus5.6-P3-6, Opus5.6-P3-7, Opus5.6-b-P3-1, Opus5.6-b-P3-2, Opus5.6-b-P3-3, Opus5.6-b-P3-4, Opus5.6-b-P3-5
+### Upvoted
+- **[MuseSpark1.3-P3-R2](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: Luchador Plato
+  > If we do the belt, we will need to be careful to actually render the solids correctly in each panel. But Opus is right: what else about this says Plato?
+
+### Comments, but no vote
+- **[Opus5.6-b-P3-3](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The man with three inside him
+  > "many-headed beast, a lion and a man, joined together" is an excellent concept to build our luchador on
+
+**Nothing said yet** on 2 of 4: Opus5.6-b-P3-R1, Opus5.6-P3-7
 
 ## P4: What does Aristotle look like?
 **Stage:** review

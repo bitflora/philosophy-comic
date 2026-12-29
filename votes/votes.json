@@ -21,23 +21,43 @@
   },
   "Gemini-P2-5": {
     "vote": "up",
-    "comment": "",
-    "date": "2026-12-27"
+    "comment": "elegant, but drop the rings",
+    "date": "2026-12-28"
   },
   "GeminiHelium-P2-1": {
     "vote": "down",
     "comment": "",
     "date": "2026-12-27"
   },
+  "GeminiHelium-P3-3": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
+  "GeminiHelium-P3-4": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
   "Instinct-P2-1": {
     "vote": "up",
-    "comment": "",
-    "date": "2026-12-27"
+    "comment": "Nice tail",
+    "date": "2026-12-28"
   },
   "Instinct-P2-2": {
     "vote": "up",
-    "comment": "",
-    "date": "2026-12-27"
+    "comment": "nice dog, very elegant looking",
+    "date": "2026-12-28"
+  },
+  "Instinct-P3-1": {
+    "vote": "up",
+    "comment": "Horse concept is good, your second one does it better",
+    "date": "2026-12-28"
+  },
+  "Instinct-P3-R1": {
+    "vote": "up",
+    "comment": "I like the horse concept",
+    "date": "2026-12-28"
   },
   "MuseSpark1.3-P1-1": {
     "vote": null,
@@ -51,8 +71,18 @@
   },
   "MuseSpark1.3-P2-3": {
     "vote": "up",
-    "comment": "",
-    "date": "2026-12-27"
+    "comment": "the puppy may be the winner",
+    "date": "2026-12-28"
+  },
+  "MuseSpark1.3-P3-1": {
+    "vote": "down",
+    "comment": "I've decided against the shadow aspect",
+    "date": "2026-12-28"
+  },
+  "MuseSpark1.3-P3-R2": {
+    "vote": "up",
+    "comment": "If we do the belt, we will need to be careful to actually render the solids correctly in each panel. But Opus is right: what else about this says Plato?",
+    "date": "2026-12-28"
   },
   "MuseSpark1.3-P4-2": {
     "vote": "up",
@@ -124,6 +154,36 @@
     "comment": "",
     "date": "2026-12-27"
   },
+  "Opus5.6-P3-1": {
+    "vote": "down",
+    "comment": "Let's move away from old man and more towards luchador",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-P3-2": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-P3-3": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-P3-4": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-P3-5": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-P3-6": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
   "Opus5.6-b-P1-1": {
     "vote": "up",
     "comment": "The scars and the arrows are intriguing ideas",
@@ -144,10 +204,35 @@
     "comment": "",
     "date": "2026-12-27"
   },
+  "Opus5.6-b-P2-2": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
   "Opus5.6-b-P2-R1": {
     "vote": "up",
     "comment": "",
     "date": "2026-12-27"
+  },
+  "Opus5.6-b-P3-1": {
+    "vote": null,
+    "comment": "This is a great fight concept, but probably won't fit into this chapter.",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-b-P3-3": {
+    "vote": null,
+    "comment": "\"many-headed beast, a lion and a man, joined together\" is an excellent concept to build our luchador on",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-b-P3-4": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
+  },
+  "Opus5.6-b-P3-5": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-28"
   },
   "Opus5.6-b-P4-1": {
     "vote": "up",

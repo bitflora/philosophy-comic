@@ -60,4 +60,6 @@ python review-desk/desk.py decide P2 --pick Opus5.6-b-P2-4 --words "his words"
 
 If several looks share one picture, [`sheets.json`](sheets.json) tells the desk where each one is. New ideas should have a picture each.
 
+If a point is split in two, [`moved.json`](moved.json) lists the ideas and `AUTHOR:` comments that now belong to the new point. Their tags, files and votes stay as they were.
+
 After changing the desk: `python -m unittest discover review-desk`.
