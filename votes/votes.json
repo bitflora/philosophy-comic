@@ -79,9 +79,19 @@
     "comment": "I've decided against the shadow aspect",
     "date": "2026-12-28"
   },
+  "MuseSpark1.3-P3-3": {
+    "vote": null,
+    "comment": "Too young, we already have Aristotle for that",
+    "date": "2026-12-28"
+  },
   "MuseSpark1.3-P3-R2": {
     "vote": "up",
     "comment": "If we do the belt, we will need to be careful to actually render the solids correctly in each panel. But Opus is right: what else about this says Plato?",
+    "date": "2026-12-28"
+  },
+  "MuseSpark1.3-P3-R3": {
+    "vote": null,
+    "comment": "wrong section",
     "date": "2026-12-28"
   },
   "MuseSpark1.3-P4-2": {
@@ -266,7 +276,7 @@
   },
   "P2": {
     "vote": null,
-    "comment": "Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star-flecked body. Render her in her normal form",
+    "comment": "Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star-flecked body. Render her in her normal form only.",
     "date": "2026-12-28"
   },
   "P7": {

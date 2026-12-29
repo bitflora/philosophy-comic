@@ -73,7 +73,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Stage:** refinement
 
 ### On the whole point
-> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star-flecked body. Render her in her normal form
+> Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. For her normal look, want something elegant, with the bobbed tail clearly visible. Opus5.6-b-P2-R1 is the leader; a grown-up Skia with a star-flecked body. Render her in her normal form only.
 
 > "Next up: His dog companion. Of course it will have a bobbed tail, but otherwise go nuts making it a more fantastical creature. Maybe it even transforms." *(in Instinct's file)*
 
@@ -114,7 +114,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 15 of 26: Instinct-P2-R1, MuseSpark1.3-P2-R1, Gemini-P2-6, GeminiHelium-P2-2, GeminiHelium-P2-3, GeminiHelium-P2-4, MuseSpark1.3-P2-1, MuseSpark1.3-P2-2, MuseSpark1.3-P2-4, MuseSpark1.3-P2-5, MuseSpark1.3-P2-6, Opus5.6-b-P2-1, Opus5.6-b-P2-3, Opus5.6-b-P2-4, Opus5.6-b-P2-5
 
 ## P3: What does Plato look like normally?
-**Stage:** review
+**Stage:** refinement
 
 ### Upvoted
 - **[Instinct-P3-R1](../brainstorm/Instinct/review/P3-plato-look.md)**: The broad driver
@@ -139,10 +139,13 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[Opus5.6-b-P3-5](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The king of the hive
 
 ### Comments, but no vote
+- **[MuseSpark1.3-P3-3](../brainstorm/MuseSpark1.3/initial/P3-plato-look.md)**: The charioteer of the soul
+  > Too young, we already have Aristotle for that
+
 - **[Opus5.6-b-P3-1](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The wrestler who never touches you
   > This is a great fight concept, but probably won't fit into this chapter.
 
-**Nothing said yet** on 7 of 19: MuseSpark1.3-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, Instinct-P3-2, MuseSpark1.3-P3-2, MuseSpark1.3-P3-3, Opus5.6-b-P3-2
+**Nothing said yet** on 6 of 19: MuseSpark1.3-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, Instinct-P3-2, MuseSpark1.3-P3-2, Opus5.6-b-P3-2
 
 ## P7: What does Plato look like in his luchador form?
 **Stage:** review
@@ -159,10 +162,24 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
   > If we do the belt, we will need to be careful to actually render the solids correctly in each panel. But Opus is right: what else about this says Plato?
 
 ### Comments, but no vote
+- **[MuseSpark1.3-P3-R3](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: Luchador Plato as Charioteer
+  > wrong section
+
+  > "Generate a brainstorm for Luchador Plato's look"
+
+  > "Charioteer has potential. Put that in the pr and then read what's there for a few more images"
+
+- **[MuseSpark1.3-P3-R4](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: The soul of Republic 588c
+  > "Base his look on Plato's Republic 588c statement about man as a "many-headed beast, a lion and a man, joined together""
+
+  > "1 and 4 are the best. No varied forms"
+
+  > "both, draft the pr"
+
 - **[Opus5.6-b-P3-3](../brainstorm/Opus5.6-b/initial/P3-plato-look.md)**: The man with three inside him
   > "many-headed beast, a lion and a man, joined together" is an excellent concept to build our luchador on
 
-**Nothing said yet** on 2 of 4: Opus5.6-b-P3-R1, Opus5.6-P3-7
+**Nothing said yet** on 5 of 9: Instinct-P7-R1, Instinct-P7-R2, Instinct-P7-R3, Opus5.6-b-P3-R1, Opus5.6-P3-7
 
 ## P4: What does Aristotle look like?
 **Stage:** decided (D46)
