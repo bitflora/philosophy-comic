@@ -1,4 +1,4 @@
-# Images: all generated, so none are committed, except the brainstorm proposals listed below.
+# Images: all generated, so none are committed, except the ones listed below.
 *.png
 *.jpg
 *.jpeg
@@ -13,6 +13,9 @@
 !brainstorm/*/initial/images/*.jpg
 !brainstorm/*/review/images/*.jpg
 !brainstorm/*/refinement/images/*.jpg
+
+# Reference images for decided designs
+!decisions/reference/*/*.jpg
 
 # Lettered pages, proofs and books, rebuilt by page.py
 brainstorm/*/comic/chapters/*/pages/out/

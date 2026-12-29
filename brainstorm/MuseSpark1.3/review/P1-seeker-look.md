@@ -44,3 +44,31 @@ Model: Muse image generation, editing the author's two supplied pictures. Prompt
 
 **Taken from:** the author's two supplied pictures (the man; the coat); MuseSpark1.3-P1-R1 (resting/fighting pairing, lantern rule).
 **Answers these comments of the author's:** "Take the man from the first picture and give him the fancy coat from the second", added as P1-R2 at his request.
+
+## Final design, chosen by the author: MuseSpark1.3-P1-R2
+
+AUTHOR: "I have chosen this as the final character design. Make images of him from multiple angles and in multiple positions for us to use as references. Then submit them in a PR. Keep the background plain white."
+
+The fancy-coat Seeker (P1-R2) is the final character design. Reference sheets, all on plain white:
+
+Turnaround — front, three-quarter, side, back:
+
+![Seeker final design turnaround](images/P1-final-turnaround.jpg)
+Model: Muse image generation, editing the P1-R2 picture. Prompt: same man full-body in four views in a row (front, three-quarter, side profile, back), same height and scale, lantern unlit, plain white background, no text.
+
+Poses — chastened standing (hand over heart, lantern unlit), walking, fighting with cape flaring (lantern lit), seated cross-legged reading the blank book:
+
+![Seeker final design poses](images/P1-final-poses.jpg)
+Model: Muse image generation, editing the P1-R2 picture. Prompt: same man full-body in four positions in a row (chastened, walking, fighting, seated reading), plain white background, no text.
+
+Expressions and details — chastened, cocky grin (normal teeth), angry, sincere; lantern-staff unlit and lit, chained blank book, patchwork cape, gold earring and purple hair cord, coat front:
+
+![Seeker final design expressions and details](images/P1-final-expressions.jpg)
+Model: Muse image generation, editing the P1-R2 picture. Prompt: four head-and-shoulders expressions over a row of prop close-ups, plain white background, no text.
+
+**Taken from:** MuseSpark1.3-P1-R2, the author's chosen final design.
+**Answers these comments of the author's:** "I have chosen this as the final character design" — reference images from multiple angles and in multiple positions, plain white background.
+
+### Written spec
+
+The spec now describes what these sheets show, including where they differ from each other. It's kept in one place, with the reference images: [`decisions/reference/seeker/README.md`](../../../decisions/reference/seeker/README.md). It replaces the consistency spec that was here.
