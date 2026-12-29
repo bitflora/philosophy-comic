@@ -22,6 +22,7 @@ There is no password, so anyone on the network can read, vote and decide while i
 | | |
 |---|---|
 | **Vote** | Upvote or downvote an idea, on its card or in the reader. Press the same button again to take the vote back. In the reader, `U` and `D` vote, and the left and right arrow keys change the idea |
+| **See the final designs** | "Final designs", at the top of the list, shows the reference pictures drawn so far. Click one to see it large. The left and right arrow keys change the picture |
 | **Comment** | On any idea, in the box on its card or in the reader, or on a whole point, above the cards. Comments save themselves |
 | **Move a point on** | Initial, Review, Refinement, Waiting for you. "Copy the prompt for an agent" gives you the line to paste into any agent |
 | **Decide** | Choose one idea, or several to combine, and add your own words. The desk shows you the exact line before it writes it. If only part of the point is settled, say so, and the rest stays open |
@@ -59,6 +60,8 @@ python review-desk/desk.py decide P2 --pick Opus5.6-b-P2-4 --words "his words"
 `python review-desk/desk.py check <your tag>` shows what the desk finds in your files, and what it can't read.
 
 If several looks share one picture, [`sheets.json`](sheets.json) tells the desk where each one is. New ideas should have a picture each.
+
+"Final designs" shows every folder in [`decisions/reference/`](../decisions/reference/) that has pictures. The names and the order come from the picture table in the folder's `README.md`.
 
 If a point is split in two, [`moved.json`](moved.json) lists the ideas and `AUTHOR:` comments that now belong to the new point. Their tags, files and votes stay as they were.
 

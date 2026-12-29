@@ -7,10 +7,10 @@ const STAGES = {
   'waiting for the author': ['Waiting for you', 'Agents have nothing to do here until you decide.', null],
 };
 const $ = (selector, inside = document) => inside.querySelector(selector);
-const reader = $('#reader'), decider = $('#decide'), asker = $('#ask');
+const reader = $('#reader'), viewer = $('#viewer'), decider = $('#decide'), asker = $('#ask');
 
 let S;                                          // what the server last said
-let point;                                      // the point on screen
+let point;                                      // the point on screen, or null when it's the final designs
 let filter = { vote: 'all', by: 'all' };
 let shown = [];                                 // the ideas on screen, in order
 let reading;                                    // the idea that is open
@@ -159,7 +159,9 @@ function paint() {
   }
   const none = $('#no-votes');
   if (none) none.hidden = point.ideas.some(i => voteOf(i.tag) || S.votes[i.tag]?.comment) || !!S.votes[point.id];
-  $('#points').replaceChildren(...S.points.map(p => {
+  const designs = S.designs.length ? [el('button', { type: 'button', className: 'designs', onclick: () => { location.hash = DESIGNS; }, ...(!point && { 'aria-current': 'page' }) },
+    el('span', {}, 'Final designs'), el('small', {}, S.designs.map(d => d.name).join(', ')))] : [];
+  $('#points').replaceChildren(...designs, ...S.points.map(p => {
     const voted = p.ideas.filter(i => voteOf(i.tag)).length;
     return el('button', { type: 'button', onclick: () => { location.hash = p.id; }, ...(p === point && { 'aria-current': 'page' }) },
       el('b', {}, p.id), el('span', {}, p.short),
@@ -171,12 +173,58 @@ function paint() {
   $('#commit').title = 'Not committed yet: ' + S.uncommitted.join(', ');
 }
 
+// ---- The final designs ----
+
+const DESIGNS = 'designs';
+
+function drawDesigns() {
+  point = null;
+  document.title = 'Final designs · Review desk';
+  const all = S.designs.flatMap(d => d.images.map(image => ({ ...image, design: d.name })));
+  const sections = S.designs.map(d => el('section', { className: 'design', 'aria-label': d.title },
+    el('h3', {}, d.title),
+    el('div', { className: 'prose-body', html: d.html }),
+    el('div', { className: 'grid' }, d.images.map(image => el('button', {
+      type: 'button', className: 'plate', 'data-src': image.src, onclick: () => view(all, all.findIndex(i => i.src === image.src)),
+    }, el('span', { className: 'frame' }, el('img', { src: image.src, alt: '', loading: 'lazy' })), el('span', {}, image.name)))),
+    d.spec ? el('details', {}, el('summary', {}, 'Written spec'), el('div', { className: 'prose-body', html: d.spec })) : null,
+    d.file ? el('p', {}, el('a', { href: '/doc/' + d.file, target: '_blank' }, 'Open the whole file')) : null));
+  $('#main').replaceChildren(el('div', { className: 'point' },
+    el('h2', {}, 'Final designs'),
+    el('p', { className: 'quiet' }, 'The reference pictures drawn so far. Click one to see it large.'),
+    S.designs.length > 1 ? el('div', { className: 'filters' }, S.designs.map((d, n) =>
+      el('button', { type: 'button', onclick: () => sections[n].scrollIntoView() }, d.name))) : null,
+    sections));
+  paint();
+}
+
+function view(all, at) {
+  const image = all[at];
+  const step = by => el('button', { type: 'button', disabled: !all[at + by], onclick: () => view(all, at + by) }, by < 0 ? '← Previous' : 'Next →');
+  viewer.replaceChildren(
+    el('header', {},
+      el('h2', { id: 'viewer-name' }, `${image.design} · ${image.name}`),
+      el('a', { href: image.src, target: '_blank' }, 'Open full size'),
+      step(-1), step(1),
+      el('button', { type: 'button', onclick: () => viewer.close() }, 'Close')),
+    el('div', { className: 'whole-picture', tabIndex: -1 }, el('img', { src: image.src, alt: `${image.design}, ${image.name}` })));
+  viewer.onkeydown = e => {
+    if (e.ctrlKey || e.altKey || e.metaKey) return;
+    const next = at + ({ ArrowLeft: -1, ArrowRight: 1 }[e.key] ?? 0);
+    if (next !== at && all[next]) view(all, next);
+  };
+  viewer.onclose = () => $(`[data-src="${CSS.escape(image.src)}"]`)?.focus();
+  if (!viewer.open) viewer.showModal();
+  $('.whole-picture', viewer).focus();
+}
+
 // ---- One decision point ----
 
 const matches = (idea, vote, by) => (by === 'all' || idea.contributor === by)
   && (vote === 'all' || (voteOf(idea.tag) ?? 'none') === vote);
 
 function draw() {
+  if (location.hash.slice(1) === DESIGNS && S.designs.length) return drawDesigns();
   point = S.points.find(p => p.id === location.hash.slice(1)) ?? S.points[0];
   document.title = `${point.id} ${point.short} · Review desk`;
   const decided = point.stage.startsWith('decided');
@@ -344,6 +392,7 @@ $('#commit').addEventListener('click', () => change('commit', {}));
 addEventListener('hashchange', async () => {
   await flush();
   if (reader.open) reader.close();
+  if (viewer.open) viewer.close();
   filter.vote = 'all';
   draw();
   scrollTo(0, 0);

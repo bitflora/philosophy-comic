@@ -23,13 +23,13 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 import md
+from designs import designs
 from ideas import Ideas
 from records import FILES, Problem, Records
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 PAGE = {'/': 'index.html', '/app.js': 'app.js', '/style.css': 'style.css'}
-IMAGES = ('.jpg', '.jpeg', '.png', '.webp')
 LOCK = threading.Lock()
 
 
@@ -38,7 +38,7 @@ def state(records, ideas):
     for p in points:
         p['ideas'] = ideas.for_point(p['id'])
         p['comments'] = [c for c in ideas.comments if c['point'] == p['id']]
-    return dict(points=points, rest=ideas.rest, votes=records.votes(), decisions=records.decisions(),
+    return dict(points=points, designs=designs(records.root), rest=ideas.rest, votes=records.votes(), decisions=records.decisions(),
                 next=f'D{records.next_number()}', uncommitted=records.uncommitted(),
                 warnings=[f'{who}: {text}' for who, text in ideas.warnings])
 
@@ -118,7 +118,7 @@ class Handler(BaseHTTPRequestHandler):
                     ideas = Ideas(self.records.root)
                     self.records.write_summary(ideas)
                     return self.reply(json.dumps(state(self.records, ideas)))
-            if url.startswith('/img/') and (path := self.file(url[5:], IMAGES)):
+            if url.startswith('/img/') and (path := self.file(url[5:], md.IMAGE_TYPES)):
                 return self.reply(path.read_bytes(), mimetypes.guess_type(path.name)[0] or 'image/jpeg')
             if url.startswith('/doc/') and (path := self.file(url[5:], md.DOC_TYPES)):
                 name = path.relative_to(self.records.root.resolve()).as_posix()

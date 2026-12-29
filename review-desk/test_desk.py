@@ -285,6 +285,23 @@ class TestServer(Base):
         self.assertEqual(state['votes']['Ann-P2-1']['vote'], 'up')
         self.assertEqual(self.ask('/api/vote', dict(key='Nobody-P2-1', vote='up'))[0], 400)
 
+    def test_final_designs(self):
+        self.assertEqual(json.loads(self.ask('/api/state')[1])['designs'], [])
+        folder = 'decisions/reference/rex/'
+        self.put(folder + 'README.md', '# Rex: final design\n\n**Final.** See [the sheet](../../../brainstorm/Ann/initial/images/P2-1.jpg).\n\n'
+                 '| View | File |\n|---|---|\n| Side, his right | [side.jpg](side.jpg) |\n| Back | [back.jpg](back.jpg) |\n'
+                 '| Lost | [lost.jpg](lost.jpg) |\n\n## Written spec\n| Part | Look |\n|---|---|\n| Ears | Long |\n')
+        for name in ('back', 'side', 'pose-running'):
+            self.put(f'{folder}{name}.jpg', 'x')
+        self.put('decisions/reference/empty/README.md', '# Nothing yet')
+        [rex] = json.loads(self.ask('/api/state')[1])['designs']
+        self.assertEqual((rex['name'], rex['title']), ('Rex', 'Rex: final design'))
+        self.assertEqual([i['name'] for i in rex['images']], ['Side, his right', 'Back', 'Pose running'])
+        self.assertIn('href="/img/brainstorm/Ann/initial/images/P2-1.jpg"', rex['html'])
+        self.assertNotIn('<table', rex['html'])
+        self.assertIn('Ears', rex['spec'])
+        self.assertEqual(self.ask(rex['images'][0]['src'])[0], 200)
+
     def test_other_sites_cannot_use_it(self):
         vote = dict(key='Ann-P2-1', vote='up')
         self.assertEqual(self.ask('/api/vote', vote, Origin='https://example.com')[0], 403)

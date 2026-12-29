@@ -14,6 +14,7 @@ HEADING = re.compile(r'^(#{1,6})\s+(.*?)\s*#*$')
 LIST_ITEM = re.compile(r'^\s*(?:[-*+]|(\d+)[.)])\s+(.*)$')
 PICTURE_NOTE = re.compile(r'^\s*(?:<sub>|\**(?:Model|Prompt)\b[^:]*:)', re.I)
 DOC_TYPES = ('.md', '.txt', '.json')
+IMAGE_TYPES = ('.jpg', '.jpeg', '.png', '.webp')
 
 
 def resolve(link, folder):
@@ -48,9 +49,9 @@ def inline(text, folder):
             url = href
         else:
             path = resolve(href, folder)
-            if not path or not path.endswith(DOC_TYPES):
+            if not path or not path.lower().endswith(DOC_TYPES + IMAGE_TYPES):
                 return label
-            url = '/doc/' + path
+            url = ('/img/' if path.lower().endswith(IMAGE_TYPES) else '/doc/') + path
         return keep(f'<a href="{html.escape(url)}" target="_blank" rel="noopener noreferrer">') + label + keep('</a>')
 
     text = text.replace('\x00', '')
