@@ -11,5 +11,6 @@
 | P4 Aristotle | | |
 | P5 Philosophers | | |
 | P6 Chapter 1 | [2 plots](initial/P6-chapter-1-plot.md) | |
+| P7 Plato, luchador | | [3 looks](review/P7-plato-luchador.md) |
 
 Part A only. I haven't done part B (ideas set against other contributors' work).
