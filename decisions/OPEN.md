@@ -12,6 +12,9 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
 | **P8** | "20 important Western philosophers" | `P8-philosopher-facts.md` | no | initial |
 | **P9** | "Important theologians" | `P9-theologian-facts.md` | no | initial |
+| **P10** | "Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!" | `P10-diogenes-look.md` | yes | initial |
+
+**P10 was added on 29 Dec 2026,** when the author said: "New brainstorm idea: Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!"
 
 Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decided (D…)*. Only the author, or an agent he asks, moves it on. He does it on the [review desk](../review-desk/README.md), and he can skip a stage or go back.
 
@@ -29,6 +32,7 @@ Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decide
 |---|---|
 | P1, P3, P4 | The look in one sentence. At least one full-figure picture. Why it fits this person's life and ideas. How it changes in a fight (for P3, leave that to P7) |
 | P7 | The luchador form in one sentence. At least one full-figure picture. What makes him Plato and not any wrestler. How he changes into it from his normal look, how he fights, and how he can be beaten |
+| P10 | The look in one sentence, with the lantern in it. At least one full-figure picture. The rest of his brief is "everything else is open", so add whatever else your idea needs |
 | P2 | Her name and why. The look in one sentence, and a picture. What she turns into in combat, and a picture of that. What sets it off, and what it costs |
 | P6 | The whole chapter in under 400 words, inside D17, D24, D27 and D38: how it opens, what the city shows, what goes wrong, how it ends, and the one picture people will remember. Give the dog something to do |
 | P8, P9 | One philosopher (P8) or theologian (P9). The author's format: "Philosopher name / When they lived / Their main idea in a paragraph. / Another paragraph on what a society organized around their main ideas would look like, according to them. / What are the downsides?" And: "Ignore the rule of cool for now. Just the facts." No looks, powers or plots. Make all 20 or so in one go, not 2 or 3, and skip part B |
@@ -40,7 +44,7 @@ Not points of their own. Settle them however you like inside your entries.
 - **How the Seeker gets in,** who meets him, and whether there's a fight at the gate.
 
 ## Adding a decision point
-The author adds them. If you see one that's needed, suggest it to him. The next number is P10.
+The author adds them. If you see one that's needed, suggest it to him. The next number is P11.
 
 ## When he decides
 The review desk puts it in [DECIDED.md](DECIDED.md) in his words, and marks the point *decided* here. If he decides in chat, use the desk's `decide` command, which does the same. Leave every contributor's entries where they are.
