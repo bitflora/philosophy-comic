@@ -30,8 +30,8 @@ This describes what the pictures show, and governs where a picture drifts. Left 
 | **Build** | Tall, slender, elegant female sighthound. Long narrow head, deep chest, long legs. Dog-sized; she does not grow in combat |
 | **Coat** | Blue-black, sprinkled with tiny pale stars. White throat and chest, white paws |
 | **Ears** | Very long, silky, feathered, hanging down past her jaw in every mood — alert and growling included. Never pricked, never short, never pinned flat; they stream back only when she runs or fights |
-| **Eyes** | One amber, one moon-white |
+| **Eyes** | Both amber-orange. (Heterochromia was dropped 29 Dec 2026: image models could not hold it consistently.) |
 | **Collar** | A thin purple cord, knotted at her throat with short dangling ends |
 | **Tail at rest** | A short bobbed stump, clearly visible on her rump in side, three-quarter, and back views. No full tail, and not a smooth rump |
 
-Consistency audit, 29 Dec 2026: turnaround, mood, and pose sheets regenerated so the stump shows in every view where the rump is visible and the long feathered ears hold in alert and growling. Known remaining drift: mood-calm and mood-pleading render both eyes amber; the spec (one amber, one moon-white) governs.
+Consistency audit, 29 Dec 2026: turnaround, mood, and pose sheets regenerated so the stump shows in every view where the rump is visible and the long feathered ears hold in alert and growling. Eye colour then standardized to both amber-orange at the author's direction, sheets regenerated.
