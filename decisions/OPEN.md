@@ -13,6 +13,27 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | **P8** | "20 important Western philosophers" | `P8-philosopher-facts.md` | no | initial |
 | **P9** | "Important theologians" | `P9-theologian-facts.md` | no | initial |
 | **P10** | "Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!" | `P10-diogenes-look.md` | yes | initial |
+| **P11** | What does Seneca look like? | `P11-seneca-look.md` | yes | initial |
+| **P12** | What does Augustine look like? | `P12-augustine-look.md` | yes | initial |
+| **P13** | What does Boethius look like? | `P13-boethius-look.md` | yes | initial |
+| **P14** | What does Thomas Aquinas look like? | `P14-aquinas-look.md` | yes | initial |
+| **P15** | What does Martin Luther look like? | `P15-luther-look.md` | yes | initial |
+| **P16** | What does John Calvin look like? | `P16-calvin-look.md` | yes | initial |
+| **P17** | What does Thomas Hobbes look like? | `P17-hobbes-look.md` | yes | initial |
+| **P18** | What does René Descartes look like? | `P18-descartes-look.md` | yes | initial |
+| **P19** | What does John Locke look like? | `P19-locke-look.md` | yes | initial |
+| **P20** | What does Jean-Jacques Rousseau look like? | `P20-rousseau-look.md` | yes | initial |
+| **P21** | What does Jeremy Bentham look like? | `P21-bentham-look.md` | yes | initial |
+| **P22** | What does John Stuart Mill look like? | `P22-mill-look.md` | yes | initial |
+| **P23** | What does Karl Marx look like? | `P23-marx-look.md` | yes | initial |
+| **P24** | What does Friedrich Nietzsche look like? | `P24-nietzsche-look.md` | yes | initial |
+| **P25** | What does Jean-Paul Sartre look like? | `P25-sartre-look.md` | yes | initial |
+| **P26** | What does Simone de Beauvoir look like? | `P26-beauvoir-look.md` | yes | initial |
+
+**P11 to P26 were added on 29 Dec 2026,** when the author said: "Gather a unique list of all the philosophers and theologians I've upvoted, then make a brainstorm entry for images of each one". The wording of the questions is ours.
+- They're the people he had upvoted in P8 and P9 by then, each listed once, in order of birth. Augustine and Aquinas were upvoted in both.
+- Plato was upvoted too, but he already has P3 and P7.
+- An upvote on the facts doesn't put anybody in the comic. These points are only about looks, and the limit is still under 15 (D40).
 
 **P10 was added on 29 Dec 2026,** when the author said: "New brainstorm idea: Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!"
 
@@ -33,6 +54,7 @@ Status goes *initial*, *review*, *refinement*, *waiting for the author*, *decide
 | P1, P3, P4 | The look in one sentence. At least one full-figure picture. Why it fits this person's life and ideas. How it changes in a fight (for P3, leave that to P7) |
 | P7 | The luchador form in one sentence. At least one full-figure picture. What makes him Plato and not any wrestler. How he changes into it from his normal look, how he fights, and how he can be beaten |
 | P10 | The look in one sentence, with the lantern in it. At least one full-figure picture. The rest of his brief is "everything else is open", so add whatever else your idea needs |
+| P11 to P26 | One look for that person, reborn in a strange new form (D31, D32). The look in one sentence. At least one full-figure picture. Why it fits this person's life and ideas, the bad as well as the good. How it changes in a fight |
 | P2 | Her name and why. The look in one sentence, and a picture. What she turns into in combat, and a picture of that. What sets it off, and what it costs |
 | P6 | The whole chapter in under 400 words, inside D17, D24, D27 and D38: how it opens, what the city shows, what goes wrong, how it ends, and the one picture people will remember. Give the dog something to do |
 | P8, P9 | One philosopher (P8) or theologian (P9). The author's format: "Philosopher name / When they lived / Their main idea in a paragraph. / Another paragraph on what a society organized around their main ideas would look like, according to them. / What are the downsides?" And: "Ignore the rule of cool for now. Just the facts." No looks, powers or plots. Make all 20 or so in one go, not 2 or 3, and skip part B |
@@ -44,7 +66,7 @@ Not points of their own. Settle them however you like inside your entries.
 - **How the Seeker gets in,** who meets him, and whether there's a fight at the gate.
 
 ## Adding a decision point
-The author adds them. If you see one that's needed, suggest it to him. The next number is P11.
+The author adds them. If you see one that's needed, suggest it to him. The next number is P27.
 
 ## When he decides
 The review desk puts it in [DECIDED.md](DECIDED.md) in his words, and marks the point *decided* here. If he decides in chat, use the desk's `decide` command, which does the same. Leave every contributor's entries where they are.
