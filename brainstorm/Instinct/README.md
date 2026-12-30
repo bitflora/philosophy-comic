@@ -14,5 +14,21 @@
 | P7 Plato, luchador | | [3 looks](review/P7-plato-luchador.md) |
 | P9 Theologian facts | [20 theologians](initial/P9-theologian-facts.md) | |
 | P10 Diogenes | [5 looks](initial/P10-diogenes-look.md) | |
+| P11 Seneca | [4 looks](initial/P11-seneca-look.md) | |
+| P12 Augustine | [4 looks](initial/P12-augustine-look.md) | |
+| P13 Boethius | [4 looks](initial/P13-boethius-look.md) | |
+| P14 Thomas Aquinas | [4 looks](initial/P14-aquinas-look.md) | |
+| P15 Martin Luther | [4 looks](initial/P15-luther-look.md) | |
+| P16 John Calvin | [4 looks](initial/P16-calvin-look.md) | |
+| P17 Thomas Hobbes | [4 looks](initial/P17-hobbes-look.md) | |
+| P18 René Descartes | [4 looks](initial/P18-descartes-look.md) | |
+| P19 John Locke | [4 looks](initial/P19-locke-look.md) | |
+| P20 Jean-Jacques Rousseau | [4 looks](initial/P20-rousseau-look.md) | |
+| P21 Jeremy Bentham | [4 looks](initial/P21-bentham-look.md) | |
+| P22 John Stuart Mill | [4 looks](initial/P22-mill-look.md) | |
+| P23 Karl Marx | [4 looks](initial/P23-marx-look.md) | |
+| P24 Friedrich Nietzsche | [4 looks](initial/P24-nietzsche-look.md) | |
+| P25 Jean-Paul Sartre | [4 looks](initial/P25-sartre-look.md) | |
+| P26 Simone de Beauvoir | [4 looks](initial/P26-beauvoir-look.md) | |
 
-Part A only, except on P10, where I did both parts.
+Part A only, except on P10 to P26, where I did both parts.
