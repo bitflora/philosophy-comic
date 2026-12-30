@@ -1,48 +1,61 @@
 # P6: Sketch the plot of the first chapter
 
-**By:** Opus5.6-b. **Refinement Brainstorming,** round 1. The author asked for this one in chat, on 27 Dec 2026.
-
-## My brief
-**He wrote the chapter himself,** and said: "Here is my brainstorm for the first chapter. Try expanding on it." His draft is kept word for word in [author-draft-P6.md](author-draft-P6.md).
-
-**He asked for:** the middle of the chapter (the metals, the shared children, women beside men, the breeding, the cracks). The fight as a Platonic dialogue, with the Seeker giving one-word answers. And whether Diogenes fits, and why he'd hand over the lantern.
-
-**What I think he's after** (a guess): a Seeker who's proud and likeable, a Plato who's nearly right, and a fight that *is* the argument.
+**By:** Opus5.6-b, expanding the author's own draft.
 
 ## Opus5.6-b-P6-F1: Three falls
 
 **In one sentence:** the Seeker agrees with everything Plato's city asks him, becomes its best citizen, is passed over at the marriage lots, and is thrown twice with his own yeses before he makes Plato answer the questions.
 
 ### The short version
-A man at noon holds a lamp to the Seeker's face, looks, and says "No." At the gate Pheme is let in, and the Seeker may accompany her. He's given silver. She's given gold.
+The Seeker walks out of a cave into blinding light. He crosses an open, living country, strewn with ruins and the hulls of crashed ships, towards a white city with a blue flame burning at its heart. On the way a man at noon holds a lamp to his face, looks, and says "No." At the gate Pheme is let in, and the Seeker may accompany her. At dinner he promises to out-Spartan Leonidas, and his splendid coat glimmers and turns into a plain grey robe. He's given silver. She's given gold.
 
-He spends a month in a city that works. A potter's boy with silver in him climbs the great stair to a better life, and passes a guardian's child coming down. When a small boy falls, forty mothers run. Weavers have twelve fingers, and haulers can't hold a cup, so they feed each other. Everywhere, Aristotle has cemented strips of glass across the cracks. Now and then one goes *tick*.
+He spends a month in a city that works. Children who belong to nobody are sorted by what they can do, and by nothing else. A woman beats him at geometry, and tells him why she's allowed to. When a small boy falls, forty mothers run. Weavers have twelve fingers, and haulers can't hold a cup, so they feed each other. Everywhere, Aristotle has cemented strips of glass across the cracks. Now and then one goes *tick*.
 
-The Seeker says yes to all of it. He out-Spartans everybody. When a beast comes out of the waste, he leaves his place in the line to make the kill, and the man beside him is hurt. The city cheers one man for the first time.
+The Seeker says yes to all of it. When a beast comes down on the granaries, he leaves his place in the line to make the kill, and the man beside him is hurt. The city cheers one man for the first time.
 
-At the festival he sees the clerk palm a tile, and smiles, because he takes it for his own. It isn't. He shouts the truth because his pride is hurt. Plato puts on the mask.
+At the festival he sees the clerk palm a tile, and smiles, because he takes it for his own. It isn't. He shouts the truth because his pride is hurt. Plato puts on the mask. The grey robe burns away, and the coat is back.
 
 First fall: Plato proves that the city is just. Second fall: Plato proves that the Seeker isn't. He's right both times. Third fall: the Seeker asks, and Plato, who can't lie in the mask, has to answer. Pheme's tail repeats every answer in every street.
 
-The city comes apart. Only the school stays. In the waste, the man with the lamp looks at the Seeker again, for longer. This time he doesn't say no.
+The city comes apart, and every piece carries off a part of the flame. Only the school stays. Out in the open country, the man with the lamp looks at the Seeker again, for longer. This time he doesn't say no.
 
-**The picture people will remember:** a masked giant and a small man in the air above a white city, falling, and every street below them cracking outwards from the place where they'll land.
+**The picture people will remember:** a masked giant and a small man in the air above a white city and its blue flame, falling, and every street below them cracking outwards from the place where they'll land.
 
 ### How it holds together
-**He agrees his way in, and the yeses are collected.** Through the whole middle of the chapter somebody asks him a small, reasonable question, and he says yes. Plato throws him with those answers. Then he throws Plato with Plato's. It suits him: nobody can tell if he means a yes (D39).
+**He agrees his way in, and the yeses are collected.** Through the whole middle of the chapter somebody asks him a small, reasonable question, and he gives the reasonable answer. Plato throws him with those answers. Then he throws Plato with Plato's. Nobody can tell if he means a yes.
 
-**The cracks go *tick*.** Aristotle cements thin strips of glass across them, as engineers do, so that he'll hear when one moves. One breaks near the end of each scene in the city, when something has been hidden or swallowed. Nobody explains it. In the third fall they all go.
+**The robe.** It turns plain when he promises to be what the city wants, and it stays plain for as long as he's trying to be chosen. Nobody can tell if it's a disguise or a change of heart.
+
+**The cracks go *tick*.** Aristotle cements thin strips of glass across them, as engineers do, so that he'll hear when one moves. One breaks whenever something has been hidden or swallowed. Nobody explains it. The one strip that never breaks is on the doorstep of the school.
+
+**The blue flame.** It burns in a great bowl in the middle of the square, taller than the temples. It's in the background of every scene, down the end of a street, or as a blue edge on a wall or a face. Nobody ever explains it, or remarks on it.
 
 **Pheme is in the book.** When Plato's Socrates has finished telling the noble lie, he leaves it to "fly abroad upon the wings of rumour" (*Republic* 415d). The Greek word there is *pheme*†. He built his city on a story, and trusted rumour to carry it. She has just walked in at the gate.
 
 ---
 
-### 1. The waste
-Your opening, with one man added.
+### 1. Out of the cave
+**Page 0, no words.** *Black. We follow close behind a man in a tunnel: tousled hair, a ragged cape, a tall hooked staff. He's only a silhouette. Far ahead there's one small spot of white.*
 
-*The Seeker walks out of a cave into blinding light, Pheme at his heel. He scans the horizon. A beautiful city. He trudges toward it.*
+*The cave mouth, nearer. Hard rays fan out past him through the dust.*
 
-*Red ground, no shade. In the middle of nothing, a clay storage jar as big as a hut, on its side. Round it, half buried in rows, a great many small jars, each about the size of a loaf. He looks at them as he passes. He doesn't ask.*
+*He steps into it. The light eats the edges of his outline.*
+
+*Then, from the front and in full colour: the Seeker, with a hand up to shield his eyes. The white and gold coat, the patchwork cape, the staff with nothing on its hook. Pheme is at his heel, half in the shadow still.*
+
+![Page 0: out of the cave](images/P6-F1-waste-final-p0.jpg)
+
+**Page 1, no words.** *He stands outside the cave and scans the horizon. Close on his eyes, getting used to the day. Then from behind, the man and the dog: a long way off across open country, under a thin arc in the sky, a beautiful white city, with a thread of blue light standing up from the middle of it.*
+
+![Page 1: the horizon](images/P6-F1-waste-final-p1.jpg)
+
+**The crossing, no words.** *He trudges towards it. The country is wide and open, and it's alive. Copper-coloured grass, knee-high, that leans towards him as he goes by. A herd of tall things on stilt legs, grazing, that lift their heads all together to watch the dog.*
+
+*The ribs of a crashed ship, as long as a street, with vines grown through them and a thousand birds nesting in the hull. The lettering on its side is in no alphabet we know. Another ship, a different shape, from different builders, is standing on its nose in a lake.*
+
+*A stone hand as big as a house, palm up, full of rainwater. Pheme drinks from it. A stair that goes up to nothing. The Seeker looks at each of these for as long as it takes to walk past.*
+
+*In a wide clearing in the grass, a clay storage jar as big as a hut, on its side. Round it, half buried in rows, a great many small jars, each about the size of a loaf. Pheme sniffs at one. He looks at them as he passes. He doesn't ask.*
 
 *A sunburnt old man in one ragged cloak gets up out of the big jar. It's noon. He's carrying a lantern. He walks straight up and holds it to the Seeker's face.*
 
@@ -68,14 +81,34 @@ Your opening, with one man added.
 
 *He climbs back into his jar.*
 
-**Drawn as a test** on 28 Dec 2026, with the Seeker of MuseSpark1.3-P1-R2 and Pheme from MuseSpark1.3-P2-3. The same three pages on three local models: [A, FLUX 3 Klein](images/P6-F1-waste-A-flux3.jpg), [B, FLUX.2 Klein](images/P6-F1-waste-B-flux2-klein.jpg), [C, Krea 2 Edit](images/P6-F1-waste-C-krea2-edit.jpg), and [side by side](images/P6-F1-waste-models.jpg). How they were made, with the prompts: [art-trials/ch01-opening](../art-trials/ch01-opening/README.md).
+![Page 2: the lantern at noon](images/P6-F1-waste-final-p2.jpg) ![Page 3: "I did."](images/P6-F1-waste-final-p3.jpg)
 
-**Fixed on 29 Dec 2026,** in FLUX 3 Klein (D42), with the final Seeker (D45): page [1](images/P6-F1-waste-final-p1.jpg), [2](images/P6-F1-waste-final-p2.jpg) and [3](images/P6-F1-waste-final-p3.jpg).
-
-**A new first page, 29 Dec 2026,** at the author's request: [page 0](images/P6-F1-waste-final-p0.jpg). We follow him close behind through the cave, only a silhouette, until he comes out with a hand over his eyes. No words. Drawn in FLUX 3 Klein; the prompts are in [exit.py](../art-trials/ch01-opening/exit.py).
+**For whoever draws it next:** the ground in pages 1 to 3 is bare red earth. It should be the living country described here, and the city needs its blue light.
 
 ### 2. The gate
-**Yours, as you wrote it, down to** "Come closer and get to know me better, friend." *Pheme growls at the guard, and her tail begins to sprout.* One small addition:
+*At the city gate, the guards bar his way with their spears. Atop the gate, Plato looks down, Aristotle by his side. Behind them, over the roofs, the tip of the blue flame.*
+
+**Plato:** Is that you, old friend?
+
+**Seeker:** Oh, I'm nobody. Just a seeker.
+
+**Plato:** Is that so, Seeker? Tell me, in all your seekings, have you finally learned what justice is?
+
+**Seeker:** Will I find it in your city?
+
+**Plato:** You might. Here, at last, everything is in its proper place performing its proper function.
+
+**Seeker:** Not entirely. These guards are still keeping me outside instead of welcoming me in.
+
+*Guard 1 advances on him, threateningly.*
+
+**Guard 1:** We don't know you.
+
+*The Seeker, with a cocky smile, takes up a fighting stance.*
+
+**Seeker:** Come closer and get to know me better, friend.
+
+*Pheme growls at the guard, and her tail begins to sprout.*
 
 **Plato:** That will not be necessary. That's a fine guard dog you have there. What is she called?
 
@@ -85,41 +118,49 @@ Your opening, with one man added.
 
 **Plato:** A city is always in need of good guard dogs. I suppose you may accompany her. Aristotle, show our new citizens to the dinner hall, I'm sure they're famished.
 
-*As they pass, the Seeker stops beside Guard 1.*
-
-**Seeker:** What's your name?
-
-**Guard 1:** Phylax.
-
-**Seeker:** That means "guard". That's your post.
-
-**Phylax:** Yes.
-
-*He doesn't see what else the man could want to know.*
-
 ### 3. The dinner hall
 *Long tables, a thousand people, one meal: barley, olives, cheese, figs. Nobody is served first. No beggars at the door. No lock on it.*
 
-**Yours,** the honey and Leonidas. He says it lightly. Then a silent page: *he eats every grain, wipes the bowl with his thumb, and looks round to see how the others hold theirs. By the last panel he's holding his the same way.*
+*The Seeker, in white and gold and leopard hide, is the only bright thing in the room. He turns his bowl round, looking for the rest of it.*
+
+**Seeker:** No honey?
+
+**Aristotle:** A city that wants honey soon wants its neighbour's bees. Are you put off by such spartan amenities?
+
+**Seeker:** If the city wishes me to be spartan, I will be more spartan than Leonidas himself.
+
+*He says it lightly. And his robes glimmer. It starts at the collar and runs down: the gold goes out of the trim, the buttons and the leopard hide sink into the cloth, and by the hem it's a plain, unassuming grey robe, like every other robe at the table. The staff against the bench is just a staff.*
+
+*Nobody along the table looks up. Aristotle does. He studies the cloth, and then the man. He doesn't seem surprised.*
+
+*A silent page: the Seeker eats every grain, wipes the bowl with his thumb, and looks round to see how the others hold theirs. By the last panel he's holding his the same way, and it takes us a moment to find him in the row.*
+
+*He wears the plain robe from here until the fight.*
 
 *Behind Aristotle's shoulder, a hairline crack in the wall, with a strip of glass across it. One of his brass arms is writing the date.*
 
 ### 4. The great stair (the metals)
-*A white stair through the middle of the city, from the workshops to the summit. Everyone has a fine thread of metal showing under the skin of the left wrist: iron, bronze, silver, gold.*
+*A white stair through the middle of the city, from the workshops to the summit. Everyone on it has a fine thread of metal showing under the skin of the left wrist: iron, bronze, silver, gold.*
 
-**Aristotle:** The god mixed it into them before they were born. So they are told.
+**Aristotle:** The god mixed it into them before they were born.
 
-*Two children on the stair. A potter's boy has shown silver, and he's going up. His parents stand at the bottom, bursting with pride. A guardian's girl has shown bronze, and she's coming down, with an official holding her hand. He's kind to her. They pass in the middle. The boy looks back once. The girl doesn't.*
+*At the foot of the stair, thirty children of seven or so, in the same tunic, with the same haircut. It's the day that they're tried. They carry a full cup through a room of barking dogs. They're offered a honey cake to give away a secret. They're asked a hard question, and then told that their right answer is wrong. Nobody in the watching crowd calls out a name, because nobody there knows whose they are. The crowd claps for every one of them alike.*
+
+*Those who've finished are given something warm to drink, and lie down to sleep in a cool room. When they wake, the metal is showing.*
+
+*A boy and a girl have held hands in the line all morning. They run out into the sun and put their wrists side by side. Hers is silver. His is bronze. A captain takes her hand, and a potter takes his. Both of them are kind. The girl goes up, and the boy goes along to the workshops. He looks back once. She's counting the steps.*
 
 **Aristotle:** Would you hand a ship to the captain's son, because he is the captain's son?
 
 **Seeker:** No.
 
-*A cool room. Aristotle's finest arm holds a needle, and lays a silver thread under the Seeker's skin.*
+*The cool room, empty now, with thirty small cups drying on a shelf. Aristotle's finest arm holds a needle, and lays a silver thread under the Seeker's skin.*
 
 **Seeker:** You told me the god does this.
 
-**Aristotle:** In a year you will remember that he did.
+**Aristotle:** The god mixed it in. I only bring it up to where it can be seen.
+
+*Beside the needle there's a tray of spools: iron, bronze, silver, gold. The Seeker looks at them. He holds his arm still.*
 
 **Seeker:** Silver. Not gold?
 
@@ -131,57 +172,89 @@ Your opening, with one man added.
 
 *He threads her collar with gold. The Seeker looks at his wrist, and then at his dog.*
 
-*Outside, the girl has reached the bottom step. Tick.*
+*Outside, an official is rubbing the names of the children off a slate, for the next thirty. Tick.*
 
 ### 5. The yard and the school (women beside men)
 *Dawn drill. Men and women in the same grey, in the same lines, under the same shouting. Women on horseback shoot at a gallop. The strongest wrestlers are men, the best shots aren't, and nobody remarks on either.*
 
-*The Seeker, in a montage. He sleeps on reeds. He bathes in the river with ice on it. He asks for the black broth, and then for more. In two weeks he does everything in the city better than the people who were born to it. He throws Phylax in the yard, helps him up, and shows him how it was done.*
+*The Seeker, in a montage, in his plain robe. He sleeps on reeds. He bathes in the river with ice on it. He asks for the black broth, and then for more. In two weeks he does everything in the city better than the people who were born to it. In the yard he throws the guard who barred his way at the gate, helps him up, and shows him how it was done.*
 
-**Seeker:** Do you know me yet?
+**Seeker:** Do you know me yet, Phylax?
 
 *Phylax thinks about it honestly.*
 
 **Phylax:** Nearly.
 
-*The school. Axiothea, about thirty, gold at her wrist, a compass in her hand, teaches forty men and women. The Seeker, who's never been slow at anything, offers a proof. She lets him finish it. Then she asks him one question, and he sees that it's wrong. He looks at her for one panel longer than the geometry needs.*
+*The school: a small plain building at the edge of the square. Axiothea, about thirty, gold at her wrist, a compass in her hand, teaches forty men and women. The Seeker, who's never been slow at anything, offers a proof. She lets him finish it. Then she asks him one question, and he sees that it's wrong. He looks at her for one panel longer than the geometry needs.*
 
-**Seeker:** Where did you learn this?
+*The class goes out into the sun. He stays behind, with Pheme.*
 
-**Axiothea:** My father had a book of Plato's, and a room with no window, and he kept me in the one and himself in the other. I read it when he was out. Then I walked here.
+**Seeker:** Where I come from, the women are kept indoors, and nobody teaches them this.
 
-*She returns to the lesson. On the wall behind her:* MAN: AN ANIMAL ON TWO FEET, WITHOUT FEATHERS.
+**Axiothea:** That's a fine hound. When you hunt, do you take only the males?
 
-*Something comes over the wall and lands on the floor in front of the class. It's a live cock, plucked bare. It stands up on its two feet and looks at them. From far away, outside:*
+**Seeker:** No.
 
-**Diogenes (off):** Plato's man!
+**Axiothea:** Do you train the females some other way?
 
-*Nobody laughs. Axiothea looks at the bird for some time. She takes the chalk and adds:* WITH BROAD NAILS. *Two guards run out to drive the old man further from the wall.*
+**Seeker:** The same.
 
-*Tick.*
+**Axiothea:** Because you want the same work from them. So if a city wants the same work from its women as from its men, what must it teach them?
+
+**Seeker:** The same.
+
+*He's enjoying this. He looks for the way out.*
+
+**Seeker:** A woman isn't a man. You can't tell me there's no difference.
+
+**Axiothea:** There is a difference between a bald man and a man with hair. If the bald men are cobblers, do you forbid the others to make shoes?
+
+**Seeker:** No.
+
+**Axiothea:** Men beget, and women bear. Plato asked what that has to do with medicine, or music, or war. No one could tell him. A gift for healing is a gift for healing, whichever body it turns up in, and he will not have it wasted.
+
+**Seeker:** Then he thinks you are our equals.
+
+**Axiothea:** No. He thinks that every gift is found in both, and that on the whole men have more of each. He says so plainly.
+
+*She wipes his proof off the board, and leaves the one line of it that was right.*
+
+**Axiothea:** On the whole. He did not use it to shut the door on anyone.
+
+**Seeker:** That's generous of him.
+
+**Axiothea:** It isn't generosity. He did not do it for us. A city that trains only its men is half a city, and he wanted the whole.
+
+**Seeker:** And if a woman here wanted something else?
+
+*Through the window: the yard, the lines, men and women in the same grey.*
+
+**Axiothea:** Has anyone asked you that about the men?
+
+**Seeker:** No.
+
+*The bell. The class is coming back. She holds out the chalk to him, and he takes it, and starts the proof again from the line that was right.*
+
+*On his way out he steps over the doorstep. There's a crack in it, with a strip of glass across. It's whole.*
 
 ### 6. The makers' ring (the breeding)
 *The workshops, and the splash page of the tour. For twenty generations the best have been matched with the best. Weavers with twelve long fingers. Haulers with shoulders like oxen, and hands like shovels. Night-watchmen with the eyes of owls, behind smoked glass until dusk. Runners who stand on their toes like deer. They're magnificent, and they know it. Each does one thing better than anyone who has ever lived.*
 
 *Noon. A hauler can't close his hand on anything as small as a cup. A weaver sits down beside him, breaks his bread and feeds him, and goes on talking to her friend. Then he picks her up, because her legs are thin and it's a long street, and carries her home. All along the ring, people are feeding and carrying one another.*
 
-**Aristotle:** Not one of them could live a week alone. He counts that the best thing in the city.
+**Seeker:** Some of your people look... different.
 
-*It's hard to say that it isn't.*
+**Aristotle:** Here, let me show you something that I think will explain it well.
+
+*They go to the kennels together*
 
 *The kennels. The kennel-master shows off a litter. The Seeker is happy, for once with no audience. He knows hounds.*
 
-**Kennel-master:** You've kept dogs? Did you breed from all of them alike?
+**Aristotle:** You've kept dogs? Did you breed from all of them alike?
 
-**Seeker:** From the best.
+**Seeker:** No, only from the best.
 
-**Kennel-master:** At any age?
-
-**Seeker:** In their prime.
-
-**Kennel-master:** And if you hadn't troubled?
-
-**Seeker:** Ruin.
+**Aristotle:** Why deprive our polity of the same techniques that have advanced our livestock so? In this way, every generation is better than the last, and better suited for its role.
 
 *He's scratching a hound's ear. There's a small lead tag on it, with a number. Through the door, a young hauler and his new wife go by, arm in arm. There's a small lead tag on each of their sleeves. He sees it. He nods. It's sensible.*
 
@@ -209,7 +282,7 @@ Your opening, with one man added.
 ### 8. The beast
 The middle of the chapter needs a fight, and Plato needs a reason.
 
-*Horns. Out of the waste comes a thing as big as a hill, with a ring of heads, tame and wild: bull, wolf, cock, ape, lion. Each head wants something different. It has smelt the granaries.*
+*Horns. Over the wrecks and the long grass comes a thing as big as a hill, with a ring of heads, tame and wild: bull, wolf, cock, ape, lion. Each head wants something different. It has smelt the granaries.*
 
 *The guardians ride out, men and women together, and it's beautiful: one animal with a thousand shields. The children are brought out on fast ponies to watch, so that they'll know their work when it comes. The Seeker is on the left, and his shield covers Phylax. The line holds. The line is winning.*
 
@@ -226,7 +299,7 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 *On the wall, Plato isn't looking at him. He's looking at the gap in the line.*
 
 ### 9. The wall, at night
-*Aristotle with his lens at the longest crack. Plato beside him. Below, the square is being hung with garlands for the festival: thick ropes of flowers, from column to column, all the way round.*
+*Aristotle with his lens at the longest crack. Plato beside him. Both faces are blue down one side. Below, the square is being hung with garlands for the festival: thick ropes of flowers, from column to column, all the way round the flame.*
 
 **Aristotle:** Eleven this month. There were two last year. You know what comes.
 
@@ -251,9 +324,9 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 **Plato:** What I tell everyone. That it was luck.
 
 ### 10. The lots
-*Festival. Hymns, white bulls, the whole city. The bravest are matched first. Everybody knows that it's the god who draws.*
+*Festival. Hymns, white bulls, the whole city in the square, and the blue flame standing over them. The bravest are matched first. Everybody knows that it's the god who draws.*
 
-*The Seeker stands in the front row, washed and oiled. He sees the clerk slide a tile up his sleeve. He smiles. He's just worked out that it's for him.*
+*The Seeker stands in the front row, washed and oiled, in his plain robe. He sees the clerk slide a tile up his sleeve. He smiles. He's just worked out that it's for him.*
 
 **Clerk:** Axiothea.
 
@@ -286,6 +359,8 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 *Plato takes off his white mantle and folds it. From inside it he brings out a mask, white and gold. The whole city goes down on its knees. The man who puts it on is old. The man who straightens up is twice his height. The five perfect solids lock round his waist, one after another, like a door being bolted. The garlands draw tight between the columns, and they're ropes.*
 
 *In this mask he has never told a lie. That's what it's for.*
+
+*One man in the square hasn't knelt. The plain robe glimmers on the Seeker, and burns off him from the hem up: white, and gold, and leopard hide, and the purple scarf streaming. He looks the way he did when he came out of the cave.*
 
 ### 11. Three falls
 
@@ -321,7 +396,7 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 *The Seeker gets up.*
 
-**Drawn as a test** on 28 Dec 2026, from the mask to here, with the Seeker of MuseSpark1.3-P1-R1 and the Plato of MuseSpark1.3-P3-R2. The same four pages on three local models: [A, FLUX 3 Klein](images/P6-F1-fall-A-flux3.jpg), [B, FLUX.2 Klein](images/P6-F1-fall-B-flux2-klein.jpg), [C, Krea 2 Edit](images/P6-F1-fall-C-krea2-edit.jpg), and [side by side](images/P6-F1-fall-models.jpg). How they were made, with the prompts: [art-trials/ch01-first-fall](../art-trials/ch01-first-fall/README.md).
+**Test pages,** from the mask to here: [the first fall](images/P6-F1-fall-A-flux3.jpg).
 
 **SECOND FALL: THE MAN**
 
@@ -427,11 +502,11 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 **Seeker:** No.
 
-**Plato:** That woman read my book in a room with no window. Is she in it now?
-
 *Axiothea, in the crowd.*
 
-**Seeker:** No.
+**Plato:** In how many other cities would that woman be teaching?
+
+**Seeker:** None.
 
 **Plato:** Then what would you give them *instead*?
 
@@ -495,7 +570,7 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 **Seeker:** And if an old man stopped a boy at your gate, and asked him what justice is? What would your guards do?
 
-*Behind the mask, the eyes go to the wall. Out there, a very long way off, is one small light.*
+*Behind the mask, the eyes go to the wall. Out there, a very long way off in the grass, is a big jar, and an old man sitting in front of it.*
 
 **Plato:** ...Drive him out.
 
@@ -515,10 +590,14 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 *They come down.*
 
-*Every strip of glass in the city goes at once.*
+*Every strip of glass in the city goes at once. All but one.*
+
+*The great bowl splits. For one silent panel the blue flame stands there with nothing under it.*
 
 ### 12. The city comes apart
 *From above: cracks running outwards from the square, along lines we know. The stair. The barracks. The makers' ring. The children's house. The ground heaves, and the pieces tear loose and go up, trailing roots and drains and streets.*
+
+*And the flame tears with them. It comes apart into tongues, like cloth, and each piece of the city takes one up with it, burning on whatever is there: a broken column, a roof, a shard of the great bowl.*
 
 **Aristotle, with his notebook, not loudly:** The soldiers first. They will want honours. Then the ones who want money. Then everyone, wanting everything. Then one man, whom they will love.
 
@@ -528,15 +607,17 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 *The street of the children's house. Thirty-nine women stand still, and don't know where to go. One runs, by ten paces the first. This time she doesn't hand him to anybody.*
 
+*People running with the fire, bent over it, hiding it from the wind and from each other. A soldier has some in his helmet. A nurse has some in a clay jar the size of a loaf. The clerk has turned up the marriage urn and filled it, and he's looking behind him. Someone in a hood, whose face we don't see, has only a cupped hand, with blue light coming out between the fingers. Each of them jumps for a different piece.*
+
 *Phylax, on the edge of a rising piece, his spear in his good hand. He's looking at his wrist. He looks at the Seeker, below him.*
 
 **Phylax:** Now I know you.
 
 *He throws. The spear stands quivering in the marble between the Seeker's feet. Phylax never misses, and we aren't told whether he has.*
 
-*The pieces go over the horizon in every direction. Where each comes down, there's a glow.*
+*The pieces go over the horizon in every direction. Where each comes down, there's a blue glow.*
 
-*What's left is one round floor, and a man sitting on it with his back to us. The mask is in his hands, torn down the middle. We don't see his face.*
+*What's left is one round floor, with a last low flicker of blue in the broken bowl, and a man sitting on it with his back to us. The mask is in his hands, torn down the middle. We don't see his face.*
 
 **Plato:** I was not there. The day he drank it. I wrote down everything that was said, and who was in the room, and I put that in as well. "Plato was ill."
 
@@ -560,12 +641,14 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 **Plato:** Good. That is where *he* always started.
 
-### 13. The waste
-*Evening. The Seeker walks with the spear over his shoulder. Pheme is at his heel, and her tail has blown away behind her, feather by feather, towards the lights. She has a stump again.*
+*The Seeker digs his staff out of the rubble. He walks past Phylax's spear, and leaves it standing where it is. Behind him, in the window of the school, somebody has lit a lamp. It's blue.*
+
+### 13. The man with the lantern
+*The next evening. The long grass, the wrecks black against the sky, the birds coming home to the broken hull. New ruins, white ones, are lying among the old. The Seeker walks with the staff over his shoulder. Pheme is at his heel, and her tail has blown away behind her, feather by feather, towards the lights. She has a stump again.*
 
 *The big jar. The rows of small ones. The old man gets up, comes over and holds the lantern to his face.*
 
-*A full panel. Then another. The light doesn't come down.*
+*A full panel. Then another. The lantern doesn't come down.*
 
 **Diogenes:** I heard you from here. Why did you say it?
 
@@ -591,62 +674,33 @@ The middle of the chapter needs a fight, and Plato needs a reason.
 
 *He goes back among the small jars and sits down with them, as he does every night. Somebody should.*
 
-*The Seeker ties the lantern to the neck of the spear. Last page: a man and a dog, very small, a dark lantern on a staff, and all along the horizon the lights of new cities.*
+*The hook at the top of the Seeker's staff has been empty since the cave. He hangs the lantern on it. It fits.*
+
+*Last page: a man and a dog, very small, a dark lantern on a staff, and all along the horizon the blue lights of new cities.*
 
 ---
 
 ### Why Diogenes gives him the lantern
-Yes, he fits, and I think he's the best justification that your last line has. The Seeker says that the city has got rid of its gadflies, and this is the one it got rid of. Somebody, usually said to be Plato, called him "a Socrates gone mad" (DL 6.54). He's the proof standing outside the wall.
+The Seeker says that the city has got rid of its gadflies, and this one lives outside its wall. Somebody, usually said to be Plato, called him "a Socrates gone mad" (DL 6.54).
 
 1. **The word.** The Seeker called himself "just a seeker" to dodge a question. Diogenes takes him at his word, and gives him the tool for the job. The dodge becomes his name.
-2. **The answer.** He gives a noble reason, and then the real one. That's the nearest thing to a man that Diogenes has found. Or the Seeker has guessed what the old man likes to hear. The lantern doesn't say, so D39 holds.
+2. **The answer.** He gives a noble reason, and then the real one. That's the nearest thing to a man that Diogenes has found. Or the Seeker has guessed what the old man likes to hear. The lantern doesn't say.
 3. **The habit.** He threw away his cup when he saw a child drink from its hands (DL 6.37). Getting rid of things is what he does.
 
-**"There never was"** means that nobody knows what he was looking *with*. At noon we couldn't have seen whether it was lit. So the lantern starts with no rule, and later chapters can give it one. It also agrees with Opus5.6-b-P1-R1, where it's empty.
+**"There never was"** means that nobody knows what he was looking *with*. At noon we couldn't have seen whether it was lit. So the lantern starts with no rule, and later chapters can give it one.
 
-**The staff is Phylax's spear.** The thing that barred his way at the gate now carries the light, and it belonged to a man he called friend, and let down.
-
-### What he takes away (D3)
-**The hold.** Whoever answers him truthfully is held by the answer. He learned it by being thrown with it twice. It gives every later battle its shape: find the thing that this philosopher can't deny, and make him say it. It's my invention, and it's worth deciding early.
-
-### What I changed in your lines
-| Yours | Now | Why |
-|---|---|---|
-| "Socrates himself said that philosophy was probably only possible in what form of government?" | "Socrates himself said there was one kind of city where a man should go to look for all the rest. What kind?" | In the *Republic* he doesn't say that philosophy needs a democracy. He says that whoever wants to found a city must go to a democracy "as he would to a bazaar", because it has every kind on show (557d). It makes the same point, and nobody can write in to correct it |
-| "And your city wouldn't?" | The same line, but Plato has already convicted himself | Plato's city keeps argument from anyone under thirty (537 to 539). So it would charge Socrates with the same crime |
-| The Seeker lists the lies | He asks, and Plato admits them one at a time | You wanted a dialogue. This turns it round halfway, and the crowd hears it from Plato |
-| "That's a fine guard dog you have there." | He also asks her name | For the noble lie on the wings of rumour |
-
-Everything else of yours is there, a few words apart.
-
-### Checked against what's decided
-- **The Seeker isn't modern (D19, D34).** He nods at the tags, the lots and the jars. He objects when he isn't picked. His argument is Plato's own: rulers who love truth can't be raised on a lie.
-- **Plato is judged on his own terms (D21).** He wins two falls honestly, and his best question, "What would you give them instead?", is never answered. I've left the verdict to you.
-- **It was falling anyway (D24).** Aristotle's count was going up before the Seeker came.
-- **He's never named (D35).** "He ruined the young", and the two looks, are the strongest hint. Without the looks it's fainter.
-- **Women (D22).** They ride, shoot, teach and command. Axiothea beats him at geometry, and nobody beats him hand to hand except Plato.
-- **The cave (D17)** is a cave.
-- **No quips (D33).** The plucked cock and the dog's marriage lot are absurd, and everybody in the panel is completely serious.
+### What he takes away
+**The hold.** Whoever answers him truthfully is held by the answer. He learned it by being thrown with it twice. It gives every later battle its shape: find the thing that this philosopher can't deny, and make him say it.
 
 ### Real people, real accusations
 **Documented, checked in the text** (Jowett's *Republic* and *Apology*, Ellis's *Politics*, Hicks's Diogenes Laertius, "DL"). It means that the book says it, not that it happened.
-- *Republic:* plain food, and luxury leading to war (372 to 373). The dog as philosopher (376). Lies as medicine, for rulers only (389b). The metals, and children moved up and down (415). The hunting dogs, and breeding from the best (459). The fixed lots, more marriages for the brave, children "put away in some mysterious, unknown place", and mothers kept from knowing their own (460). Children taken on horseback to see war (467). The ship (488). The best natures doing the worst harm (491). Rulers who hate falsehood (485c). Puppies, and the age of thirty (537 to 539). "Everything which has a beginning has also an end" (546a). Three falls, the last for Zeus the Saviour (583b). The many-headed beast (588c).
+- *Republic:* plain food, and luxury leading to war (372 to 373). The dog as philosopher (376). Children tried with fears, pleasures and deceptions, like gold in the fire (413 to 414)†. The myth that their upbringing was a dream (414d)†. Lies as medicine, for rulers only (389b). The metals, and children moved up and down (415). Hounds of both sexes hunting together, so the same work and the same teaching for women (451 to 452)†. The bald cobblers and the long-haired ones (454c)†. Every gift found in both sexes, but men stronger on the whole (455d)†. The hunting dogs, and breeding from the best (459). The fixed lots, more marriages for the brave, children "put away in some mysterious, unknown place", and mothers kept from knowing their own (460). Children taken on horseback to see war (467). The ship (488). The best natures doing the worst harm (491). Rulers who hate falsehood (485c). Puppies, and the age of thirty (537 to 539). "Everything which has a beginning has also an end" (546a). Three falls, the last for Zeus the Saviour (583b). The many-headed beast (588c).
 - The gadfly (*Apology* 30e). Socrates was past seventy at his trial (17d). "Plato, if I am not mistaken, was ill" (*Phaedo* 59b).
 - Aristotle: what's common to most is cared for least, and better a real cousin (Ellis has "nephew") than a son of that kind (*Politics* II.3).
-- Diogenes: the lamp, the plucked fowl and the "broad nails", the jar, the cup (DL 6.23 to 6.41). Axiothea was a pupil of Plato's who wore men's clothes (DL 3.46). Plato wrestled (DL 3.4).
+- Diogenes: the lamp, the jar, the cup (DL 6.23 to 6.41). Axiothea was a pupil of Plato's (DL 3.46). Plato wrestled (DL 3.4).
 
 **Disputed.** Who said "a Socrates gone mad": the text I read names nobody. DL wrote centuries later†, and his stories may be only stories.
 
-**From memory, check before print.†** The Greek word at 415d. The soul's two horses (*Phaedrus* 246). That Axiothea came because she had read the *Republic*. The cold baths and black broth (Plutarch, *Alcibiades* 23, from Opus5.6's notes).
+**From memory, check before print.†** The Greek word at 415d. The soul's two horses (*Phaedrus* 246). That a city which trains only its men is half a city: it's in the *Laws* (805a), not the *Republic*. The *Republic* passages marked † above. The cold baths and black broth (Plutarch, *Alcibiades* 23, from Opus5.6's notes).
 
-**Invented.** Bodies bred for a trade: Plato writes about the guardians, and about temperament. The threads of metal, the needle, the glass, the tags, the beast's attack, Phylax. Axiothea's father and her marriage lot. And the jars: Plato says only "unknown place".
-
-### What I'd ask you
-1. **Diogenes and the count.** Is he a character of chapter 1, or one of the "under 15" (D40)? I'd say chapter 1. He rules nothing, and he's Plato's contemporary, so D27 isn't touched.
-2. **The small jars.** They're the darkest thing here. Nobody mentions them, and many readers will miss them until the second reading. They can go without breaking anything.
-3. **Should the Seeker learn of Socrates' death in the middle of the fight?** He died five years before it. I think it's the best moment in the chapter, and your own line made it. But it tells the reader that he knew Socrates.
-4. **Length.** It won't fit in 32 pages. If it's too long, cut the beast last. Without it, Plato has no case in the second fall.
-
-**Built from:** the author's draft, which is the spine. MuseSpark1.3-P3-R2 (Luchador Plato, "every hold is a proof"). Opus5.6-b-P2-R1 (the tail with two sides). MuseSpark1.3-P4-2 (Aristotle's arms). Instinct-P6-2 (the first applause). Opus5.6-b-P6-4 (the gold dog). Opus5.6-b-P6-3 (the many-headed beast). GeminiHelium-P6-1 (Aristotle measuring cracks).
-**What's new:** the yeses that are collected later. The glass strips. The bodies that can't live alone. The post that he leaves. The questions turning round in the third fall. Diogenes at both ends, and an empty lantern on Phylax's spear.
-**Answers these comments of the author's:** the setting breathes, and shows more than it tells. The mother looking for her child is there, in three panels, and nobody mentions her. The Seeker doesn't stand in for modern views.
+**Invented.** Bodies bred for a trade: Plato writes about the guardians, and about temperament. The threads of metal, the sleeping cup, the needle, the glass, the tags, the blue flame, the beast's attack, Phylax. Everything Axiothea says and does, though the arguments are Plato's. Her marriage lot. And the jars: Plato says only "unknown place".
