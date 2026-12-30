@@ -13,5 +13,6 @@
 | P6 Chapter 1 | [2 plots](initial/P6-chapter-1-plot.md) | |
 | P7 Plato, luchador | | [3 looks](review/P7-plato-luchador.md) |
 | P9 Theologian facts | [20 theologians](initial/P9-theologian-facts.md) | |
+| P10 Diogenes | [5 looks](initial/P10-diogenes-look.md) | |
 
-Part A only. I haven't done part B (ideas set against other contributors' work).
+Part A only, except on P10, where I did both parts.
