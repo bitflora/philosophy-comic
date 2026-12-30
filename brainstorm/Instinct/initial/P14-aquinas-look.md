@@ -6,7 +6,7 @@
 **Seen before writing this:** `AGENTS.md`, `decisions/`, `brainstorm/README.md`, the templates, [my page](../README.md) and my own P9 and P10 work. Commit titles and file names told me Opus5.6-e had looks for P11 to P26; I had not opened them. Claims about lives are from memory (†).
 
 ### Instinct-P14-1: The great ox
-**In one sentence:** an enormously broad friar with the horns and shoulders of an ox, yoked to a cart piled higher than a house with books.
+**In one sentence:** an enormously broad Italian friar with the horns and shoulders of an ox, yoked to a cart piled higher than a house with books.
 
 ![Instinct-P14-1](images/P14-1.jpg)
 
@@ -14,7 +14,7 @@
 
 **In a fight.** He lowers his horns and pulls. The books unfold into numbered walls, objection and reply, that box the enemy in.
 
-Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a colossal heavyset Dominican friar with curved ox horns and massive ox shoulders, white habit and black cloak, pulling a wooden yoke attached to a towering cart stacked high with huge leather books, gentle steady eyes.
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a colossal heavyset Dominican friar with curved ox horns and massive ox shoulders, white habit and black cloak, pulling a wooden yoke attached to a towering cart stacked high with huge leather books, gentle steady eyes. Redrawn on 30 Dec 2026 with an edit: southern Italian, fair olive skin, round full face, thinning dark tonsured hair. The first picture got this wrong.
 
 ### Instinct-P14-2: The five-handed proof
 **In one sentence:** a serene friar floating with five great arms fanned behind him, each holding a sign: a turning orb, a chain link, a candle, a measuring rod and an arrow.
