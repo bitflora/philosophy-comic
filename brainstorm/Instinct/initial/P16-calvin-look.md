@@ -54,7 +54,7 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 
 **In a fight.** He reshapes what he touches into the vessel he judges it to be. Unfired things resist.
 
-Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a severe thin man with a forked beard in a black gown with sleeves rolled up and clay-covered hands, a floating ring of small clay jars spinning around him, some gleaming gold and others cracked and dark.
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a severe thin man with a forked beard in a black gown with sleeves rolled up and clay-covered hands, a floating ring of small clay jars spinning around him, some gleaming gold and others cracked and dark. Redrawn on 30 Dec 2026 with an edit: a 16th century Frenchman in a scholar's gown and cap. The first picture got this wrong.
 
 ## My favourite
 `Instinct-P16-1`. `Opus5.6-e-P16-1` also found the clock; mine puts it in his back, where he can't see it.

@@ -41,7 +41,7 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 
 **In a fight.** Each hand drafts a rule that binds. Ask him to measure a thing with no unit and the hands tangle.
 
-Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a kindly long-white-haired old man whose torso stretches into a long segmented body like a centipede with many coated arms, each writing with a quill, wooden abacus beads along its spine.
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a kindly long-white-haired old man whose torso stretches into a long segmented body like a centipede with many coated arms, each writing with a quill, wooden abacus beads along its spine. Redrawn on 30 Dec 2026 with an edit: a clean-shaven Englishman in an early 1800s coat. The first picture got this wrong.
 
 ### Instinct-P21-4: The kite-and-teapot hermit
 **In one sentence:** a spry old man jogging in a straw hat, a teapot named Dick on his belt, throwing weighted dice that each show a face, smiling or weeping.
@@ -54,7 +54,7 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 
 **In a fight.** The dice add up pleasure and pain and the total happens. He accepts a loss to himself without complaint.
 
-Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a spry jogging elderly man with long white hair and wide straw hat in a brown tailcoat, a small teapot hanging from his belt, tossing large ivory dice carved with smiling and weeping faces.
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a spry jogging elderly man with long white hair and wide straw hat in a brown tailcoat, a small teapot hanging from his belt, tossing large ivory dice carved with smiling and weeping faces. Redrawn on 30 Dec 2026 with an edit: a clean-shaven Englishman in an English straw hat. The first picture got this wrong.
 
 ## My favourite
 `Instinct-P21-1`, though `Opus5.6-e-P21-1` also used the auto-icon. Of the ones only I have, `Instinct-P21-4`.
