@@ -1,4 +1,54 @@
 {
+  "GPT-6.3-Astra-P8-10": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P8-12": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P8-15": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P8-16": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P8-2": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P8-6": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P8-8": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P9-17": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P9-3": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "GPT-6.3-Astra-P9-4": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
   "Gemini-P2-1": {
     "vote": "down",
     "comment": "",
@@ -39,6 +89,11 @@
     "comment": "",
     "date": "2026-12-28"
   },
+  "Instinct-P10-4": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-29"
+  },
   "Instinct-P2-1": {
     "vote": "up",
     "comment": "Nice tail",
@@ -69,6 +124,11 @@
     "comment": "I like the horse concept",
     "date": "2026-12-28"
   },
+  "Instinct-P9-16": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
   "MuseSpark1.3-P1-1": {
     "vote": null,
     "comment": "Good base, better without wonky teeth",
@@ -78,6 +138,21 @@
     "vote": "up",
     "comment": "",
     "date": "2026-12-27"
+  },
+  "MuseSpark1.3-P10-1": {
+    "vote": null,
+    "comment": "I like the look of the man, the jar doesn't work",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P10-3": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P10-4": {
+    "vote": null,
+    "comment": "I like the look of the man, but dog-rider doesn't work",
+    "date": "2026-12-29"
   },
   "MuseSpark1.3-P2-3": {
     "vote": "up",
@@ -118,6 +193,41 @@
     "vote": "up",
     "comment": "",
     "date": "2026-12-27"
+  },
+  "MuseSpark1.3-P8-1": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P8-10": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P8-16": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P8-19": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P8-6": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P8-8": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "MuseSpark1.3-P8-9": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
   },
   "Opus5.6-P1-1": {
     "vote": "down",
@@ -289,6 +399,41 @@
     "comment": "",
     "date": "2026-12-28"
   },
+  "Opus5.6-c-P8-11": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-13": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-16": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-17": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-18": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-19": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-20": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
   "Opus5.6-c-P8-4": {
     "vote": "up",
     "comment": "",
@@ -299,10 +444,55 @@
     "comment": "",
     "date": "2026-12-28"
   },
+  "Opus5.6-c-P8-6": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-8": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P8-9": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P9-10": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P9-11": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P9-14": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-c-P9-3": {
+    "vote": "up",
+    "comment": "",
+    "date": "2026-12-29"
+  },
   "Opus5.6-c-P9-8": {
     "vote": "down",
     "comment": "",
     "date": "2026-12-28"
+  },
+  "Opus5.6-d-P10-2": {
+    "vote": "down",
+    "comment": "",
+    "date": "2026-12-29"
+  },
+  "Opus5.6-d-P10-3": {
+    "vote": "up",
+    "comment": "I think the hermit crab idea is on to something. He should not be muscular; he is a beggar, and this does not look like a lantern.",
+    "date": "2026-12-29"
   },
   "P2": {
     "vote": null,

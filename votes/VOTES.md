@@ -248,20 +248,120 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Stage:** initial
 
 ### Upvoted
+- **[GPT-6.3-Astra-P8-2](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: Seneca
+- **[GPT-6.3-Astra-P8-6](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: Thomas Hobbes
+- **[GPT-6.3-Astra-P8-8](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: John Locke
+- **[GPT-6.3-Astra-P8-10](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: Jean-Jacques Rousseau
+- **[GPT-6.3-Astra-P8-12](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: Jeremy Bentham
+- **[GPT-6.3-Astra-P8-15](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: John Stuart Mill
+- **[GPT-6.3-Astra-P8-16](../brainstorm/GPT-6.3-Astra/initial/P8-philosopher-facts.md)**: Karl Marx
+- **[MuseSpark1.3-P8-1](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: Plato
+- **[MuseSpark1.3-P8-6](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: Thomas Aquinas
+- **[MuseSpark1.3-P8-8](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: Thomas Hobbes
+- **[MuseSpark1.3-P8-9](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: John Locke
+- **[MuseSpark1.3-P8-10](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: Jean-Jacques Rousseau
+- **[MuseSpark1.3-P8-16](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: John Stuart Mill
+- **[MuseSpark1.3-P8-19](../brainstorm/MuseSpark1.3/initial/P8-philosopher-facts.md)**: Simone de Beauvoir
 - **[Opus5.6-c-P8-4](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Seneca (c. 4 BC–AD 65)
 - **[Opus5.6-c-P8-5](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Augustine (354–430)
+- **[Opus5.6-c-P8-6](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Thomas Aquinas (1225–1274)
+- **[Opus5.6-c-P8-8](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Thomas Hobbes (1588–1679)
+- **[Opus5.6-c-P8-9](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: René Descartes (1596–1650)
+- **[Opus5.6-c-P8-11](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: John Locke (1632–1704)
+- **[Opus5.6-c-P8-13](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Jean-Jacques Rousseau (1712–1778)
+- **[Opus5.6-c-P8-16](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: John Stuart Mill (1806–1873)
+- **[Opus5.6-c-P8-17](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Karl Marx (1818–1883)
+- **[Opus5.6-c-P8-18](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Friedrich Nietzsche (1844–1900)
+- **[Opus5.6-c-P8-19](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Jean-Paul Sartre (1905–1980)
+- **[Opus5.6-c-P8-20](../brainstorm/Opus5.6-c/initial/P8-philosopher-facts.md)**: Simone de Beauvoir (1908–1986)
 
-**Nothing said yet** on 58 of 60: GPT-6.3-Astra-P8-1, GPT-6.3-Astra-P8-2, GPT-6.3-Astra-P8-3, GPT-6.3-Astra-P8-4, GPT-6.3-Astra-P8-5, GPT-6.3-Astra-P8-6, GPT-6.3-Astra-P8-7, GPT-6.3-Astra-P8-8, GPT-6.3-Astra-P8-9, GPT-6.3-Astra-P8-10, GPT-6.3-Astra-P8-11, GPT-6.3-Astra-P8-12, GPT-6.3-Astra-P8-13, GPT-6.3-Astra-P8-14, GPT-6.3-Astra-P8-15, GPT-6.3-Astra-P8-16, GPT-6.3-Astra-P8-17, GPT-6.3-Astra-P8-18, GPT-6.3-Astra-P8-19, GPT-6.3-Astra-P8-20, MuseSpark1.3-P8-1, MuseSpark1.3-P8-2, MuseSpark1.3-P8-3, MuseSpark1.3-P8-4, MuseSpark1.3-P8-5, MuseSpark1.3-P8-6, MuseSpark1.3-P8-7, MuseSpark1.3-P8-8, MuseSpark1.3-P8-9, MuseSpark1.3-P8-10, MuseSpark1.3-P8-11, MuseSpark1.3-P8-12, MuseSpark1.3-P8-13, MuseSpark1.3-P8-14, MuseSpark1.3-P8-15, MuseSpark1.3-P8-16, MuseSpark1.3-P8-17, MuseSpark1.3-P8-18, MuseSpark1.3-P8-19, MuseSpark1.3-P8-20, Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-6, Opus5.6-c-P8-7, Opus5.6-c-P8-8, Opus5.6-c-P8-9, Opus5.6-c-P8-10, Opus5.6-c-P8-11, Opus5.6-c-P8-12, Opus5.6-c-P8-13, Opus5.6-c-P8-14, Opus5.6-c-P8-15, Opus5.6-c-P8-16, Opus5.6-c-P8-17, Opus5.6-c-P8-18, Opus5.6-c-P8-19, Opus5.6-c-P8-20
+**Nothing said yet** on 34 of 60: GPT-6.3-Astra-P8-1, GPT-6.3-Astra-P8-3, GPT-6.3-Astra-P8-4, GPT-6.3-Astra-P8-5, GPT-6.3-Astra-P8-7, GPT-6.3-Astra-P8-9, GPT-6.3-Astra-P8-11, GPT-6.3-Astra-P8-13, GPT-6.3-Astra-P8-14, GPT-6.3-Astra-P8-17, GPT-6.3-Astra-P8-18, GPT-6.3-Astra-P8-19, GPT-6.3-Astra-P8-20, MuseSpark1.3-P8-2, MuseSpark1.3-P8-3, MuseSpark1.3-P8-4, MuseSpark1.3-P8-5, MuseSpark1.3-P8-7, MuseSpark1.3-P8-11, MuseSpark1.3-P8-12, MuseSpark1.3-P8-13, MuseSpark1.3-P8-14, MuseSpark1.3-P8-15, MuseSpark1.3-P8-17, MuseSpark1.3-P8-18, MuseSpark1.3-P8-20, Opus5.6-c-P8-1, Opus5.6-c-P8-2, Opus5.6-c-P8-3, Opus5.6-c-P8-7, Opus5.6-c-P8-10, Opus5.6-c-P8-12, Opus5.6-c-P8-14, Opus5.6-c-P8-15
 
 ## P9: Important theologians
 **Stage:** initial
 
+### Upvoted
+- **[GPT-6.3-Astra-P9-3](../brainstorm/GPT-6.3-Astra/initial/P9-theologian-facts.md)**: Augustine of Hippo
+- **[GPT-6.3-Astra-P9-4](../brainstorm/GPT-6.3-Astra/initial/P9-theologian-facts.md)**: Boethius
+- **[GPT-6.3-Astra-P9-17](../brainstorm/GPT-6.3-Astra/initial/P9-theologian-facts.md)**: Martin Luther
+- **[Instinct-P9-16](../brainstorm/Instinct/initial/P9-theologian-facts.md)**: John Calvin
+- **[Opus5.6-c-P9-3](../brainstorm/Opus5.6-c/initial/P9-theologian-facts.md)**: Augustine of Hippo (354–430)
+- **[Opus5.6-c-P9-10](../brainstorm/Opus5.6-c/initial/P9-theologian-facts.md)**: Thomas Aquinas (1225–1274)
+- **[Opus5.6-c-P9-11](../brainstorm/Opus5.6-c/initial/P9-theologian-facts.md)**: Martin Luther (1483–1546)
+- **[Opus5.6-c-P9-14](../brainstorm/Opus5.6-c/initial/P9-theologian-facts.md)**: John Calvin (1509–1564)
+
 ### Downvoted
 - **[Opus5.6-c-P9-8](../brainstorm/Opus5.6-c/initial/P9-theologian-facts.md)**: Joachim of Fiore (c. 1135–1202)
 
-**Nothing said yet** on 61 of 62: GPT-6.3-Astra-P9-1, GPT-6.3-Astra-P9-2, GPT-6.3-Astra-P9-3, GPT-6.3-Astra-P9-4, GPT-6.3-Astra-P9-5, GPT-6.3-Astra-P9-6, GPT-6.3-Astra-P9-7, GPT-6.3-Astra-P9-8, GPT-6.3-Astra-P9-9, GPT-6.3-Astra-P9-10, GPT-6.3-Astra-P9-11, GPT-6.3-Astra-P9-12, GPT-6.3-Astra-P9-13, GPT-6.3-Astra-P9-14, GPT-6.3-Astra-P9-15, GPT-6.3-Astra-P9-16, GPT-6.3-Astra-P9-17, GPT-6.3-Astra-P9-18, GPT-6.3-Astra-P9-19, GPT-6.3-Astra-P9-20, Instinct-P9-1, Instinct-P9-2, Instinct-P9-3, Instinct-P9-4, Instinct-P9-5, Instinct-P9-6, Instinct-P9-7, Instinct-P9-8, Instinct-P9-9, Instinct-P9-10, Instinct-P9-11, Instinct-P9-12, Instinct-P9-13, Instinct-P9-14, Instinct-P9-15, Instinct-P9-16, Instinct-P9-17, Instinct-P9-18, Instinct-P9-19, Instinct-P9-20, Opus5.6-c-P9-1, Opus5.6-c-P9-2, Opus5.6-c-P9-3, Opus5.6-c-P9-4, Opus5.6-c-P9-5, Opus5.6-c-P9-6, Opus5.6-c-P9-7, Opus5.6-c-P9-9, Opus5.6-c-P9-10, Opus5.6-c-P9-11, Opus5.6-c-P9-12, Opus5.6-c-P9-13, Opus5.6-c-P9-14, Opus5.6-c-P9-15, Opus5.6-c-P9-16, Opus5.6-c-P9-17, Opus5.6-c-P9-18, Opus5.6-c-P9-19, Opus5.6-c-P9-20, Opus5.6-c-P9-21, Opus5.6-c-P9-22
+**Nothing said yet** on 53 of 62: GPT-6.3-Astra-P9-1, GPT-6.3-Astra-P9-2, GPT-6.3-Astra-P9-5, GPT-6.3-Astra-P9-6, GPT-6.3-Astra-P9-7, GPT-6.3-Astra-P9-8, GPT-6.3-Astra-P9-9, GPT-6.3-Astra-P9-10, GPT-6.3-Astra-P9-11, GPT-6.3-Astra-P9-12, GPT-6.3-Astra-P9-13, GPT-6.3-Astra-P9-14, GPT-6.3-Astra-P9-15, GPT-6.3-Astra-P9-16, GPT-6.3-Astra-P9-18, GPT-6.3-Astra-P9-19, GPT-6.3-Astra-P9-20, Instinct-P9-1, Instinct-P9-2, Instinct-P9-3, Instinct-P9-4, Instinct-P9-5, Instinct-P9-6, Instinct-P9-7, Instinct-P9-8, Instinct-P9-9, Instinct-P9-10, Instinct-P9-11, Instinct-P9-12, Instinct-P9-13, Instinct-P9-14, Instinct-P9-15, Instinct-P9-17, Instinct-P9-18, Instinct-P9-19, Instinct-P9-20, Opus5.6-c-P9-1, Opus5.6-c-P9-2, Opus5.6-c-P9-4, Opus5.6-c-P9-5, Opus5.6-c-P9-6, Opus5.6-c-P9-7, Opus5.6-c-P9-9, Opus5.6-c-P9-12, Opus5.6-c-P9-13, Opus5.6-c-P9-15, Opus5.6-c-P9-16, Opus5.6-c-P9-17, Opus5.6-c-P9-18, Opus5.6-c-P9-19, Opus5.6-c-P9-20, Opus5.6-c-P9-21, Opus5.6-c-P9-22
 
 ## P10: Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!
+**Stage:** initial
+
+### Upvoted
+- **[Opus5.6-d-P10-3](../brainstorm/Opus5.6-d/initial/P10-diogenes-look.md)**: The Tenant
+  > I think the hermit crab idea is on to something. He should not be muscular; he is a beggar, and this does not look like a lantern.
+
+### Downvoted
+- **[Instinct-P10-4](../brainstorm/Instinct/initial/P10-diogenes-look.md)**: The bought master
+- **[MuseSpark1.3-P10-3](../brainstorm/MuseSpark1.3/initial/P10-diogenes-look.md)**: The beggar-king
+- **[Opus5.6-d-P10-2](../brainstorm/Opus5.6-d/initial/P10-diogenes-look.md)**: The Unburied
+
+### Comments, but no vote
+- **[MuseSpark1.3-P10-1](../brainstorm/MuseSpark1.3/initial/P10-diogenes-look.md)**: The jar tortoise
+  > I like the look of the man, the jar doesn't work
+
+- **[MuseSpark1.3-P10-4](../brainstorm/MuseSpark1.3/initial/P10-diogenes-look.md)**: The dog-rider
+  > I like the look of the man, but dog-rider doesn't work
+
+**Nothing said yet** on 8 of 14: Instinct-P10-1, Instinct-P10-2, Instinct-P10-3, Instinct-P10-5, MuseSpark1.3-P10-2, Opus5.6-d-P10-1, Opus5.6-d-P10-4, Opus5.6-d-P10-5
+
+## P11: What does Seneca look like?
+**Stage:** initial
+
+## P12: What does Augustine look like?
+**Stage:** initial
+
+## P13: What does Boethius look like?
+**Stage:** initial
+
+## P14: What does Thomas Aquinas look like?
+**Stage:** initial
+
+## P15: What does Martin Luther look like?
+**Stage:** initial
+
+## P16: What does John Calvin look like?
+**Stage:** initial
+
+## P17: What does Thomas Hobbes look like?
+**Stage:** initial
+
+## P18: What does René Descartes look like?
+**Stage:** initial
+
+## P19: What does John Locke look like?
+**Stage:** initial
+
+## P20: What does Jean-Jacques Rousseau look like?
+**Stage:** initial
+
+## P21: What does Jeremy Bentham look like?
+**Stage:** initial
+
+## P22: What does John Stuart Mill look like?
+**Stage:** initial
+
+## P23: What does Karl Marx look like?
+**Stage:** initial
+
+## P24: What does Friedrich Nietzsche look like?
+**Stage:** initial
+
+## P25: What does Jean-Paul Sartre look like?
+**Stage:** initial
+
+## P26: What does Simone de Beauvoir look like?
 **Stage:** initial
 
 ## Votes on ideas that are gone
