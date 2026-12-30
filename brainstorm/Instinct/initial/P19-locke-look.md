@@ -26,3 +26,35 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 **In a fight.** Fences spring up and cut the field into lots. Inside his own he cannot be harmed.
 
 Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a tall gaunt surveyor in a 17th century long coat hung with sealed parchment deeds, driving a wooden stake into the ground with a mallet, sharp living hedge fences erupting from the earth around him, measuring chain over his shoulder.
+
+## Part B: different from what's here
+**Read for this:** `Opus5.6-e/initial/P19-*.md` (its look lines) and my Part A.
+
+### Instinct-P19-3: The understanding's dark room
+**In one sentence:** a walking closed cabinet on a physician's legs with one small hole that casts pictures inside, his eyes peering from the slot.
+
+**Differs from:** No blank skin, horse, tortoise or paper knight. It takes his own picture of the mind as a dark closet with a small opening.
+
+![Instinct-P19-3](images/P19-3.jpg)
+
+**Why.** He likened the understanding to a closet shut from light with little openings *(documented†)*. The bad side: whoever stands at the hole chooses what he learns.
+
+**In a fight.** Nothing hurts him that he hasn't seen. Cover the hole and he is stuck with old ideas.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a tall wooden camera obscura cabinet walking on thin black-stockinged legs with buckled shoes, a single brass lens aperture, its door ajar showing upside-down glowing images inside and watchful eyes.
+
+### Instinct-P19-4: The appeal to heaven
+**In one sentence:** a thin doctor in exile in a half mask, holding a surgeon's knife and a red revolutionary banner, a musket on his back.
+
+**Differs from:** Earlier looks are property and the blank mind. This is the right to rebel, and the man who hid his authorship.
+
+![Instinct-P19-4](images/P19-4.jpg)
+
+**Why.** He said a wronged people with no judge may appeal to heaven, meaning arms *(documented†)*. He fled to Holland and published the Treatises without his name *(documented†)*.
+
+**In a fight.** He is weak until a ruler breaks trust, then very strong. A just ruler leaves him with nothing.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a gaunt long-haired 17th century physician in a travel cloak wearing a plain half mask, holding a surgical lancet in one hand and raising a large billowing blank red banner, musket on his back.
+
+## My favourite
+`Instinct-P19-1`. The blank slate with one mark that won't rub off does the most with the least.

@@ -26,3 +26,35 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 **In a fight.** The overman fights and cannot lose while Nietzsche scorns pity. Show him something suffering and it folds back in.
 
 Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a frail man with a huge moustache in a white nightshirt embracing the neck of a pale ghostly carriage horse, a gigantic muscular winged radiant version of himself bursting out of his back holding a hammer.
+
+## Part B: different from what's here
+**Read for this:** `Opus5.6-e/initial/P24-*.md` (its look lines) and my Part A.
+
+### Instinct-P24-3: The wanderer and his shadow
+**In one sentence:** a half-blind walker with a parasol-sword on a mountain of nothing, his long shadow standing up and arguing with him.
+
+**Differs from:** No lion-man, split god, horse or child. This is the sick, solitary walker who wrote while hiking.
+
+![Instinct-P24-3](images/P24-3.jpg)
+
+**Why.** He wrote The Wanderer and His Shadow and walked for hours despite migraines and poor sight *(documented†)*. The bad side: he ends with only himself to talk to.
+
+**In a fight.** The shadow fights where he can't see. At noon it shrinks and he is alone.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a lone hiker with an enormous drooping moustache, thick dark glasses and a long traveling coat, holding a sharpened parasol like a sword, his own black shadow standing up behind him as a separate figure gesturing in argument.
+
+### Instinct-P24-4: The mask that signs letters
+**In one sentence:** a gaunt man wearing a tower of stacked masks, a horned god on top, scribbling notes.
+
+**Differs from:** Nothing earlier is about the collapse or the masks.
+
+![Instinct-P24-4](images/P24-4.jpg)
+
+**Why.** Every profound spirit needs a mask *(documented†)*. His last letters were signed Dionysus or The Crucified *(documented†)*.
+
+**In a fight.** Each mask fights differently. Break the last and there's a sick man who needs care, and hitting him wins nothing.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a gaunt man with a huge moustache in a dark suit balancing a tall stack of theatrical masks on his head topped by a horned vine-crowned god mask, clutching many loose letters.
+
+## My favourite
+`Instinct-P24-1`. A camel's load, a lion and a child in one picture gives the fight three stages.

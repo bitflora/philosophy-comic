@@ -26,3 +26,35 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 **In a fight.** She frees enemies from their roles one at a time and they stop fighting for him. Those who want their chains are beyond her.
 
 Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): an elegant French woman in a turban seated cross-legged on a flying round marble cafe table with a coffee cup, surrounded by a swarm of manuscript pages and long sharp fountain pens flying like lances.
+
+## Part B: different from what's here
+**Read for this:** `Opus5.6-e/initial/P26-*.md` (its look lines) and my Part A. My Part A landed near `Opus5.6-e-P26-1` (out of the doll).
+
+### Instinct-P26-3: The alpine walker
+**In one sentence:** a sturdy woman in turban, sandals and hiking dress, striding with a rope over her shoulder that ties her to a chain of others climbing behind.
+
+**Differs from:** No doll, beaver or household armour. It is her huge solo walks and her idea that freedom is shared.
+
+![Instinct-P26-3](images/P26-3.jpg)
+
+**Why.** She went on very long hikes alone as a young teacher *(documented†)* and wrote that to will oneself free is to will others free *(documented†)*.
+
+**In a fight.** She hauls the fallen up. A climber who will not move drags her down.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a sturdy determined woman with dark hair wrapped in a turban, espadrilles, blouse and hiking skirt, striding uphill with a thick rope over her shoulder linked to three small climbers behind her.
+
+### Instinct-P26-4: The knight of old age
+**In one sentence:** a very old queen in armour of mirrors and a turban, fighting with a walking cane-sword, unhidden wrinkles.
+
+**Differs from:** All earlier looks are about womanhood. This takes her late book on old age.
+
+![Instinct-P26-4](images/P26-4.jpg)
+
+**Why.** She wrote The Coming of Age on how societies discard the old *(documented†)*, and A Very Easy Death on her mother's dying *(documented†)*.
+
+**In a fight.** She makes a foe see himself at eighty. The very young don't believe it and are unaffected.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a very old wrinkled woman with a proud posture, hair in a turban, wearing armor made of small hand mirrors, fencing with a slender cane sword.
+
+## My favourite
+`Instinct-P26-1`, though `Opus5.6-e-P26-1` came to the doll as well.

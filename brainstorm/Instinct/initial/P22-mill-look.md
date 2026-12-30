@@ -26,3 +26,35 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 **In a fight.** Inside a circle you are untouchable, including from his own help. A man destroying only himself cannot be saved.
 
 Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a Victorian gentleman with side whiskers in a black frock coat, swinging a cane that traces glowing golden protective circles on the ground around several small standing people, fencing pose.
+
+## Part B: different from what's here
+**Read for this:** `Opus5.6-e/initial/P22-*.md` (its look lines) and my Part A.
+
+### Instinct-P22-3: The pig and the philosopher
+**In one sentence:** a grave Victorian riding a huge contented pig, leaning away from it toward a volume of poems held up on a stick.
+
+**Differs from:** No cage, tree, two authors, child engine or circles. It's his claim that some pleasures are higher.
+
+![Instinct-P22-3](images/P22-3.jpg)
+
+**Why.** Better to be Socrates dissatisfied than a fool satisfied *(documented†, in substance)*. The bad side: someone has to say which pleasures are higher.
+
+**In a fight.** The pig charges; the poem steers. Let him drop the book and the pig decides.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a grave balding Victorian gentleman with side whiskers in a black frock coat riding sideways on an enormous contented pink pig, holding a book of poetry dangling ahead on a stick.
+
+### Instinct-P22-4: The hundred voices
+**In one sentence:** a thin statesman whose coat bristles with brass speaking trumpets, each with a different mouth, including one he holds nearest.
+
+**Differs from:** Nothing earlier is about free speech, the centre of On Liberty.
+
+![Instinct-P22-4](images/P22-4.jpg)
+
+**Why.** If all but one agreed, silencing the one would still be wrong *(documented†)*. He sat in Parliament *(documented†)*.
+
+**In a fight.** He grows stronger with every opponent who speaks. Silence in a room starves him.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a thin Victorian parliamentarian with side whiskers, his long coat covered in many brass speaking trumpets pointing outward, each with a different open mouth inside, holding one trumpet to his ear.
+
+## My favourite
+`Instinct-P22-2`. A circle that protects you even from help is a fight rule and a city in one.

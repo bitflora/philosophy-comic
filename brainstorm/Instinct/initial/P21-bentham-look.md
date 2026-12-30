@@ -26,3 +26,35 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 **In a fight.** Anyone in the ring behaves as if watched, even when the windows are dark. Someone who stops caring is free.
 
 Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): an old English gentleman with long white hair wearing an enormous tall top hat shaped like a circular prison watchtower with dark windows and a searchlight, a floating ring of small barred cells orbiting around his waist.
+
+## Part B: different from what's here
+**Read for this:** `Opus5.6-e/initial/P21-*.md` (its look lines) and my Part A. My Part A shares the auto-icon and the prison tower with `Opus5.6-e-P21-1`.
+
+### Instinct-P21-3: The calculating centipede
+**In one sentence:** a long-bodied old reformer with many writing hands, clicking an abacus spine, ink trailing.
+
+**Differs from:** No skeleton, tower, puppet or cat. This is the man who wrote endlessly and classified everything.
+
+![Instinct-P21-3](images/P21-3.jpg)
+
+**Why.** He left a huge mass of manuscripts and coined words such as "international" *(documented†)*. He argued early for decriminalising same-sex acts *(documented†)*. The bad side: everything becomes a column.
+
+**In a fight.** Each hand drafts a rule that binds. Ask him to measure a thing with no unit and the hands tangle.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a kindly long-white-haired old man whose torso stretches into a long segmented body like a centipede with many coated arms, each writing with a quill, wooden abacus beads along its spine.
+
+### Instinct-P21-4: The kite-and-teapot hermit
+**In one sentence:** a spry old man jogging in a straw hat, a teapot named Dick on his belt, throwing weighted dice that each show a face, smiling or weeping.
+
+**Differs from:** `Opus5.6-e-P21-3` is a cat rider. This one is the odd, playful old man and the dice of consequences.
+
+![Instinct-P21-4](images/P21-4.jpg)
+
+**Why.** He called his teapot Dick and jogged in old age *(documented†)*. The bad side: he once proposed ways of confining the poor in workhouses *(documented†)*.
+
+**In a fight.** The dice add up pleasure and pain and the total happens. He accepts a loss to himself without complaint.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared manga, plain-white, full-figure style line): a spry jogging elderly man with long white hair and wide straw hat in a brown tailcoat, a small teapot hanging from his belt, tossing large ivory dice carved with smiling and weeping faces.
+
+## My favourite
+`Instinct-P21-1`, though `Opus5.6-e-P21-1` also used the auto-icon. Of the ones only I have, `Instinct-P21-4`.
