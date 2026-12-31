@@ -26,7 +26,7 @@ His final decisions on the points in [OPEN.md](OPEN.md), written here by the [re
 | # | Point | Decision | Date |
 |---|---|---|---|
 | **D45** | P1 | Chosen: `MuseSpark1.3-P1-R2` (The fancy coat). "This is intended as the final decision for the Seeker's appearance and will be used as the reference throughout comic generation." The pictures and the written spec are in [`reference/seeker/`](reference/seeker/README.md) | 2026-12-28 |
-| **D46** | P4 | Chosen: `MuseSpark1.3-P4-2` (The field naturalist) | 2026-12-28 |
+| **D46** | P4 | **Reopened 2026-12-31.** Chosen: `MuseSpark1.3-P4-2` (The field naturalist) | 2026-12-28 |
 | **D47** | P2 | **Replaced by D48.** Chosen: `Instinct-P2-F1` (Pheme, side on) | 2026-12-29 |
 | **D48** | P2 | Chosen: `Instinct-P2-F1` (Pheme, side on) + `Instinct-P2-F2` (Pheme, grown-up Skia) | 2026-12-29 |
 | **D49** | P3 | Chosen: `Instinct-P3-R1` (The broad driver). "Your Plato look is the winner." | 2026-12-29 |

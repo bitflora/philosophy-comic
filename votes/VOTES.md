@@ -194,7 +194,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 5 of 9: Instinct-P7-R1, Instinct-P7-R2, Instinct-P7-R3, Opus5.6-b-P3-R1, Opus5.6-P3-7
 
 ## P4: What does Aristotle look like?
-**Stage:** decided (D46)
+**Stage:** refinement
 
 ### On the whole point
 > "Our Aristotle is a sort of steampunk doctor character, with robot arms coming out his back. Draw a few possible looks for him." *(in Instinct's file)*
@@ -210,13 +210,21 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 ### Upvoted
 - **[MuseSpark1.3-P4-R1](../brainstorm/MuseSpark1.3/review/P4-aristotle-look.md)**: MuseSpark1.3-P4-R1
 - **[MuseSpark1.3-P4-2](../brainstorm/MuseSpark1.3/initial/P4-aristotle-look.md)**: The field naturalist
+  > The robot arms holding specimens are great, and it is consistent that he is also using his real arms; Aristotle had so much to do. Can we get his face to match known depictions better?
+
   > "Aristotle 2 is perfect."
+
+- **[MuseSpark1.3-P4-3](../brainstorm/MuseSpark1.3/initial/P4-aristotle-look.md)**: The logician
+  > I like the concept of a chest of apothecary drawers, but the other drawings had better robot arms.
 
 - **[Opus5.6-b-P4-1](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: Four arms, four causes
 - **[Opus5.6-b-P4-3](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: The walking cabinet
   > Interesting concept, it does help get across his collector aspect well.
 
 ### Downvoted
+- **[Instinct-P4-R1](../brainstorm/Instinct/review/P4-aristotle-look.md)**: The examination
+  > his arms look cut off
+
 - **[Opus5.6-P4-1](../brainstorm/Opus5.6/initial/P4-aristotle-look.md)**: Dandy
 - **[Opus5.6-P4-4](../brainstorm/Opus5.6/initial/P4-aristotle-look.md)**: Anatomist
 - **[Opus5.6-b-P4-2](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: The doctor from the tide pool
@@ -224,7 +232,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 
 - **[Opus5.6-b-P4-4](../brainstorm/Opus5.6-b/initial/P4-aristotle-look.md)**: The arms that belonged to other people
 
-**Nothing said yet** on 13 of 21: Instinct-P4-R1, Opus5.6-b-P4-R1, GeminiHelium-P4-1, GeminiHelium-P4-2, GeminiHelium-P4-3, GeminiHelium-P4-4, MuseSpark1.3-P4-1, MuseSpark1.3-P4-3, Opus5.6-P4-2, Opus5.6-P4-3, Opus5.6-P4-5, Opus5.6-P4-6, Opus5.6-b-P4-5
+**Nothing said yet** on 11 of 21: Opus5.6-b-P4-R1, GeminiHelium-P4-1, GeminiHelium-P4-2, GeminiHelium-P4-3, GeminiHelium-P4-4, MuseSpark1.3-P4-1, Opus5.6-P4-2, Opus5.6-P4-3, Opus5.6-P4-5, Opus5.6-P4-6, Opus5.6-b-P4-5
 
 ## P6: Sketch the plot of the first chapter.
 **Stage:** initial
@@ -296,7 +304,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 53 of 62: GPT-6.3-Astra-P9-1, GPT-6.3-Astra-P9-2, GPT-6.3-Astra-P9-5, GPT-6.3-Astra-P9-6, GPT-6.3-Astra-P9-7, GPT-6.3-Astra-P9-8, GPT-6.3-Astra-P9-9, GPT-6.3-Astra-P9-10, GPT-6.3-Astra-P9-11, GPT-6.3-Astra-P9-12, GPT-6.3-Astra-P9-13, GPT-6.3-Astra-P9-14, GPT-6.3-Astra-P9-15, GPT-6.3-Astra-P9-16, GPT-6.3-Astra-P9-18, GPT-6.3-Astra-P9-19, GPT-6.3-Astra-P9-20, Instinct-P9-1, Instinct-P9-2, Instinct-P9-3, Instinct-P9-4, Instinct-P9-5, Instinct-P9-6, Instinct-P9-7, Instinct-P9-8, Instinct-P9-9, Instinct-P9-10, Instinct-P9-11, Instinct-P9-12, Instinct-P9-13, Instinct-P9-14, Instinct-P9-15, Instinct-P9-17, Instinct-P9-18, Instinct-P9-19, Instinct-P9-20, Opus5.6-c-P9-1, Opus5.6-c-P9-2, Opus5.6-c-P9-4, Opus5.6-c-P9-5, Opus5.6-c-P9-6, Opus5.6-c-P9-7, Opus5.6-c-P9-9, Opus5.6-c-P9-12, Opus5.6-c-P9-13, Opus5.6-c-P9-15, Opus5.6-c-P9-16, Opus5.6-c-P9-17, Opus5.6-c-P9-18, Opus5.6-c-P9-19, Opus5.6-c-P9-20, Opus5.6-c-P9-21, Opus5.6-c-P9-22
 
 ## P10: Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!
-**Stage:** initial
+**Stage:** review
 
 ### Upvoted
 - **[Opus5.6-d-P10-3](../brainstorm/Opus5.6-d/initial/P10-diogenes-look.md)**: The Tenant
@@ -305,6 +313,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 ### Downvoted
 - **[Instinct-P10-4](../brainstorm/Instinct/initial/P10-diogenes-look.md)**: The bought master
 - **[MuseSpark1.3-P10-3](../brainstorm/MuseSpark1.3/initial/P10-diogenes-look.md)**: The beggar-king
+- **[Opus5.6-d-P10-1](../brainstorm/Opus5.6-d/initial/P10-diogenes-look.md)**: Plato's Man
 - **[Opus5.6-d-P10-2](../brainstorm/Opus5.6-d/initial/P10-diogenes-look.md)**: The Unburied
 
 ### Comments, but no vote
@@ -314,55 +323,91 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[MuseSpark1.3-P10-4](../brainstorm/MuseSpark1.3/initial/P10-diogenes-look.md)**: The dog-rider
   > I like the look of the man, but dog-rider doesn't work
 
-**Nothing said yet** on 8 of 14: Instinct-P10-1, Instinct-P10-2, Instinct-P10-3, Instinct-P10-5, MuseSpark1.3-P10-2, Opus5.6-d-P10-1, Opus5.6-d-P10-4, Opus5.6-d-P10-5
+**Nothing said yet** on 7 of 14: Instinct-P10-1, Instinct-P10-2, Instinct-P10-3, Instinct-P10-5, MuseSpark1.3-P10-2, Opus5.6-d-P10-4, Opus5.6-d-P10-5
 
 ## P11: What does Seneca look like?
 **Stage:** initial
 
+### Upvoted
+- **[MuseSpark1.3-P11-1](../brainstorm/MuseSpark1.3/initial/P11-seneca-look.md)**: The marble stoic
+- **[Opus5.6-e-P11-1](../brainstorm/Opus5.6-e/initial/P11-seneca-look.md)**: Already Broken
+
+**Nothing said yet** on 6 of 8: Instinct-P11-1, Instinct-P11-2, Instinct-P11-3, Instinct-P11-4, Opus5.6-e-P11-2, Opus5.6-e-P11-3
+
 ## P12: What does Augustine look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P12-1, Instinct-P12-2, Instinct-P12-3, Instinct-P12-4, MuseSpark1.3-P12-1, Opus5.6-e-P12-1, Opus5.6-e-P12-2, Opus5.6-e-P12-3
 
 ## P13: What does Boethius look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P13-1, Instinct-P13-2, Instinct-P13-3, Instinct-P13-4, MuseSpark1.3-P13-1, Opus5.6-e-P13-1, Opus5.6-e-P13-2, Opus5.6-e-P13-3
 
 ## P14: What does Thomas Aquinas look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P14-1, Instinct-P14-2, Instinct-P14-3, Instinct-P14-4, MuseSpark1.3-P14-1, Opus5.6-e-P14-1, Opus5.6-e-P14-2, Opus5.6-e-P14-3
 
 ## P15: What does Martin Luther look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P15-1, Instinct-P15-2, Instinct-P15-3, Instinct-P15-4, MuseSpark1.3-P15-1, Opus5.6-e-P15-1, Opus5.6-e-P15-2, Opus5.6-e-P15-3
 
 ## P16: What does John Calvin look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P16-1, Instinct-P16-2, Instinct-P16-3, Instinct-P16-4, MuseSpark1.3-P16-1, Opus5.6-e-P16-1, Opus5.6-e-P16-2, Opus5.6-e-P16-3
 
 ## P17: What does Thomas Hobbes look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P17-1, Instinct-P17-2, Instinct-P17-3, Instinct-P17-4, MuseSpark1.3-P17-1, Opus5.6-e-P17-1, Opus5.6-e-P17-2, Opus5.6-e-P17-3
 
 ## P18: What does René Descartes look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P18-1, Instinct-P18-2, Instinct-P18-3, Instinct-P18-4, MuseSpark1.3-P18-1, Opus5.6-e-P18-1, Opus5.6-e-P18-2, Opus5.6-e-P18-3
 
 ## P19: What does John Locke look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P19-1, Instinct-P19-2, Instinct-P19-3, Instinct-P19-4, MuseSpark1.3-P19-1, Opus5.6-e-P19-1, Opus5.6-e-P19-2, Opus5.6-e-P19-3
 
 ## P20: What does Jean-Jacques Rousseau look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P20-1, Instinct-P20-2, Instinct-P20-3, Instinct-P20-4, MuseSpark1.3-P20-1, Opus5.6-e-P20-1, Opus5.6-e-P20-2, Opus5.6-e-P20-3
 
 ## P21: What does Jeremy Bentham look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P21-1, Instinct-P21-2, Instinct-P21-3, Instinct-P21-4, MuseSpark1.3-P21-1, Opus5.6-e-P21-1, Opus5.6-e-P21-2, Opus5.6-e-P21-3
 
 ## P22: What does John Stuart Mill look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P22-1, Instinct-P22-2, Instinct-P22-3, Instinct-P22-4, MuseSpark1.3-P22-1, Opus5.6-e-P22-1, Opus5.6-e-P22-2, Opus5.6-e-P22-3
 
 ## P23: What does Karl Marx look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P23-1, Instinct-P23-2, Instinct-P23-3, Instinct-P23-4, MuseSpark1.3-P23-1, Opus5.6-e-P23-1, Opus5.6-e-P23-2, Opus5.6-e-P23-3
 
 ## P24: What does Friedrich Nietzsche look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P24-1, Instinct-P24-2, Instinct-P24-3, Instinct-P24-4, MuseSpark1.3-P24-1, Opus5.6-e-P24-1, Opus5.6-e-P24-2, Opus5.6-e-P24-3
 
 ## P25: What does Jean-Paul Sartre look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P25-1, Instinct-P25-2, Instinct-P25-3, Instinct-P25-4, MuseSpark1.3-P25-1, Opus5.6-e-P25-1, Opus5.6-e-P25-2, Opus5.6-e-P25-3
 
 ## P26: What does Simone de Beauvoir look like?
-**Stage:** initial
+**Stage:** review
+
+**Nothing said yet** on 8 of 8: Instinct-P26-1, Instinct-P26-2, Instinct-P26-3, Instinct-P26-4, MuseSpark1.3-P26-1, Opus5.6-e-P26-1, Opus5.6-e-P26-2, Opus5.6-e-P26-3
 
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4

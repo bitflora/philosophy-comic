@@ -8,27 +8,27 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | **P2** | "What does his dog look like, and what is her name?" | `P2-dog.md` | yes | decided (D48) |
 | **P3** | What does Plato look like normally? | `P3-plato-look.md` | yes | decided (D49) |
 | **P7** | What does Plato look like in his luchador form? | `P7-plato-luchador.md` | yes | review |
-| **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | decided (D46) |
+| **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | refinement |
 | **P6** | "Sketch the plot of the first chapter." | `P6-chapter-1-plot.md` | no | initial |
 | **P8** | "20 important Western philosophers" | `P8-philosopher-facts.md` | no | initial |
 | **P9** | "Important theologians" | `P9-theologian-facts.md` | no | initial |
-| **P10** | "Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!" | `P10-diogenes-look.md` | yes | initial |
+| **P10** | "Draw a fantastical Diogenes. He must carry a lantern, everything else is open. Be creative!" | `P10-diogenes-look.md` | yes | review |
 | **P11** | What does Seneca look like? | `P11-seneca-look.md` | yes | initial |
-| **P12** | What does Augustine look like? | `P12-augustine-look.md` | yes | initial |
-| **P13** | What does Boethius look like? | `P13-boethius-look.md` | yes | initial |
-| **P14** | What does Thomas Aquinas look like? | `P14-aquinas-look.md` | yes | initial |
-| **P15** | What does Martin Luther look like? | `P15-luther-look.md` | yes | initial |
-| **P16** | What does John Calvin look like? | `P16-calvin-look.md` | yes | initial |
-| **P17** | What does Thomas Hobbes look like? | `P17-hobbes-look.md` | yes | initial |
-| **P18** | What does René Descartes look like? | `P18-descartes-look.md` | yes | initial |
-| **P19** | What does John Locke look like? | `P19-locke-look.md` | yes | initial |
-| **P20** | What does Jean-Jacques Rousseau look like? | `P20-rousseau-look.md` | yes | initial |
-| **P21** | What does Jeremy Bentham look like? | `P21-bentham-look.md` | yes | initial |
-| **P22** | What does John Stuart Mill look like? | `P22-mill-look.md` | yes | initial |
-| **P23** | What does Karl Marx look like? | `P23-marx-look.md` | yes | initial |
-| **P24** | What does Friedrich Nietzsche look like? | `P24-nietzsche-look.md` | yes | initial |
-| **P25** | What does Jean-Paul Sartre look like? | `P25-sartre-look.md` | yes | initial |
-| **P26** | What does Simone de Beauvoir look like? | `P26-beauvoir-look.md` | yes | initial |
+| **P12** | What does Augustine look like? | `P12-augustine-look.md` | yes | review |
+| **P13** | What does Boethius look like? | `P13-boethius-look.md` | yes | review |
+| **P14** | What does Thomas Aquinas look like? | `P14-aquinas-look.md` | yes | review |
+| **P15** | What does Martin Luther look like? | `P15-luther-look.md` | yes | review |
+| **P16** | What does John Calvin look like? | `P16-calvin-look.md` | yes | review |
+| **P17** | What does Thomas Hobbes look like? | `P17-hobbes-look.md` | yes | review |
+| **P18** | What does René Descartes look like? | `P18-descartes-look.md` | yes | review |
+| **P19** | What does John Locke look like? | `P19-locke-look.md` | yes | review |
+| **P20** | What does Jean-Jacques Rousseau look like? | `P20-rousseau-look.md` | yes | review |
+| **P21** | What does Jeremy Bentham look like? | `P21-bentham-look.md` | yes | review |
+| **P22** | What does John Stuart Mill look like? | `P22-mill-look.md` | yes | review |
+| **P23** | What does Karl Marx look like? | `P23-marx-look.md` | yes | review |
+| **P24** | What does Friedrich Nietzsche look like? | `P24-nietzsche-look.md` | yes | review |
+| **P25** | What does Jean-Paul Sartre look like? | `P25-sartre-look.md` | yes | review |
+| **P26** | What does Simone de Beauvoir look like? | `P26-beauvoir-look.md` | yes | review |
 
 **P11 to P26 were added on 29 Dec 2026,** when the author said: "Gather a unique list of all the philosophers and theologians I've upvoted, then make a brainstorm entry for images of each one". The wording of the questions is ours.
 - They're the people he had upvoted in P8 and P9 by then, each listed once, in order of birth. Augustine and Aquinas were upvoted in both.
