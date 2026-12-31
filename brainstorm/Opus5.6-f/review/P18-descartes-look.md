@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. His notes for later chapters say: "Throw it all out and start from the beginning." R2 is that line as a body.
+## The author's notes
+His notes for later chapters say: "Throw it all out and start from the beginning." R2 is that line as a body.
 
 ## Comments on the others
 | Item | What works | What doesn't |

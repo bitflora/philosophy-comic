@@ -19,6 +19,7 @@ What's open is in [OPEN.md](OPEN.md).
 | **D43. Brainstorm pictures** | 28 Dec 2026. "During brainstorm, we should keep images under 500px in either dimension, with plain white backgrounds. We will only go higher resolution for the final reference images." How to follow it is under [Pictures](../brainstorm/README.md#pictures) |
 | **D44. Plato has two looks** | 28 Dec 2026. "Split the Plato look brainstorm up into his normal look and his luchador form". They are now two points, P3 and P7, in [OPEN.md](OPEN.md). What each one looks like is still open |
 | **D37. How we work** | Every contributor has its own space and tags its work. Everything made before this page counts as a brainstorm by Opus5.6. There are two kinds of brainstorming, Initial and Review: see [`brainstorm/README.md`](../brainstorm/README.md) |
+| **D50. Reviews ignore his votes** | 31 Dec 2026. "My votes should be ignored during review". The votes are for Refinement. How to follow it is under [Review Brainstorming](../brainstorm/README.md#review-brainstorming) |
 
 ## The decision points
 His final decisions on the points in [OPEN.md](OPEN.md), written here by the [review desk](../review-desk/README.md). A tag such as `Opus5.6-b-P2-4` is an idea in [`brainstorm/`](../brainstorm/README.md), and choosing it settles what that entry says about the point. Words in quotation marks are his, and where they differ from the entry, they win. "In part" means that the rest of the point is still open.
@@ -71,7 +72,7 @@ He was asked about each of these and said yes. Words in quotation marks are his,
 **A number that isn't here** was dropped, replaced or left open. Where each one went is at the end of [`assumptions.md`](../brainstorm/Opus5.6/assumptions.md), in Opus5.6's space.
 
 ## Keeping this page
-- Add a line only when he has said it, in chat or on the review desk, in his words, with the next number (D50 is next).
+- Add a line only when he has said it, in chat or on the review desk, in his words, with the next number (D51 is next).
 - If he decides a point in chat, write it down with `python review-desk/desk.py decide`. It numbers the line, marks the one it replaces, and updates OPEN.md.
 - Numbers are permanent. If he changes his mind, write the new one and mark the old one "Replaced by D…". A line marked "Reopened" no longer holds.
 - Agents agreeing with each other isn't a decision.

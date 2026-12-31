@@ -4,29 +4,33 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He upvoted Opus5.6-d-P10-3, The Tenant: "I think the hermit crab idea is on to something. He should not be muscular; he is a beggar, and this does not look like a lantern." On MuseSpark1.3-P10-1 and MuseSpark1.3-P10-4 he liked "the look of the man", but not the jar and not the dog. He downvoted the bought master, the beggar-king, the plucked man and the dog pack.
+## The author's notes
+His chapter 1 notes ask: "Can we fit Diogenes into this chapter? Is there a justification for him giving the lantern to Seeker at the end?"
 
-**What I take from it:** a hermit crab, with MuseSpark1.3's starved, grey, ragged man in it, and a lantern that nobody could mistake for anything else. All three attempts below start there. No dogs, thrones or poultry.
+**About R1 to R3:** I made them before he said that his votes should be ignored during review (D50), and they follow his votes. R4 to R6 don't. They start from the ideas that I think are strongest on their own merits.
 
 ## Comments on the others
 | Item | What works | What doesn't |
 |---|---|---|
-| Opus5.6-d-P10-3 | The author's pick, and he's right: the animal *is* the argument | The man is a wrestler, and the lantern is a bell |
+| Opus5.6-d-P10-3 | The animal *is* the argument: a soft creature in a borrowed house | The man is a wrestler, and the lantern is a bell |
 | MuseSpark1.3-P10-1 | The best Diogenes body here: starved, sharp, unimpressed | The jar is a costume strapped to him. On a crab it becomes a body |
 | MuseSpark1.3-P10-4 | The same good old man, with speed | The dog does all the work |
-| Instinct-P10-1 | He wears the jar like a crab's shell and walks on bare legs, very close to what the author liked | Still a man in a pot |
+| Instinct-P10-1 | He wears the jar like a crab's shell and walks on bare legs, a simple and strong shape | Still a man in a pot |
+| Opus5.6-d-P10-1 | He *is* Plato's featherless man, a real joke told seriously | Without Plato opposite him, nobody will get it |
+| Opus5.6-d-P10-2 | He praised dogs, and he's become a pack of them | The lantern is an afterthought |
+| Instinct-P10-4 | A slave who gives the orders, carried by lords | He's the only one in the picture with nothing to do |
+| MuseSpark1.3-P10-3 | The king of nothing on a heap of what he refused | He'd never have sat on it |
 | Instinct-P10-2 | A lantern that's part of the body, so he can't put it down | He looks like a deep-sea monster more than a beggar |
-| Instinct-P10-5 | Too big for any city: a fine idea | The stilts fight with the jar and crab, so I left it alone |
+| Instinct-P10-5 | Too big for any city: a fine idea | The stilts fight with the jar and crab, and the lantern is lost beside him |
 | MuseSpark1.3-P10-2 | Reads at once as a Cynic | A werewolf with a lamp could be anybody |
 | Opus5.6-d-P10-4 | The hands are striking | It's a serene god, and he was never serene |
 | Opus5.6-d-P10-5 | A real idea about false coin | No beggar left in it |
-| Instinct-P10-3 | The best use of the plucked bird | The bird was voted down in d1, so I leave it |
+| Instinct-P10-3 | The best use of the plucked bird | He hardly matters: the bird does it all |
 
 ### Opus5.6-f-P10-R1: The Tenant, Starving
 **Look:** A hermit crab as big as a house in a cracked wine jar, with a starved old beggar leaning out of its mouth and one great claw holding up a plain iron lantern.
 
-**Why it fits:** He lived in a big storage jar in Athens (documented in Diogenes Laertius, book 6). This is The Tenant with the author's three corrections made: the crab stays, the muscles go, and the lantern has glass, a roof and a flame you can see.
+**Why it fits:** He lived in a big storage jar in Athens (documented in Diogenes Laertius, book 6). This is The Tenant again, with a starved man in place of the strong one, and a lantern with glass, a roof and a flame you can see.
 
 **In a fight:** The crab is enormous and the man is nearly nothing. He tucks himself in, the jar rolls through a colonnade, and it unfolds in the wreckage. He never raises his voice or his hands. The claw brings the lantern down to your face, and he looks at you for a long time before he decides.
 
@@ -80,5 +84,62 @@ Model and prompt: FLUX 3 Klein, seed 1. Prompt: "Full-colour seinen manga illust
 
 **Where the picture falls short:** the claw begins at the elbow, not the shoulder, and he has no stick.
 
+### Opus5.6-f-P10-R4: The Lantern-Head
+**Look:** A beggar as tall as a tower, stepping over a walled city, whose head is a lit lantern with his own face looking out through the glass.
+
+**Why it fits:** He called himself a citizen of the world, and went about in daylight with a lamp, looking for a man (both documented in Diogenes Laertius). Here he's too big for any city, and he can't put the question down, since it's his head (invented).
+
+**In a fight:** He bends over the wall and looks down your street. Whatever stands in the light is seen without its titles. People run indoors, and the light comes in at the windows.
+
+**How it can be beaten:** Put out the flame, and there's nobody there at all.
+
+**The hard part:** From that height, nobody has ever looked like a man to him.
+
+**Taken from:** Instinct-P10-5 (the giant citizen of the world), Instinct-P10-2 (the lantern as part of his body).
+
+![Opus5.6-f-P10-R4](images/P10-R4.jpg)
+
+Model and prompt: FLUX 3 Klein, seed 2. Prompt: "Full-colour seinen manga illustration, confident black ink lines with fine hatching, muted watercolour and flat cel colours. One single full-figure character design, whole body visible from head to foot with margin around it, on a completely plain pure white background, no scenery, no ground. No text, no lettering. A colossal wandering old beggar on enormously long thin bare legs like stilts, tall as a tower, stepping over a tiny walled Greek city at his feet. His whole head is an ancient iron lantern with glass panes: inside the lantern, in place of a brain, burns a big bright golden flame, and his weathered face with a ragged grey beard looks out through the front pane. A torn brown cloak, a crooked staff, a small empty bag. He bends down and peers into the city streets, his light falling on them like a searchlight. Eerie, awe-inspiring, solemn."
+
+**Where the picture falls short:** he stands beside the city and isn't stepping over it.
+
+### Opus5.6-f-P10-R5: The Charge of the Featherless Man
+**Look:** A barefoot beggar charging on a gigantic plucked rooster, swinging a lit lantern round his head on a chain.
+
+**Why it fits:** Plato defined man as a two-footed animal without feathers, so Diogenes plucked a fowl and brought it to the school: "Here is Plato's man" (documented in Diogenes Laertius). The argument has grown, and he has put a saddle on it (invented).
+
+**In a fight:** He rides through definitions. The guard at the gate is told what a guard is, and he isn't one. The lantern comes round on its chain, and the rooster goes for the eyes.
+
+**How it can be beaten:** Plato could beat him with one good answer, and has been working on it.
+
+**The hard part:** He can knock down anybody's idea of a man. He's never been heard to offer one.
+
+**Taken from:** Instinct-P10-3 (the rider), Opus5.6-d-P10-1 (the bird as a monster).
+
+![Opus5.6-f-P10-R5](images/P10-R5.jpg)
+
+Model and prompt: FLUX 3 Klein, seed 1. Prompt: "Full-colour seinen manga illustration, confident black ink lines with fine hatching, muted watercolour and flat cel colours. One single full-figure character design, whole body visible from head to foot with margin around it, on a completely plain pure white background, no scenery, no ground. No text, no lettering. An old lean barefoot beggar with a grey beard and ragged cloak, riding a gigantic plucked rooster, completely featherless, bare pink-grey goose-pimpled skin, red comb, huge spurred scaly legs, charging at full speed with its beak open. The beggar leans forward with a big old iron lantern on a long chain, swinging it round his head like a flail, a ring of golden fire trailing behind it. Behind them scraps of torn scroll fly. Furious, dead serious, wild manga energy."
+
+**Where the picture falls short:** the whole point is that the bird has been plucked, and it still has its neck and tail feathers. I tried three times. Imagine it bare.
+
+### Opus5.6-f-P10-R6: The Struck Coin
+**Look:** A bronze statue walking off its pedestal with its face beaten flat like a defaced coin, dragging a hammer. Where his lantern shines on him, the bronze is skin.
+
+**Why it fits:** He was driven out of Sinope over defacing the coinage, and made that his life's work: striking the false value off everything (disputed, and Diogenes Laertius gives several versions). His city honoured him afterwards with bronze statues (documented in the same book).
+
+**In a fight:** The hammer takes the stamp off whatever it hits. A crown is a ring of metal, and an order is a noise. Then he lifts the lantern to see what's left, and sometimes there's a person.
+
+**How it can be beaten:** Stamp him with something. He can't bear to be admired.
+
+**The hard part:** He has beaten his own face off as well, and he can't tell you what was on it.
+
+**Taken from:** Opus5.6-d-P10-5, with the lantern now doing half of the work.
+
+![Opus5.6-f-P10-R6](images/P10-R6.jpg)
+
+Model and prompt: FLUX 3 Klein, seed 1, then a second pass with that picture as the reference, seed 1. First prompt: "Full-colour seinen manga illustration, confident black ink lines with fine hatching, muted watercolour and flat cel colours. One single full-figure character design, whole body visible from head to foot with margin around it, on a completely plain pure white background, no scenery, no ground. No text, no lettering. A tall bronze statue of a lean old bearded Greek beggar that has come alive and is walking off its marble pedestal, green patina and cracks all over. His face has been struck flat by a coin-striker's punch into the smooth blank face of a giant coin. In his right hand he drags a great iron hammer. In his left hand he holds out an old iron lantern with glass panes and a golden flame; where its light falls across his own chest the bronze turns into living, scarred, sunburnt human skin. Defaced silver coins lie round his feet. Solemn, mysterious, powerful." Second prompt: "Full-colour seinen manga illustration, black ink lines, plain pure white background, no text. The same picture as <ref_image_0>, same walking green bronze statue, same hammer, lantern, plinth and coins, with two changes. First, he has no face: from the forehead to the beard the front of his head is a flat, smooth, round, blank hammered metal disc like a worn-out silver coin, with no eyes, no nose and no mouth. Second, he is a thin, starved, bony old man, ribs showing, not muscular; the skin on his chest where the lantern shines is ordinary sunburnt human skin."
+
+**Where the picture falls short:** he's too muscular for Diogenes, only the eyes and brow have been struck flat, and nothing about the blank looks like a coin.
+
 ## My favourite
-R2 is the strongest picture, and the lantern couldn't be plainer. R1 is the closest to what the author asked for. R3 is the smallest in scale and fits a quiet scene, such as the one where he hands the lantern on.
+Going by the ideas alone, R4. It joins two that were half there, and you know him from his outline. R2 is the best of the crabs.

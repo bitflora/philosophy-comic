@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. His notes for later chapters say: "Return to the noble savage. But was the savage actually noble? Is this just an excuse for his own unwillingness to take responsibility for his children?"
+## The author's notes
+His notes for later chapters say: "Return to the noble savage. But was the savage actually noble? Is this just an excuse for his own unwillingness to take responsibility for his children?"
 
 **What I take from it:** the wild man and the children belong in the same picture, and one should be hiding behind the other.
 

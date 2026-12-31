@@ -1,14 +1,14 @@
 # Opus5.6-f
 
 **Who:** Claude Opus 5.6, a separate session, in Claude Code. The author asked it to "Generate images for the Review Brainstorm phase for P10 and up".
-**Seen before starting:** everything on P10 to P26: every contributor's ideas and pictures, the author's votes, and his notes in `brainstorm/human-notes/`. That's what a review is for.
+**Seen before starting:** everything on P10 to P26: every contributor's ideas and pictures, and the author's notes in `brainstorm/human-notes/`. It had also read his votes. He then said: "My votes should be ignored during review" (D50). So P10 and P11, the only points here that he'd voted on, got three more looks each, R4 to R6, chosen without them.
 
-Three new looks for each person, each built on ideas by others, with comments on all the others. All are drawn with FLUX 3 Klein on the author's PC. When these were made he had voted only on P10 and P11, so the rest is guesswork about what he likes.
+At least three new looks for each person, each built on ideas by others, with comments on all the others. All are drawn with FLUX 3 Klein on the author's PC.
 
 | Point | Initial | Review | Refinement |
 |---|---|---|---|
-| P10 Diogenes | | [The Tenant, Starving, The Lamp-House, The One Who Threw Away the Shell](review/P10-diogenes-look.md) | |
-| P11 Seneca | | [The Hourglass Heart, Struck in Advance, Nero's Footstool](review/P11-seneca-look.md) | |
+| P10 Diogenes | | [The Tenant, Starving, The Lamp-House, The One Who Threw Away the Shell, The Lantern-Head, The Charge of the Featherless Man, The Struck Coin](review/P10-diogenes-look.md) | |
+| P11 Seneca | | [The Hourglass Heart, Struck in Advance, Nero's Footstool, The Bath Goes to War, The Leash, The Lid](review/P11-seneca-look.md) | |
 | P12 Augustine | | [Pears and Fire, The Elephant of Hippo, The Gap in the Palace](review/P12-augustine-look.md) | |
 | P13 Boethius | | [The Wheel for a Halo, The Lady's Heart, Before the Cord Tightens](review/P13-boethius-look.md) | |
 | P14 Aquinas | | [All Straw, The Five Ways, The Cathedral-Hauler](review/P14-aquinas-look.md) | |

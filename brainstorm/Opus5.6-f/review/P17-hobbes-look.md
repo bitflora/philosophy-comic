@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. His notes for later chapters say: "Obviously he tranforms into a giant voltron-style robot", and they pair him: "Hobbes, perhaps Machiavelli together".
+## The author's notes
+His notes for later chapters say: "Obviously he tranforms into a giant voltron-style robot", and they pair him: "Hobbes, perhaps Machiavelli together".
 
 **What I take from it:** the robot is the thing to get right. So R1 is the finished robot, R2 is what he's like before it combines, and R3 is the version with Machiavelli.
 

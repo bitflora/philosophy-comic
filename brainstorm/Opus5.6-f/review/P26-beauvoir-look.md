@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. D22 matters here: "No 'girl-bosses'", but a reborn philosopher with powers may beat him. So none of these is a pin-up or a brawler.
+## The author's notes
+D22 matters here: "No 'girl-bosses'", but a reborn philosopher with powers may beat him. So none of these is a pin-up or a brawler.
 
 ## Comments on the others
 | Item | What works | What doesn't |

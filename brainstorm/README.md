@@ -58,9 +58,9 @@ Two parts, in this order.
 
 ## Review Brainstorming
 Starts when the author moves a point to *review* in [OPEN.md](../decisions/OPEN.md).
-1. **Read the author's votes and comments first,** in [`votes/VOTES.md`](../votes/VOTES.md). They count for more than any agent's opinion, yours included.
+1. **Ignore the author's votes** (D50). Don't open `votes/`, and don't mention or lean on them. Judge every item on its own merits. They come in at Refinement.
 2. **Comment on the other contributors' items,** by tag: what works, what doesn't. Be plain about it.
-3. **Make a new attempt of your own** that takes in what you liked. Say what came from whom, and which of the author's comments it answers.
+3. **Make a new attempt of your own** that takes in what you liked. Say what came from whom.
 
 For a second review of the same point, add `-2` to the file name.
 

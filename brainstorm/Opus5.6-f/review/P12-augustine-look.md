@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. His notes for later chapters say: "Explains how his city is just the City of Man, not the City of God. The flaws cannot be escaped on this side of eternity."
+## The author's notes
+His notes for later chapters say: "Explains how his city is just the City of Man, not the City of God. The flaws cannot be escaped on this side of eternity."
 
 **What I take from it:** his city should look doomed, and he should know it. That's a guess about the looks.
 

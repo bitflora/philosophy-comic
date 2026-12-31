@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. His notes for later chapters have two words on him: "Classical liberalism".
+## The author's notes
+His notes for later chapters have two words on him: "Classical liberalism".
 
 **What I take from it:** rights, property, consent and the right to rebel should be somewhere in the look, and not only the blank slate.
 

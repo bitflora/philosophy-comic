@@ -4,16 +4,16 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He upvoted MuseSpark1.3-P11-1, The marble stoic, and Opus5.6-e-P11-1, Already Broken. His notes for later chapters say: "He anticipates your every attack, so you can never hurt him. But avoiding pain is not going to appeal to an ambitious man like Seeker. And in the background Nero is setting things on fire."
+## The author's notes
+For later chapters he wrote: "He anticipates your every attack, so you can never hurt him. But avoiding pain is not going to appeal to an ambitious man like Seeker. And in the background Nero is setting things on fire."
 
-**What I take from it:** both are living marble veined with gold. So he's marble in all three. The point still stands at *initial* in OPEN.md, and I've reviewed it because the author asked for P10 and up.
+**About R1 to R3:** I made them before he said that his votes should be ignored during review (D50), and they follow his votes, which is why all three are marble. R4 to R6 don't. The point still stands at *initial* in OPEN.md. I've reviewed it because he asked for P10 and up.
 
 ## Comments on the others
 | Item | What works | What doesn't |
 |---|---|---|
-| MuseSpark1.3-P11-1 | Upvoted. The hourglass and the bath give the marble a life and a death | He's a fit young athlete, and Seneca was old and thin |
-| Opus5.6-e-P11-1 | Upvoted. The gold mending says both "healed" and "rich" | He only stands there, and he should be gaunter |
+| MuseSpark1.3-P11-1 | The hourglass and the bath give the marble a life and a death | He's a fit young athlete, and Seneca was old and thin |
+| Opus5.6-e-P11-1 | The gold mending says both "healed" and "rich" | He only stands there, and he should be gaunter |
 | Opus5.6-e-P11-2 | Nero as a burning cub is the author's own note, drawn | The cub steals the picture |
 | Opus5.6-e-P11-3 | His life running out through a tap | Too much machinery for one idea |
 | Instinct-P11-1 | The bath with lion's legs is wonderfully odd | He looks like a man in a tureen |
@@ -24,7 +24,7 @@ He upvoted MuseSpark1.3-P11-1, The marble stoic, and Opus5.6-e-P11-1, Already Br
 ### Opus5.6-f-P11-R1: The Hourglass Heart
 **Look:** A thin old man of gold-mended marble with an hourglass built into his open chest, walking through bathwater in a burning toga.
 
-**Why it fits:** It puts the two upvoted ideas into one body. He wrote that life is long enough if you don't waste it (documented †), so the glass is where his heart was. The water is the bath he died in, on Nero's order (documented †), and the fire is Nero.
+**Why it fits:** He wrote that life is long enough if you don't waste it (documented †), so the glass is where his heart was. The water is the bath he died in, on Nero's order (documented †), and the fire is Nero.
 
 **In a fight:** He knows how much sand you have left. He says the number aloud, and swordsmen begin to hurry, and hurrying kills them. His own sand never speeds up.
 
@@ -70,7 +70,7 @@ Model and prompt: FLUX 3 Klein, seed 2. Prompt: "Full-colour seinen manga illust
 
 **The hard part:** He writes beautifully about freedom from under there.
 
-**Taken from:** Opus5.6-e-P11-2 (Nero as his burden), Instinct-P11-2 (the throne), and the marble the author upvoted.
+**Taken from:** Opus5.6-e-P11-2 (Nero as his burden), Instinct-P11-2 (the throne).
 
 ![Opus5.6-f-P11-R3](images/P11-R3.jpg)
 
@@ -78,5 +78,62 @@ Model and prompt: FLUX 3 Klein, seed 2. Prompt: "Full-colour seinen manga illust
 
 **Where the picture falls short:** nothing big.
 
+### Opus5.6-f-P11-R4: The Bath Goes to War
+**Look:** A boiling bronze bath that charges on lion's legs, with an old man standing in it up to the waist, writing.
+
+**Why it fits:** Nero ordered him to die. He opened his veins, and it ended in a hot bath, while he dictated to his secretaries (documented †). He rehearsed that hour all his life. Now he lives in it (invented).
+
+**In a fight:** The bath does the charging. The red ribbons from his wrists lash out on either side, and he goes on with his sentence. He looks up only when somebody dies badly, and he makes a note.
+
+**How it can be beaten:** Tip it over. He's an old man on a wet floor, and he'll thank you for the example.
+
+**The hard part:** It's a very expensive bath.
+
+**Taken from:** Instinct-P11-1, with the lion let loose.
+
+![Opus5.6-f-P11-R4](images/P11-R4.jpg)
+
+Model and prompt: FLUX 3 Klein, seed 2. Prompt: "Full-colour seinen manga illustration, confident black ink lines with fine hatching, muted watercolour and flat cel colours. One single full-figure character design, whole body visible from head to foot with margin around it, on a completely plain pure white background, no scenery, no ground. No text, no lettering. An old Roman philosopher in a plain grey toga calmly standing waist-deep in a huge ornate bronze bathtub full of boiling red-tinged steaming water. The bathtub walks and charges on four enormous bronze lion's legs with claws, and has a roaring bronze lion's head at the front. Long red ribbons stream from his wrists like whips. He holds a wax tablet and writes, undisturbed. Steam, speed, power. Absurd and completely solemn."
+
+**Where the picture falls short:** his wax tablet has come out as a modern notepad, and he looks fifty.
+
+### Opus5.6-f-P11-R5: The Leash
+**Look:** A calm old man dragged along by a gigantic lion cub of fire in a golden wreath. The chain is wound round his arm, and the arm has burned to charcoal.
+
+**Why it fits:** He was Nero's tutor and then his adviser, and for some years the reign went well (documented †). The author's note puts Nero in the background, setting things on fire. Seneca is what stands between him and the foreground.
+
+**In a fight:** The cub wants to play, and it plays with cities. He leans back on the chain, and says the right words, and it does slow down. That's how many streets he saved.
+
+**How it can be beaten:** Cut the chain. It frees him, and it frees the cub.
+
+**The hard part:** He's still holding on, and he calls it duty. The cub is bigger every year, and he's the one who feeds it.
+
+**Taken from:** Opus5.6-e-P11-2, with the chain pulled tight.
+
+![Opus5.6-f-P11-R5](images/P11-R5.jpg)
+
+Model and prompt: FLUX 3 Klein, seed 1. Prompt: "Full-colour seinen manga illustration, confident black ink lines with fine hatching, muted watercolour and flat cel colours. One single full-figure character design, whole body visible from head to foot with margin around it, on a completely plain pure white background, no scenery, no ground. No text, no lettering. A thin calm bald old Roman philosopher in a scorched grey toga, being dragged along behind a gigantic laughing lion cub made of living fire, wearing a golden laurel wreath. A heavy bronze chain runs tight from the cub's collar and is wrapped round and round the old man's forearm, which has burned to black charcoal. His feet plough two furrows as he leans back with all his weight to hold it. His face is composed. The cub is as big as an elephant. Dramatic diagonal, epic."
+
+**Where the picture falls short:** nothing big.
+
+### Opus5.6-f-P11-R6: The Lid
+**Look:** A senator whose head is a volcano with an iron band riveted round it, lava shining through the cracks in his neck, and his face perfectly calm.
+
+**Why it fits:** He wrote a book on anger, calling it a short madness, and another on earthquakes and the workings of nature. He also wrote some of the bloodiest tragedies in Latin (all documented †). It went somewhere.
+
+**In a fight:** He asks you, twice, to stop. The ground is warm by then. He uses no more force than he needs, and it's when he runs out of reasons that the rivets begin to go.
+
+**How it can be beaten:** Don't. It has never been tried, and he doesn't want to know.
+
+**The hard part:** He says he's at peace. The scroll in his hand has started to smoke.
+
+**Taken from:** Instinct-P11-3, with the pressure made visible.
+
+![Opus5.6-f-P11-R6](images/P11-R6.jpg)
+
+Model and prompt: FLUX 3 Klein, seed 2. Prompt: "Full-colour seinen manga illustration, confident black ink lines with fine hatching, muted watercolour and flat cel colours. One single full-figure character design, whole body visible from head to foot with margin around it, on a completely plain pure white background, no scenery, no ground. No text, no lettering. A tall Roman in senator's robes whose bald head and shoulders are the summit of a volcano: grey rock skin, a smoking crater open at the top of his skull, glowing cracks of orange lava running down his neck, arms and chest beneath a heavy iron band riveted round his brow to hold it shut. His eyes are closed and his face is perfectly calm. One hand presses down the air in a gesture of restraint, the other holds a rolled scroll that has begun to smoke. Ash falls from his toga. Immense contained pressure, monumental."
+
+**Where the picture falls short:** he looks younger than Seneca should.
+
 ## My favourite
-R2. It's the author's own note as a body, and it gives a fight that we haven't seen before. R1 is the safest union of his two upvotes.
+R2 is the author's own note as a body, and R5 is the other half of the same note. Of the two, R5 has more story in it: there's somebody on the end of the chain.

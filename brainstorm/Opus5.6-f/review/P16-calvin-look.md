@@ -4,9 +4,6 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet.
-
 ## Comments on the others
 | Item | What works | What doesn't |
 |---|---|---|

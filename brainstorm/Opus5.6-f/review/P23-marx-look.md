@@ -4,8 +4,8 @@
 
 A † marks a claim from memory that I haven't checked. *Invented* is mine.
 
-## What the author has said
-He hasn't voted or commented on any idea for this point yet. D14 puts him at the centre of the long-term enemies, so he has to be able to carry a very long story. He should be magnificent, and he should have a case.
+## The author's notes
+D14 puts him at the centre of the long-term enemies, so he has to be able to carry a very long story. He should be magnificent, and he should have a case.
 
 ## Comments on the others
 | Item | What works | What doesn't |
