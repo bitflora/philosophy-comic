@@ -219,7 +219,7 @@ Short: the lantern
 
 ## Plato
 Picture: design/plato/turn-front.jpg
-Description: the huge old man{ref} (old, huge and very broad, with a wrestler's chest, arms and hands, short curly grey hair, full grey-white beard, heavy brow, a white ankle-length himation over his left shoulder, his right shoulder, arm and chest bare, barefoot; with him always go two winged horses, a white one with a long pale mane and tail on his right and a black one with a long black mane and tail on his left, their reins thin lines of white light from their halters, gripped in his fists and looped round his wrists; in a close view of his face the horses are outside the picture)
+Description: the huge old man{ref} (old, huge and very broad, with a wrestler's barrel chest, massive shoulders and thick hands, short curly grey hair, full grey-white beard, heavy brow, dressed as Plato in Raphael's School of Athens: a long violet tunic with a round neck and long sleeves to the wrists, falling to his ankles, and over it a rose-red mantle of heavy cloth over his left shoulder, wrapped round his hips and legs in deep folds, its end over his left forearm, barefoot; with him always go two winged horses, a white one with a long pale mane and tail on his right and a black one with a long black mane and tail on his left, their reins thin lines of white light from their halters, gripped in his fists and looped round his wrists; in a close view of his face the horses are outside the picture)
 Short: Plato
 
 ## Plato: masked
