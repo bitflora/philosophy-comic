@@ -1,0 +1,107 @@
+[
+ {
+  "name": "3.1-lanczos",
+  "kind": "lanczos",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.1_flux3_s2.png"
+  ],
+  "scale": 2.0,
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "3.1-3b",
+  "kind": "seedvr2",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.1_flux3_s2.png"
+  ],
+  "scale": 2.0,
+  "size": "3b",
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "3.1-7b",
+  "kind": "seedvr2",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.1_flux3_s2.png"
+  ],
+  "scale": 2.0,
+  "size": "7b",
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "3.2-lanczos",
+  "kind": "lanczos",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.2_flux3_s1.png"
+  ],
+  "scale": 2.0,
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "3.2-3b",
+  "kind": "seedvr2",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.2_flux3_s1.png"
+  ],
+  "scale": 2.0,
+  "size": "3b",
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "3.2-7b",
+  "kind": "seedvr2",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.2_flux3_s1.png"
+  ],
+  "scale": 2.0,
+  "size": "7b",
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "2.3-lanczos",
+  "kind": "lanczos",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r3/2.3_flux3_s22.png"
+  ],
+  "scale": 2.0,
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "2.3-3b",
+  "kind": "seedvr2",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r3/2.3_flux3_s22.png"
+  ],
+  "scale": 2.0,
+  "size": "3b",
+  "seeds": [
+   1
+  ]
+ },
+ {
+  "name": "2.3-7b",
+  "kind": "seedvr2",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r3/2.3_flux3_s22.png"
+  ],
+  "scale": 2.0,
+  "size": "7b",
+  "seeds": [
+   1
+  ]
+ }
+]

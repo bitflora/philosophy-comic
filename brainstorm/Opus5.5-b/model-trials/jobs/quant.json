@@ -1,0 +1,329 @@
+[
+ {
+  "name": "1.1-bf16",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a high dark red cliff on the left with one huge black cave mouth, and a wide open living plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind, running to the horizon, under a pale bleached teal sky with one faint thin white ring arching across it. Very wide view from the side. The figures are small against the high cliff, in the middle of the picture, with the whole open plain before them on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, has his right boot planted high on a boulder that sticks out of the grass, and leans forward over the raised knee, facing right. He holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it upright in front of the boulder. The wind blows his cape and the skirt of his coat out behind him to the left. Behind him, up to her chest in the copper grass, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) stands facing right, nose lifted to the wind. His chin is lifted and he looks far out to the right. All the grass leans toward him. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   896
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/cave.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/boot-up.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-side.png"
+  ],
+  "seeds": [
+   1
+  ],
+  "variant": "bf16"
+ },
+ {
+  "name": "2.1-bf16",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide view at eye level. The figures are on the left, full length, walking along a path between two rows of tiny pots; the hut-sized jar lies further back on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, strolls toward us in a long loose stride, his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it lying across the back of his shoulders with his wrists hung over it. Beside him, a step ahead, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) trots to the right with one front paw lifted and her nose down toward the pots. His head is turned down to the left and his lowered eyes rest on the tiny pots beside his boots. Lips closed, no smile. The pots reach only to his ankles. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   752
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/stroll.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-side.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "bf16"
+ },
+ {
+  "name": "3.1-bf16",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Side view at eye level, the two of them face to face. The young man is on the left, seen from the knees up; the crab fills the right half and is cut off by the right edge. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, faces right. His weight is on his back foot and his shoulders are tipped away from the lantern, his chin drawn in, his right hand round his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it. Facing him, the giant hermit crab from <ref_image_2> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_2>, reaches its gigantic claw out to the left and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame by its ring right in front of the young man's nose. The old man leans far out of the jar behind it, in profile, facing left. The young man has one eyebrow raised, lips closed. The old man's eyes are wide, his mouth closed. The small lantern hangs exactly between the two faces. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   928
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/recoil.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/crab-side.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "bf16"
+ },
+ {
+  "name": "3.2-bf16",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Extreme close-up. Only the face of the old man from <ref_image_0>, a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, and close in front of it, on the left, large and cut off by the edge, one dusty glass pane and the iron frame of one ordinary small six-sided iron hand lantern from <ref_image_1>, dark, unlit and empty, no flame. He looks at us through the empty glass: one eye is seen through the pane, the other beside it. His pale grey eyes look straight at us, patient, searching, merciless. Mouth closed. Behind him, black. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1024,
+   800
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/old-face.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   1
+  ],
+  "variant": "bf16"
+ },
+ {
+  "name": "3.4-bf16",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide side view from close to the ground. On the right the giant hermit crab from <ref_image_1> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_1>, has folded its front legs and bowed down, so that the rim of the jar nearly touches the earth. Its gigantic claw lies along the ground and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame up in front of the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail), who sits upright and still on the left, in side view, facing right. The old man leans low out of the jar with his head bowed deeply to her and one bony hand on his chest. She looks back at him calmly. She is an ordinary dog and the jar is as big as a hut: the jar towers over both of them, and the top of her head comes up only to the old man's bowed face. The lantern stands between them, small, six-sided and round-roofed, without a flame. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   768
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/crab-bow.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-sit.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   12
+  ],
+  "variant": "bf16"
+ },
+ {
+  "name": "4.1-bf16",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth with long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; behind it a wall of knee-high copper-coloured grass, thick and glossy, rippling in the wind; and far away on the horizon a small shining white city on a round hill, with one thin straight thread of bright blue light standing up from the middle of it, under a pale bleached teal sky with one faint thin white ring arching across it. Low view from below, from the knees up. He stands in the right half of the picture; far behind him on the left the small white city and its thread of blue light stand on the horizon. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, throws both arms wide like an actor taking the stage. His right fist, on the left of the picture, holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it out away from him, and its top points back at the far city. His left hand, on the right of the picture, is open and empty, palm up. His cape swings out behind him. His face is the face in <ref_image_2>: head tilted, a proud lazy half smile with closed lips, one eyebrow raised. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   976
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pots.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/arms-wide.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/seeker-sincere.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "bf16"
+ },
+ {
+  "name": "1.1-int8",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a high dark red cliff on the left with one huge black cave mouth, and a wide open living plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind, running to the horizon, under a pale bleached teal sky with one faint thin white ring arching across it. Very wide view from the side. The figures are small against the high cliff, in the middle of the picture, with the whole open plain before them on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, has his right boot planted high on a boulder that sticks out of the grass, and leans forward over the raised knee, facing right. He holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it upright in front of the boulder. The wind blows his cape and the skirt of his coat out behind him to the left. Behind him, up to her chest in the copper grass, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) stands facing right, nose lifted to the wind. His chin is lifted and he looks far out to the right. All the grass leans toward him. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   896
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/cave.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/boot-up.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-side.png"
+  ],
+  "seeds": [
+   1
+  ],
+  "variant": "int8"
+ },
+ {
+  "name": "2.1-int8",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide view at eye level. The figures are on the left, full length, walking along a path between two rows of tiny pots; the hut-sized jar lies further back on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, strolls toward us in a long loose stride, his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it lying across the back of his shoulders with his wrists hung over it. Beside him, a step ahead, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) trots to the right with one front paw lifted and her nose down toward the pots. His head is turned down to the left and his lowered eyes rest on the tiny pots beside his boots. Lips closed, no smile. The pots reach only to his ankles. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   752
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/stroll.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-side.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "int8"
+ },
+ {
+  "name": "3.1-int8",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Side view at eye level, the two of them face to face. The young man is on the left, seen from the knees up; the crab fills the right half and is cut off by the right edge. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, faces right. His weight is on his back foot and his shoulders are tipped away from the lantern, his chin drawn in, his right hand round his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it. Facing him, the giant hermit crab from <ref_image_2> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_2>, reaches its gigantic claw out to the left and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame by its ring right in front of the young man's nose. The old man leans far out of the jar behind it, in profile, facing left. The young man has one eyebrow raised, lips closed. The old man's eyes are wide, his mouth closed. The small lantern hangs exactly between the two faces. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   928
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/recoil.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/crab-side.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "int8"
+ },
+ {
+  "name": "3.2-int8",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Extreme close-up. Only the face of the old man from <ref_image_0>, a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, and close in front of it, on the left, large and cut off by the edge, one dusty glass pane and the iron frame of one ordinary small six-sided iron hand lantern from <ref_image_1>, dark, unlit and empty, no flame. He looks at us through the empty glass: one eye is seen through the pane, the other beside it. His pale grey eyes look straight at us, patient, searching, merciless. Mouth closed. Behind him, black. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1024,
+   800
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/old-face.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   1
+  ],
+  "variant": "int8"
+ },
+ {
+  "name": "3.4-int8",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide side view from close to the ground. On the right the giant hermit crab from <ref_image_1> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_1>, has folded its front legs and bowed down, so that the rim of the jar nearly touches the earth. Its gigantic claw lies along the ground and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame up in front of the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail), who sits upright and still on the left, in side view, facing right. The old man leans low out of the jar with his head bowed deeply to her and one bony hand on his chest. She looks back at him calmly. She is an ordinary dog and the jar is as big as a hut: the jar towers over both of them, and the top of her head comes up only to the old man's bowed face. The lantern stands between them, small, six-sided and round-roofed, without a flame. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   768
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/crab-bow.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-sit.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   12
+  ],
+  "variant": "int8"
+ },
+ {
+  "name": "4.1-int8",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth with long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; behind it a wall of knee-high copper-coloured grass, thick and glossy, rippling in the wind; and far away on the horizon a small shining white city on a round hill, with one thin straight thread of bright blue light standing up from the middle of it, under a pale bleached teal sky with one faint thin white ring arching across it. Low view from below, from the knees up. He stands in the right half of the picture; far behind him on the left the small white city and its thread of blue light stand on the horizon. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, throws both arms wide like an actor taking the stage. His right fist, on the left of the picture, holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it out away from him, and its top points back at the far city. His left hand, on the right of the picture, is open and empty, palm up. His cape swings out behind him. His face is the face in <ref_image_2>: head tilted, a proud lazy half smile with closed lips, one eyebrow raised. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   976
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pots.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/arms-wide.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/seeker-sincere.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "int8"
+ },
+ {
+  "name": "1.1-nvfp4",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a high dark red cliff on the left with one huge black cave mouth, and a wide open living plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind, running to the horizon, under a pale bleached teal sky with one faint thin white ring arching across it. Very wide view from the side. The figures are small against the high cliff, in the middle of the picture, with the whole open plain before them on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, has his right boot planted high on a boulder that sticks out of the grass, and leans forward over the raised knee, facing right. He holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it upright in front of the boulder. The wind blows his cape and the skirt of his coat out behind him to the left. Behind him, up to her chest in the copper grass, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) stands facing right, nose lifted to the wind. His chin is lifted and he looks far out to the right. All the grass leans toward him. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   896
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/cave.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/boot-up.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-side.png"
+  ],
+  "seeds": [
+   1
+  ],
+  "variant": "nvfp4"
+ },
+ {
+  "name": "2.1-nvfp4",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide view at eye level. The figures are on the left, full length, walking along a path between two rows of tiny pots; the hut-sized jar lies further back on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, strolls toward us in a long loose stride, his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it lying across the back of his shoulders with his wrists hung over it. Beside him, a step ahead, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) trots to the right with one front paw lifted and her nose down toward the pots. His head is turned down to the left and his lowered eyes rest on the tiny pots beside his boots. Lips closed, no smile. The pots reach only to his ankles. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   752
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/stroll.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-side.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "nvfp4"
+ },
+ {
+  "name": "3.1-nvfp4",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Side view at eye level, the two of them face to face. The young man is on the left, seen from the knees up; the crab fills the right half and is cut off by the right edge. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, faces right. His weight is on his back foot and his shoulders are tipped away from the lantern, his chin drawn in, his right hand round his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it. Facing him, the giant hermit crab from <ref_image_2> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_2>, reaches its gigantic claw out to the left and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame by its ring right in front of the young man's nose. The old man leans far out of the jar behind it, in profile, facing left. The young man has one eyebrow raised, lips closed. The old man's eyes are wide, his mouth closed. The small lantern hangs exactly between the two faces. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   928
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/recoil.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/crab-side.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "nvfp4"
+ },
+ {
+  "name": "3.2-nvfp4",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Extreme close-up. Only the face of the old man from <ref_image_0>, a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, and close in front of it, on the left, large and cut off by the edge, one dusty glass pane and the iron frame of one ordinary small six-sided iron hand lantern from <ref_image_1>, dark, unlit and empty, no flame. He looks at us through the empty glass: one eye is seen through the pane, the other beside it. His pale grey eyes look straight at us, patient, searching, merciless. Mouth closed. Behind him, black. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1024,
+   800
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/old-face.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   1
+  ],
+  "variant": "nvfp4"
+ },
+ {
+  "name": "3.4-nvfp4",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide side view from close to the ground. On the right the giant hermit crab from <ref_image_1> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_1>, has folded its front legs and bowed down, so that the rim of the jar nearly touches the earth. Its gigantic claw lies along the ground and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame up in front of the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail), who sits upright and still on the left, in side view, facing right. The old man leans low out of the jar with his head bowed deeply to her and one bony hand on his chest. She looks back at him calmly. She is an ordinary dog and the jar is as big as a hut: the jar towers over both of them, and the top of her head comes up only to the old man's bowed face. The lantern stands between them, small, six-sided and round-roofed, without a flame. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   768
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/jar.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/crab-bow.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pheme-sit.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   12
+  ],
+  "variant": "nvfp4"
+ },
+ {
+  "name": "4.1-nvfp4",
+  "kind": "flux3",
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth with long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; behind it a wall of knee-high copper-coloured grass, thick and glossy, rippling in the wind; and far away on the horizon a small shining white city on a round hill, with one thin straight thread of bright blue light standing up from the middle of it, under a pale bleached teal sky with one faint thin white ring arching across it. Low view from below, from the knees up. He stands in the right half of the picture; far behind him on the left the small white city and its thread of blue light stand on the horizon. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, throws both arms wide like an actor taking the stage. His right fist, on the left of the picture, holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it out away from him, and its top points back at the far city. His left hand, on the right of the picture, is open and empty, palm up. His cape swings out behind him. His face is the face in <ref_image_2>: head tilted, a proud lazy half smile with closed lips, one eyebrow raised. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature.",
+  "size": [
+   1472,
+   976
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/pots.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/arms-wide.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/seeker-sincere.png"
+  ],
+  "seeds": [
+   2
+  ],
+  "variant": "nvfp4"
+ }
+]

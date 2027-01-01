@@ -1,0 +1,97 @@
+[
+ {
+  "name": "3.1-lantern-qwen",
+  "kind": "qwen",
+  "prompt": "The small six-sided iron lantern must hang from the crab's gigantic claw: the two pincers at the tip of the claw close round the ring on top of the lantern, and the lantern dangles below the claw, in the air between the two faces. It no longer stands on top of the claw. Keep everything else in the picture exactly as it is: the same ink line, colours, faces, poses and framing.",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.1_flux3_s2.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "3.1-lantern-flux3",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1472,
+   928
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r1/3.1_flux3_s2.png",
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/refs/lantern.png"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "prompt": "Edit <ref_image_0>. The small six-sided iron lantern must hang from the crab's gigantic claw: the two pincers at the tip of the claw close round the ring on top of the lantern, and the lantern dangles below the claw, in the air between the two faces. It no longer stands on top of the claw. The lantern is the one in <ref_image_1>. Keep everything else in the picture exactly as it is: the same ink line, colours, faces, poses and framing."
+ },
+ {
+  "name": "2.3-rim-qwen",
+  "kind": "qwen",
+  "prompt": "Remove the old man's grey robe and bony arm that show below the round black mouth of the jar: there the jar is solid cracked terracotta clay, the same as the rest of its wall. The old man shows only inside the dark round mouth, from the chest up. Keep everything else in the picture exactly as it is: the same ink line, colours, faces, poses and framing.",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r3/2.3_flux3_s22.png"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "2.3-rim-flux3",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1472,
+   1040
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r3/2.3_flux3_s22.png"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "prompt": "Edit <ref_image_0>. Remove the old man's grey robe and bony arm that show below the round black mouth of the jar: there the jar is solid cracked terracotta clay, the same as the rest of its wall. The old man shows only inside the dark round mouth, from the chest up. Keep everything else in the picture exactly as it is: the same ink line, colours, faces, poses and framing."
+ },
+ {
+  "name": "3.4-small-dog-qwen",
+  "kind": "qwen",
+  "prompt": "Make the sitting dog on the left smaller, so that the top of her head is level with the old man's bowed face, and move the small lantern from the ground into the tip of the crab's gigantic claw, held up by its ring between the dog and the old man. Keep everything else in the picture exactly as it is: the same ink line, colours, faces, poses and framing.",
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r2/3.4_flux3_s12.png"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "3.4-small-dog-flux3",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1472,
+   768
+  ],
+  "refs": [
+   "brainstorm/Opus5.6-b/art-trials/ch01-opening-2/out/r2/3.4_flux3_s12.png"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "prompt": "Edit <ref_image_0>. Make the sitting dog on the left smaller, so that the top of her head is level with the old man's bowed face, and move the small lantern from the ground into the tip of the crab's gigantic claw, held up by its ring between the dog and the old man. Keep everything else in the picture exactly as it is: the same ink line, colours, faces, poses and framing."
+ }
+]
