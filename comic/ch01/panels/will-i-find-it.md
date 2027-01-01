@@ -8,7 +8,7 @@ Shape: wide
 Camera: Medium view from the side, the gate and guards on the right.
 Place:
 Who: Seeker (coat, empty hook), Pheme, two guards
-Body: {Seeker: side} stands with his weight on one leg, leaning on his {staff}, looking up to the right at the top of the gate. {Pheme} sits at his feet. {Guards} stand with their spears still crossed.
+Body: {Seeker: side} stands with his weight on one leg, leaning on his {staff}, looking up to the right, past the guards, at someone very tall standing in the gateway, out of the picture. {Pheme} sits at his feet. {Guards} stand with their spears still crossed.
 Face: He squints up against the sun, a small smile at one corner of the mouth.
 Props:
 Light: {Day in the city}

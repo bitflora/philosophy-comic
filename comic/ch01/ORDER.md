@@ -33,8 +33,11 @@
 ## The gate
 ---
 - spears-at-the-gate
+- walking-to-the-gate
+- they-see-him
+---
 - just-a-seeker
-- plato-on-the-wall
+- plato-at-the-gate
 - will-i-find-it
 - not-entirely
 ---
