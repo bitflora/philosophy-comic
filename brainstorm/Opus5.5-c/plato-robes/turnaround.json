@@ -1,0 +1,82 @@
+[
+ {
+  "name": "turn-front",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1440,
+   1088
+  ],
+  "mp": 1.5,
+  "refs": [
+   "decisions/reference/plato/turn-front.jpg",
+   "brainstorm/Opus5.5-c/plato-robes/out/A-raphael_s1.png"
+  ],
+  "prompt": "Edit <ref_image_0>, a character reference sheet of the old giant wrestler seen from the front, between his white winged horse and his black winged horse. Change only his clothes, to exactly the robes he wears in the left-hand panel of <ref_image_1>, which are Plato's robes in Raphael's fresco The School of Athens: a long violet tunic of soft mauve-purple cloth with a round neck and long sleeves down to the wrists, falling to his ankles, and over it a great rose-red mantle of heavy cloth, thrown over his left shoulder, wrapped round his hips and legs in deep folds, with its end draped over his left forearm. The glowing white reins still loop round both wrists, over the ends of the violet sleeves, and run up to the horses' halters. He is still barefoot. Keep everything else in the picture exactly as it is: his face, grey curly hair and beard, his huge build and height, his pose, both horses, the plain white background, the framing, and the same ink line and watercolour.",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "turn-three-quarter",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1440,
+   1088
+  ],
+  "mp": 1.5,
+  "refs": [
+   "decisions/reference/plato/turn-three-quarter.jpg",
+   "brainstorm/Opus5.5-c/plato-robes/out/A-raphael_s1.png"
+  ],
+  "prompt": "Edit <ref_image_0>, a character reference sheet of the old giant wrestler seen in three-quarter view, between his white winged horse and his black winged horse. Change only his clothes, to exactly the robes he wears in the left-hand panel of <ref_image_1>, which are Plato's robes in Raphael's fresco The School of Athens: a long violet tunic of soft mauve-purple cloth with a round neck and long sleeves down to the wrists, falling to his ankles, and over it a great rose-red mantle of heavy cloth, thrown over his left shoulder, wrapped round his hips and legs in deep folds, with its end draped over his left forearm. The glowing white reins still loop round both wrists, over the ends of the violet sleeves, and run up to the horses' halters. He is still barefoot. Keep everything else in the picture exactly as it is: his face, grey curly hair and beard, his huge build and height, his pose, both horses, the plain white background, the framing, and the same ink line and watercolour.",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "turn-side",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1440,
+   1088
+  ],
+  "mp": 1.5,
+  "refs": [
+   "decisions/reference/plato/turn-side.jpg",
+   "brainstorm/Opus5.5-c/plato-robes/out/A-raphael_s1.png"
+  ],
+  "prompt": "Edit <ref_image_0>, a character reference sheet of the old giant wrestler seen from the side, his right side towards us, between his white winged horse and his black winged horse. Change only his clothes, to exactly the robes he wears in the left-hand panel of <ref_image_1>, which are Plato's robes in Raphael's fresco The School of Athens: a long violet tunic of soft mauve-purple cloth with a round neck and long sleeves down to the wrists, falling to his ankles, and over it a great rose-red mantle of heavy cloth, thrown over his left shoulder, wrapped round his hips and legs in deep folds, with its end draped over his left forearm. The glowing white reins still loop round both wrists, over the ends of the violet sleeves, and run up to the horses' halters. He is still barefoot. From his right side we see the long violet sleeve of his right arm, and the red mantle wrapped round his hips and legs in deep folds. Keep everything else in the picture exactly as it is: his face, grey curly hair and beard, his huge build and height, his pose, both horses, the plain white background, the framing, and the same ink line and watercolour.",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "turn-back",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1440,
+   1088
+  ],
+  "mp": 1.5,
+  "refs": [
+   "decisions/reference/plato/turn-back.jpg",
+   "brainstorm/Opus5.5-c/plato-robes/out/A-raphael_s1.png"
+  ],
+  "prompt": "Edit <ref_image_0>, a character reference sheet of the old giant wrestler seen from behind, his back towards us, between his white winged horse and his black winged horse. Change only his clothes, to exactly the robes he wears in the left-hand panel of <ref_image_1>, which are Plato's robes in Raphael's fresco The School of Athens: a long violet tunic of soft mauve-purple cloth with a round neck and long sleeves down to the wrists, falling to his ankles, and over it a great rose-red mantle of heavy cloth, thrown over his left shoulder, wrapped round his hips and legs in deep folds, with its end draped over his left forearm. The glowing white reins still loop round both wrists, over the ends of the violet sleeves, and run up to the horses' halters. He is still barefoot. From behind, the red mantle hangs from his left shoulder down his back in long diagonal folds to his calves, and the violet tunic shows beneath it, falling to his heels. Keep everything else in the picture exactly as it is: his face, grey curly hair and beard, his huge build and height, his pose, both horses, the plain white background, the framing, and the same ink line and watercolour.",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ }
+]
