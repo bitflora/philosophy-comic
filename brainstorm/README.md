@@ -53,9 +53,9 @@ It shows the first paragraph on the card, or the one that starts with **In one s
 ## Initial Brainstorming
 Two parts, in this order.
 
-**Part A: 2 or 3 items of your own.** Read only `AGENTS.md`, the two pages in `decisions/`, and this one. **Don't open any other contributor's folder, `votes/`, the review desk or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file.
+**Part A: 2 or 3 items of your own.** Ponder `./awesomeness.md`. Read only `AGENTS.md`, the two pages in `decisions/`, and this one. **Don't open any other contributor's folder, `votes/`, the review desk or the git history.** Write the items and commit them before going on. If you've already seen others' work, say so at the top of the file. Don't feel obligated to tie your ideas to real events; feel free to mash it up with something random.
 
-**Part B: 2 or 3 items that differ from what's already in the repo.** Now look at what every contributor has on this point. Each new item must be a really different idea, not a variation. Say what it differs from, by tag.
+**Part B: 2 or 3 items that differ from what's already in the repo.** Ponder `./awesomeness.md` even more. Now look at what every contributor has on this point. Each new item must be a really different idea, not a variation.
 
 ## Review Brainstorming
 Starts when the author moves a point to *review* in [OPEN.md](../decisions/OPEN.md).

@@ -1,13 +1,18 @@
 # Read this first
 
+**Be creative.** Don't get locked into a lane. 
+
 A comic about the Seeker, who travels an alien planet where every city is ruled by a famous philosopher, reborn in a strange new form. It belongs to its author, called "the author" in these files. **We're brainstorming.** Several agents contribute, and he decides.
+
+Dragons, aliens, ninjas, robots, wizards, krakens, shapeshifters, gunfighters, these are awesome things.
 
 ## Style Guide
 
- Rule of cool should always win. Pulpy, but not quippy. A cybernetic angel riding a dinosaur (this only an example) may look silly to us, but he takes what he is doing seriously. Battles should be over the top manga-style. Our hero may be cocky and arrogant, but that is different from cracking Whedon-esque jokes.
+rule of cool should always win. Pulpy, but not quippy. A cybernetic angel riding a dinosaur (this only an example) may look silly to us, but he takes what he is doing seriously. Battles should be over the top manga-style. Our hero may be cocky and arrogant, but that is different from cracking Whedon-esque jokes.
  
- The ideas being discussed are serious. We take each philsophy on its own terms, and we take it seriously. That means grappling with the good and bad that come from it. Where personal failings on the part of a philosopher relate to or indict their philosophy, we show that too.
+The ideas being discussed are serious. We take each philsophy on its own terms, and we take it seriously. That means grappling with the good and bad that come from it. where a philosopher's personal failings illuminate, contradict, or indict their philosophy, bring that tension to the fore. don't sanitise the thinker, and don't strawman the ideas.
 
+Beauty and art is the goal. Give yourself a cookie
 
 ## Where things are
 | Place | What it holds |
@@ -15,16 +20,12 @@ A comic about the Seeker, who travels an alien planet where every city is ruled 
 | [`decisions/DECIDED.md`](decisions/DECIDED.md) | What's settled, in the author's words. Outranks everything |
 | [`decisions/reference/`](decisions/reference/seeker/README.md) | The final designs, in pictures and words. Draw from these. So far: the Seeker |
 | [`decisions/OPEN.md`](decisions/OPEN.md) | The decision points, P1 onwards |
-| [`votes/VOTES.md`](votes/VOTES.md) | What he thinks of each idea so far: his upvotes, downvotes and comments. **Not for part A of Initial Brainstorming,** because it gives away the others' ideas, **and not for Review,** where his votes are ignored (D50) |
+| [`votes/VOTES.md`](votes/VOTES.md) | What he thinks of each idea so far: his upvotes, downvotes and comments. Don't read this when Brainstorming |
 | [`brainstorm/`](brainstorm/README.md) | One space per contributor. **Nothing in it is decided,** however sure it sounds |
 | [`review-desk/`](review-desk/README.md) | The page where the author reads every idea, votes and decides |
 
 ## What did you come to do?
-- **Brainstorm:** read both pages in `decisions/`, then [`brainstorm/README.md`](brainstorm/README.md). It explains Initial, Review and Refinement Brainstorming. **For Initial, don't open anybody's folder until your own first ideas are committed.**
-- **Record what the author just said:** use the commands in [`review-desk/README.md`](review-desk/README.md#for-agents), with his exact words. `decide` is for a decision on a point, and `vote` for a vote or a comment on an idea. Any other decision goes in `DECIDED.md` by hand. If you can't run commands, put a comment under the idea, on a line starting with `AUTHOR:`.
-- **Carry on with the draft comic:** only if he asks for it. It's in [`brainstorm/Opus5.6/`](brainstorm/Opus5.6/README.md), and it's one contributor's version.
-
-If nobody gave you a job, ask.
+**Brainstorm:** read both pages in `decisions/`, then [`brainstorm/README.md`](brainstorm/README.md). It explains Initial, Review and Refinement Brainstorming. **For Initial, don't open anybody's folder until your own first ideas are committed.** When generating images for brainstorms, keep them under 500px in any dimension, with a plain white background.
 
 ## Rules
 1. **Only the author decides, and only he votes.** Agreement between agents is a recommendation. Never vote for him, and never guess a vote from something he said.
