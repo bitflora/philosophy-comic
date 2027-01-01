@@ -30,5 +30,7 @@
 | P24 Friedrich Nietzsche | [4 looks](initial/P24-nietzsche-look.md) | |
 | P25 Jean-Paul Sartre | [4 looks](initial/P25-sartre-look.md) | |
 | P26 Simone de Beauvoir | [4 looks](initial/P26-beauvoir-look.md) | |
+| P27 Shattered moon | [5 landscapes](initial/P27-shattered-moon.md) | |
+| P28 Kallipolis | [5 cities](initial/P28-kallipolis.md) | |
 
-Part A only, except on P10 to P26, where I did both parts.
+Part A only, except on P10 to P28, where I did both parts.
