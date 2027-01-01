@@ -27,13 +27,13 @@ put("3.4", SIDE, ["diogenes", "stand", "pheme"])
 put("1.2", HEAD, ["shade"], text=N["1.2"]["text"].replace("Hungry, proud, serious, lips closed.", "His mouth is a straight, hard, closed line with the corners turned down, no smile at all. Grim, hungry, serious."))
 N["2.4"]["text"] = N["2.4"]["text"].replace("facing right, one eyebrow raised.", "facing right, one eyebrow raised, his right hand gripping his tall knotty wooden staff, which stands upright close in front of his chest.")
 put("3.1", "", ["diogenes-face", "lantern"], text=N["3.1"]["text"].replace("His pale unblinking eyes look", "His unblinking eyes have clear steel-grey irises with a dark rim and large black pupils. They look"))
-N["3.2"]["text"] += " Her back end is round and smooth: she has no tail, only a tiny fluffy stump. The tiny pots stand in rows behind them; the ground in front of them is empty."
+N["3.2"]["text"] += " Her tail is only a short bobbed stump, clearly visible on her rump. The tiny pots stand in rows behind them; the ground in front of them is empty."
 put("3.4", SIDE, ["climb", "stand", "pheme"], text="Wide view. On the right the old man climbs into the round black mouth of the hut-sized clay jar, exactly as in <ref_image_1>: seen from behind, stepping in over the rim, head bent into the dark, ragged grey-brown cloak, bare legs and bare feet, the dark unlit lantern hanging from his hand. On the left, far from him, {S} stands still in side view and looks after him. {P} sits at his feet. Rows of tiny clay pots between them.")
 MEN = ("walk", "stand", "arms", "shade", "seeker", "seeker-back2")
 def job(k, seeds):
     q = N[k]; refs, tag = [], {}
     if q["place"]: tag["place"] = 0; refs.append({"jar": "place-jar2"}.get(q["place"], "place-"+q["place"]))
-    for w in q["who"]: tag[w] = len(refs); refs.append(B.FILE.get(w, w))
+    for w in q["who"]: tag[w] = len(refs); refs.append(B.file(q, w))
     t = lambda *n: next((f" from <ref_image_{tag[x]}>" for x in n if x in tag), "")
     body = q["text"]
     for mark, long, short, names in (("{S}", q.get("look", ""), "the young man", MEN), ("{P}", B.PHEME, "the dog", ("pheme",)), ("{D}", B.DIOG, "the old man", ("diogenes", "diogenes-face"))):

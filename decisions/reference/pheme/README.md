@@ -1,6 +1,6 @@
 # Pheme: final design
 
-**Final.** The author chose MuseSpark1.3-P2-F1, the star-coated Pheme, on 29 Dec 2026 (D48 in [DECIDED.md](../../DECIDED.md)): "Your star-coated Pheme is the winner for the dog look." Use these pictures as the reference for every picture of her in the comic. Each view is its own file at full resolution.
+**Final.** The author chose MuseSpark1.3-P2-F1, the star-coated Pheme, on 29 Dec 2026 (D51 in [DECIDED.md](../../DECIDED.md)): "Your star-coated Pheme is the winner for the dog look." Use these pictures as the reference for every picture of her in the comic. Each view is its own file at full resolution.
 
 | View | File |
 |---|---|

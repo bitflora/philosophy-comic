@@ -5,7 +5,7 @@ Every agent tries each one, in its own space, in the way that its status calls f
 | # | Question, in the author's words | File name | Pictures? | Status |
 |---|---|---|---|---|
 | **P1** | "What does The Seeker look like?" | `P1-seeker-look.md` | yes | decided (D45) |
-| **P2** | "What does his dog look like, and what is her name?" | `P2-dog.md` | yes | decided (D48) |
+| **P2** | "What does his dog look like, and what is her name?" | `P2-dog.md` | yes | decided (D51) |
 | **P3** | What does Plato look like normally? | `P3-plato-look.md` | yes | decided (D49) |
 | **P7** | What does Plato look like in his luchador form? | `P7-plato-luchador.md` | yes | review |
 | **P4** | "What does Aristotle look like?" | `P4-aristotle-look.md` | yes | refinement |
