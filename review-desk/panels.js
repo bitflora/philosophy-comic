@@ -313,7 +313,7 @@ function pics(c, name, p) {
   return el('div', { className: 'ppics', 'data-pics': name },
     fav ? el('button', { type: 'button', className: 'fav', onclick: () => viewVersion(c, name, fav.id) },
       el('img', { src: fav.src, alt: `${p.number}, the favourite` }))
-      : el('div', { className: 'fav empty' }, p.versions.length ? 'No favourite yet. Click a try below.' : 'Not drawn yet.'),
+      : el('div', { className: 'fav empty' }, p.versions.length ? 'No favourite yet. Open a try below, then press "Make it the favourite".' : 'Not drawn yet.'),
     el('div', { className: 'draw' },
       el('button', { type: 'button', className: 'main', onclick: () => drawPanel(name, false) }, 'Draw 3'),
       el('button', { type: 'button', disabled: !fav, title: "Draw again with the favourite's seed, to see what a change to the card did by itself", onclick: () => drawPanel(name, true) }, 'Same seed'),
@@ -321,8 +321,8 @@ function pics(c, name, p) {
       el('span', { className: 'quiet' }, `${p.versions.length} tries`)),
     errors.length ? el('p', { className: 'warn small-print' }, `ComfyUI failed at ${errors.at(-1).at}: ${errors.at(-1).error}`) : null,
     p.versions.length ? el('div', { className: 'strip' }, p.versions.map(v => el('button', {
-      type: 'button', className: v.id === p.card.Favourite ? 'is-fav' : '', title: `${v.id}. Click to make it the favourite`,
-      'aria-pressed': v.id === p.card.Favourite, onclick: () => setFavourite(name, v.id),
+      type: 'button', className: v.id === p.card.Favourite ? 'is-fav' : '', title: v.id === p.card.Favourite ? `${v.id}, the favourite` : `${v.id}. Click to look at it`,
+      'aria-current': v.id === p.card.Favourite ? 'true' : 'false', onclick: () => viewVersion(c, name, v.id),
     }, el('img', { src: v.small, alt: v.id, loading: 'lazy' })))) : null);
 }
 

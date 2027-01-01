@@ -28,7 +28,7 @@ There is no password, so anyone on the network can read, vote and decide while i
 | **Decide** | Choose one idea, or several to combine, and add your own words. The desk shows you the exact line before it writes it. If only part of the point is settled, say so, and the rest stays open |
 | **Change your mind** | Decide again, or pick another stage to reopen the point. The old decision stays on the page, marked as replaced or reopened |
 | **Commit to git** | Commits your votes and decisions and nothing else. It doesn't push. Agents on other machines see them only after a push |
-| **Work out the panels** | The **Panels** tab, at the top. Pick a chapter and a scene. Each panel has its card on the left, which saves itself, and its pictures on the right. **Draw 3** draws three new tries in ComfyUI on this PC. Click a try to make it the favourite, or its big picture to see its prompt against the card. ▲ ▼ ✕, "+ panel" and "Page break here" rearrange the chapter. **Commit panels** commits `comic/` and nothing else. See [`PANELS-DESIGN.md`](PANELS-DESIGN.md) |
+| **Work out the panels** | The **Panels** tab, at the top. Pick a chapter and a scene. Each panel has its card on the left, which saves itself, and its pictures on the right. **Draw 3** draws three new tries in ComfyUI on this PC. Click a try to look at it, with its prompt against the card, and press **Make it the favourite** there to choose it. ▲ ▼ ✕, "+ panel" and "Page break here" rearrange the chapter. **Commit panels** commits `comic/` and nothing else. See [`PANELS-DESIGN.md`](PANELS-DESIGN.md) |
 
 ## One round of refinement
 1. Vote on a point's ideas. A comment on *why* helps more than the vote.

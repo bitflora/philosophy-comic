@@ -149,7 +149,7 @@ The card shows what each one will send. The guide warns against `picture`: "Neve
 │                     │ ─ [+ panel] ─ [page break here] ─                 │
 ```
 - **Sidebar:** chapters, and inside each, its scenes. One scene at a time in the main part. ◀ ▶ go to the scene before and after.
-- **Each panel:** the card on the left, always editable and saved by itself. The favourite large on the right, and the rejected tries small under it, newest first. Click one to make it the favourite, and click it large to see it full size, with its prompt and how that differs from the card now.
+- **Each panel:** the card on the left, always editable and saved by itself. The favourite large on the right, and the rejected tries small under it, newest first. Click one to see it large, with its prompt and how that differs from the card now. Only "Make it the favourite" there changes the favourite, so looking through the tries never does.
 - **Rearranging:** buttons, not dragging. ▲ and ▼ move a panel, and can take it into the scene before or after. "Page break here" goes between two panels. "+ panel" puts a new, empty card there and asks for its name. ✕ takes it out, after asking.
 - **Page view:** a button on each page line lays the page's favourites out in their shapes, without balloons. Lettering comes later, from the dialogue.
 - **Models:** any local model that `draw_jobs.py` knows: `flux3` (the default, D42), `krea2`, `krea2-edit`, `klein4b`, `zimage`. References are greyed out for models that can't take them, and `krea2-edit` takes two at most.
