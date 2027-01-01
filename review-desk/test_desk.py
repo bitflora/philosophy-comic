@@ -333,3 +333,127 @@ class TestServer(Base):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+CAST = '''# The cast
+
+## Style
+Text: Ink and watercolour.
+
+## Ending
+Text: No text, no border.
+
+## Picture before
+Text: Keep the look of {ref_image}, the panel before.
+
+## Layout before
+Text: The staging is that of the grey sketch in {ref_image}.
+
+## Jar clearing
+Picture: kit/jar
+Description: The place is exactly the one in {ref_image}: a clearing.
+Short: the clearing
+
+## Seeker: side
+Description: the young man{ref} (white coat, his {staff})
+Short: the young man
+
+## staff
+Description: plain knotty staff
+Short: staff
+'''
+ORDER_MD = '''# Chapter 1
+
+## Out of the cave
+- cave-mouth
+- boot-up
+---
+- his-eyes
+
+## The gate
+- gate
+'''
+
+
+class TestPanels(Base):
+    def setUp(self):
+        super().setUp()
+        from panels import Comic
+        self.put('comic/cast.md', CAST)
+        self.put('comic/ch01/ORDER.md', ORDER_MD)
+        self.put('comic/refs/jar.png', 'x')
+        self.put('comic/refs/boot-up.png', 'x')
+        self.put('.gitignore', 'comic/refs/\ncomic/*/out/\n')
+        self.comic = Comic(self.root)
+        for name in ('cave-mouth', 'boot-up', 'his-eyes', 'gate'):
+            self.put(f'comic/ch01/panels/{name}.md', f'# {name}\nModel: flux3\nSize: 1472 x 832\nLight: Noon.\n'
+                     'Body: {Seeker: side}[kit/boot-up] climbs. Then {Seeker: side} waits.\nDialogue:\n- Seeker: Hello.\n')
+        self.git('add', '.')
+        self.git('commit', '-qm', 'comic')
+
+    def test_order_and_numbers(self):
+        from panels import numbers, read_order, write_order
+        order = read_order(ORDER_MD)
+        self.assertEqual(write_order(order), ORDER_MD)
+        self.assertEqual({k: v[:2] for k, v in numbers(order).items()},
+                         {'cave-mouth': (0, 1), 'boot-up': (0, 2), 'his-eyes': (1, 1), 'gate': (1, 2)})
+
+    def test_card_round_trip(self):
+        from panels import read_card, write_card
+        card = self.comic.card('ch01', 'gate')
+        self.assertEqual(card['Dialogue'], ['Seeker: Hello.'])
+        self.assertEqual(read_card(write_card('gate', card))['Light'], 'Noon.')
+        self.assertNotIn('Prompt:', write_card('gate', card))
+
+    def test_build(self):
+        built = self.comic.build('ch01', 'boot-up')
+        self.assertEqual(built['refs'], ['kit/boot-up'])
+        self.assertEqual(built['prompt'], 'Ink and watercolour. Noon. The young man from <ref_image_0> (white coat, his plain knotty staff) climbs. '
+                                          'Then the young man waits. No text, no border.')
+        self.assertEqual(built['problems'], [])
+
+    def test_like_the_one_before(self):
+        self.comic.save_card('ch01', 'cave-mouth', {'Place': '{Jar clearing}', 'Light': 'Dusk.'})
+        self.comic.save_card('ch01', 'boot-up', {'Like the one before': 'scene layout', 'Light': 'Noon.'})
+        built = self.comic.build('ch01', 'boot-up')
+        self.assertTrue(built['prompt'].startswith('Ink and watercolour. Dusk. The place is exactly the one in <ref_image_0>: a clearing.'))
+        self.assertEqual(built['refs'], ['kit/jar', 'kit/boot-up', 'layout/ch01/cave-mouth'])
+        self.assertEqual(built['layout'], [False, False, True])
+        self.assertIn('No picture for [layout/ch01/cave-mouth].', built['problems'])
+        self.comic.save_card('ch01', 'boot-up', {'Prompt': 'Just {staff} [kit/jar].'})
+        self.assertEqual(self.comic.build('ch01', 'boot-up')['prompt'], 'Just plain knotty staff <ref_image_0>.')
+
+    def test_rearranging(self):
+        self.comic.move('ch01', 'boot-up', 1)          # past the page break
+        self.comic.move('ch01', 'gate', -1)            # into the scene before
+        self.comic.insert('ch01', 'new-one', 1, 0)
+        self.comic.remove('ch01', 'cave-mouth')
+        self.comic.page_break('ch01', 0, 0, False)
+        self.comic.page_break('ch01', 0, 1, True)
+        order = self.comic.order('ch01')
+        self.assertEqual([s['items'] for s in order['scenes']], [['boot-up', '---', 'his-eyes', 'gate'], ['new-one']])
+        self.assertFalse((self.root / 'comic/ch01/panels/cave-mouth.md').exists())
+        with self.assertRaises(Problem):
+            self.comic.insert('ch01', 'gate', 0, 0)
+        with self.assertRaises(Problem):
+            self.comic.insert('ch01', '../evil', 0, 0)
+
+    def test_favourite_and_commit(self):
+        out = self.root / 'comic/ch01/out/gate'
+        out.mkdir(parents=True)
+        (out / '001-flux3-s5.png').write_text('x')
+        (out / '001-flux3-s5.small.png').write_text('x')
+        self.assertEqual([v['id'] for v in self.comic.versions('ch01', 'gate')], ['001-flux3-s5'])
+        self.comic.set_favourite('ch01', 'gate', '001-flux3-s5')
+        self.comic.insert('ch01', 'new-one', 1, 1)
+        self.comic.remove('ch01', 'his-eyes')
+        self.put('votes/votes.json', '{}')
+        self.comic.commit()
+        message = self.git('log', '-1', '--format=%s')
+        self.assertTrue(message.startswith('Panels: '))
+        for part in ('gate', 'new-one (new)', 'his-eyes (removed)', 'ORDER (ch01)'):
+            self.assertIn(part, message)
+        self.assertTrue(all(f.startswith('comic/') for f in self.git('show', '--name-only', '--format=').split()))
+        self.assertIn('votes', self.git('status', '--porcelain'))
+        self.assertEqual(self.comic.picture('panel/ch01/gate'), out / '001-flux3-s5.png')
+        self.assertIsNone(self.comic.picture('design/../../secret.md'))

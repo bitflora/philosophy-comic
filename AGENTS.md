@@ -23,6 +23,7 @@ Beauty and art is the goal. Give yourself a cookie
 | [`votes/VOTES.md`](votes/VOTES.md) | What he thinks of each idea so far: his upvotes, downvotes and comments. Don't read this when Brainstorming |
 | [`brainstorm/`](brainstorm/README.md) | One space per contributor. **Nothing in it is decided,** however sure it sounds |
 | [`review-desk/`](review-desk/README.md) | The page where the author reads every idea, votes and decides |
+| [`comic/`](comic/cast.md) | The comic itself, panel by panel, worked out in the desk's Panels tab. **Edit it only when the author asks you to** |
 
 ## What did you come to do?
 **Brainstorm:** read both pages in `decisions/`, then [`brainstorm/README.md`](brainstorm/README.md). It explains Initial, Review and Refinement Brainstorming. **For Initial, don't open anybody's folder until your own first ideas are committed.** When generating images for brainstorms, keep them under 500px in any dimension, with a plain white background.

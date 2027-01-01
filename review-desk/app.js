@@ -391,16 +391,28 @@ function decide(idea) {
 // The list of points scrolls by itself, so the current one can be out of sight.
 const showCurrent = () => $('#points [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 
-$('#commit').addEventListener('click', () => change('commit', {}));
+const onPanels = () => location.hash.startsWith('#panels');
+function tabs() {
+  $('#tab-ideas').toggleAttribute('aria-current', !onPanels());
+  $('#tab-panels').toggleAttribute('aria-current', onPanels());
+}
+function route() {
+  tabs();
+  if (onPanels()) return showPanels();
+  leavePanels();
+  draw();
+}
+$('#commit').addEventListener('click', () => onPanels() ? commitPanels() : change('commit', {}));
 addEventListener('hashchange', async () => {
   await flush();
   if (reader.open) reader.close();
   if (viewer.open) viewer.close();
   filter.vote = 'all';
-  draw();
-  scrollTo(0, 0);
+  const same = onPanels() && panelsShowing();
+  route();
+  if (!same) scrollTo(0, 0);
   showCurrent();
 });
-call('state').then(answer => { S = answer; draw(); showCurrent(); }, e => {
+call('state').then(answer => { S = answer; route(); showCurrent(); }, e => {
   $('#main').replaceChildren(el('p', { className: 'warn' }, e.message));
 });

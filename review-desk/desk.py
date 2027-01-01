@@ -14,6 +14,7 @@ import argparse
 import html
 import json
 import mimetypes
+import re
 import socket
 import sys
 import threading
@@ -24,12 +25,14 @@ from urllib.parse import unquote, urlsplit
 
 import md
 from designs import designs
+from drawing import Drawer, running
 from ideas import Ideas
+from panels import Comic
 from records import FILES, Problem, Records
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-PAGE = {'/': 'index.html', '/app.js': 'app.js', '/style.css': 'style.css'}
+PAGE = {'/': 'index.html', '/app.js': 'app.js', '/panels.js': 'panels.js', '/style.css': 'style.css'}
 LOCK = threading.Lock()
 
 
@@ -41,6 +44,40 @@ def state(records, ideas):
     return dict(points=points, designs=designs(records.root), rest=ideas.rest, votes=records.votes(), decisions=records.decisions(),
                 next=f'D{records.next_number()}', uncommitted=records.uncommitted(),
                 warnings=[f'{who}: {text}' for who, text in ideas.warnings])
+
+
+def panels_state(comic, drawer):
+    return dict(comic.state(), queue=drawer.status(), comfy=running())
+
+
+def act_panels(comic, drawer, action, data):
+    """One change on the Panels tab. Returns the whole tab again, except after saving a card, which returns only that card."""
+    chapter = data.get('chapter')
+    if action == 'save':
+        comic.save_card(chapter, data['panel'], data['fields'])
+        card = comic.card(chapter, data['panel'])
+        built = comic.build(chapter, data['panel'], card)
+        return dict(card=card, built=built, template=comic.template(chapter, data['panel'], card),
+                    refs=[dict(id=r, src=comic.src(p) if (p := comic.picture(r)) else None) for r in built['refs']],
+                    uncommitted=comic.uncommitted())
+    if action == 'draw':
+        drawer.add(chapter, data['panel'], bool(data.get('same_seed')))
+        return dict(queue=drawer.status())
+    if action == 'favourite':
+        comic.set_favourite(chapter, data['panel'], data.get('version'))
+    elif action == 'insert':
+        comic.insert(chapter, data['panel'], int(data['scene']), int(data['at']))
+    elif action == 'remove':
+        comic.remove(chapter, data['panel'])
+    elif action == 'move':
+        comic.move(chapter, data['panel'], -1 if data['by'] < 0 else 1)
+    elif action == 'break':
+        comic.page_break(chapter, int(data['scene']), int(data['at']), bool(data['on']))
+    elif action == 'commit':
+        comic.commit()
+    else:
+        raise Problem(f'Unknown action: {action}')
+    return panels_state(comic, drawer)
 
 
 def act(records, action, data):
@@ -69,6 +106,8 @@ def act(records, action, data):
 
 class Handler(BaseHTTPRequestHandler):
     records = Records(ROOT)
+    comic = Comic(ROOT)
+    drawer = Drawer(comic)
 
     def log_message(self, *args):
         pass
@@ -99,9 +138,9 @@ class Handler(BaseHTTPRequestHandler):
         return self.headers.get('Host') in hosts and (not origin or origin in [f'http://{h}' for h in hosts])
 
     def file(self, name, types):
-        """A file inside brainstorm/, decisions/ or votes/, or None."""
+        """A file inside brainstorm/, comic/, decisions/ or votes/, or None."""
         path = (self.records.root / name).resolve()
-        inside = any(path.is_relative_to((self.records.root / d).resolve()) for d in ('brainstorm', 'decisions', 'votes'))
+        inside = any(path.is_relative_to((self.records.root / d).resolve()) for d in ('brainstorm', 'comic', 'decisions', 'votes'))
         return path if inside and path.suffix.lower() in types and path.is_file() else None
 
     def do_GET(self):
@@ -118,6 +157,16 @@ class Handler(BaseHTTPRequestHandler):
                     ideas = Ideas(self.records.root)
                     self.records.write_summary(ideas)
                     return self.reply(json.dumps(state(self.records, ideas)))
+            if url == '/api/panels':
+                with LOCK:
+                    return self.reply(json.dumps(panels_state(self.comic, self.drawer)))
+            if url == '/api/panels/queue':
+                return self.reply(json.dumps(self.drawer.status()))
+            if url.startswith('/api/version/'):
+                chapter, panel, version = url.removeprefix('/api/version/').split('/')
+                if not re.fullmatch(r'[\w.-]+', version):
+                    raise Problem('No such picture.')
+                return self.reply(json.dumps(self.comic.version_info(chapter, panel, version)))
             if url.startswith('/img/') and (path := self.file(url[5:], md.IMAGE_TYPES)):
                 return self.reply(path.read_bytes(), mimetypes.guess_type(path.name)[0] or 'image/jpeg')
             if url.startswith('/doc/') and (path := self.file(url[5:], md.DOC_TYPES)):
@@ -140,7 +189,9 @@ class Handler(BaseHTTPRequestHandler):
         try:
             data = json.loads(self.rfile.read(int(self.headers.get('Content-Length', 0))))
             with LOCK:
-                result = act(self.records, self.path.removeprefix('/api/'), data)
+                action = self.path.removeprefix('/api/')
+                result = act_panels(self.comic, self.drawer, action.removeprefix('panels/'), data) \
+                    if action.startswith('panels/') else act(self.records, action, data)
             self.reply(json.dumps(result))
         except Problem as p:
             self.problem(str(p), 400)

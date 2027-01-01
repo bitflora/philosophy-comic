@@ -75,18 +75,16 @@ Like the one before: layout
 Beat: The jar stands up.
 Shape: wide, half the page
 Camera: Extreme low view from the ground between the tiny pots, looking up...
-Place: kit:place-jar
-Who: {Diogenes}, {lantern}
-Body: {Diogenes} towers over us on its long jointed legs...
+Place: {Jar clearing}
+Who: Diogenes, lantern
+Body: {Diogenes}[kit/crab-rise] towers over us on its long jointed legs...
 Face: The old man leans out of the black mouth of the jar...
 Props: Deep hatched shadow under the jar.
-Light: High noon, hard white sun straight overhead, very short shadows.
+Light: {Noon}
 Keep clear:
 Repeats: The first time anything is bigger than he is.
-References: kit:crab-rise, kit:lantern
+References:
 Dialogue:
-- Seeker: Why the lantern? The sun is up, old man.
-- Diogenes: It hasn't helped.
 ```
 - The **prompt is built from the card** in the guide's order: style, light, place, people, props, the ending. The beat, shape, repeats, keep clear and dialogue go into the card only, not into the prompt. The tab shows the whole prompt under the card. The style block and the ending are the same for every panel, so they live at the top of `cast.md`.
 - **Prompt:** if he edits the built prompt himself, it's saved as a `Prompt:` field that replaces the built one. A marker says so, and a button goes back to the built prompt.
@@ -94,31 +92,34 @@ Dialogue:
 
 ### cast.md
 ```
-# Style
-Full-colour seinen manga illustration, scratchy brown-black ink lines...
+## Style
+Text: Full-colour seinen manga illustration, scratchy brown-black ink lines...
 
-# Ending
-Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once...
+## Ending
+Text: Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once...
 
-## Seeker
-Token: {Seeker}
-Picture: design:seeker/turn-front.jpg
-Description: the young man from {ref} (black curly hair tied at the nape with a purple cord, ...)
+## Noon
+Text: High noon, hard white sun straight overhead, very short shadows.
+
+## Seeker: front
+Picture: design/seeker/turn-front.jpg
+Description: the young man{ref} (black curly hair tied at the nape with a purple cord, ...)
 Short: the young man
-
-## Seeker: grey robe
-Token: {Seeker: grey robe}
-Picture: kit:seeker-grey-robe
-Description: ...
 ```
-The first time a person appears in a prompt, they get their full description and their picture. After that, their short name. That's how `shots.py` already does it. One entry for each state in the guide's state table. Change the coat here, and every panel that has it changes.
+- `{Name}` in a card is an entry. The first time it appears in a prompt it gives its **Description** and sends its **Picture**; after that, only its **Short** name. That's how `shots.py` already does it. One entry for each state in the guide's state table. Change the coat here, and every panel that has it changes.
+- In a Description, `{ref}` becomes " from <ref_image_N>" and `{ref_image}` becomes "<ref_image_N>". With no picture, both vanish. A Description can name other entries (`{Old man}` inside `{Diogenes}`).
+- `{Seeker: side}[kit/boot-up]` gives the entry another picture in this panel only.
+- `Text:` is an entry with no picture and no short name: places without pictures, lights, the style and the ending.
+- Style, Ending, Picture before and Layout before are fixed: the desk uses them to build every prompt.
 
 ### The pictures
 - **Kit pictures** are in `comic/refs/`, one file each, named by what they show (`boot-up.png`, `place-jar.png`). Agents make them when he asks for them.
 - **References** on a card, and a cast entry's picture, can come from three places:
-  - `design:seeker/pose-walking.jpg`, the final designs in `decisions/reference/`
-  - `kit:boot-up`, the kit folder
-  - `panel:ch01/jar-stands-up`, another panel's favourite. This is a live link: it follows whichever picture is the favourite at the time of drawing
+  - `[design/seeker/turn-front.jpg]`, the final designs in `decisions/reference/`
+  - `[kit/boot-up]`, the kit folder
+  - `[panel/ch01/jar-stands-up]`, another panel's favourite. This is a live link: it follows whichever picture is the favourite at the time of drawing
+  - `[layout/ch01/jar-stands-up]`, the same, greyed and blurred, as a layout
+- Written anywhere in a card's text, a reference becomes `<ref_image_N>` in the prompt. In the References field, it is sent without being named.
 - **The picker** on the card lists the final designs and other panels' favourites as pictures, and the kit by name. You can't drop new pictures into it.
 
 ## "Like the one before"
@@ -168,8 +169,8 @@ A "Commit panels" button, like the desk's commit button today. It commits `comic
 - **The first fall:** the panels in `Opus5.6-b/art-trials/ch01-first-fall/panels.py`, turned into cards.
 - **The rest:** an agent breaks each scene into panels and writes the cards from the script. They come in with no pictures.
 - **Where the script has changed since a trial** (Diogenes as a crab, the living country, the final Pheme), the script wins, and the card follows it.
-- **Old pictures:** every picture drawn for these panels on this PC comes in as a try. That's from `ch01-opening`, `ch01-opening-2`, `ch01-first-fall` and Opus5.6's older pages in `comic/chapters/ch01`. Prompt and seed come from `jobs/` and `log.jsonl` where they're there. The picture that's on the page now becomes the favourite. Opus5.6's pages follow an older script, so only panels that still match a card come in.
-- **Kit:** the `refs/` pictures of those trials are copied into `comic/refs/`, and the cards point at them.
+- **Old pictures:** every picture drawn for these panels on this PC comes in as a try. That's from `ch01-opening`, `ch01-opening-2`, `ch01-first-fall` and Opus5.6's older pages in `comic/chapters/ch01`. Prompt and seed come from `jobs/` and `log.jsonl` where they're there. The picture that's on the page now becomes the favourite. Opus5.6's pages follow an older script and an older Seeker. None of them matched a card, so none came in.
+- **Kit:** the `refs/` pictures of those trials are copied into `comic/refs/`, and the cards point at them. The faces from `seeker-faces` are `seeker-<name>`, and the first fall's are `fall-<name>`.
 - **Cast:** the descriptions in `words.py` and `cast.py`, one entry for each state in the guide's state table.
 
 Later chapters come in the same way, when the author asks an agent to draft one. The tab has no "new chapter" button.
