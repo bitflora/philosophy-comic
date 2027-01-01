@@ -1,0 +1,71 @@
+[
+ {
+  "name": "3.2",
+  "model": "flux3",
+  "size": [
+   1024,
+   800
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "old-face",
+   "lantern"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Extreme close-up. Only the face of the old man from <ref_image_0>, a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, and close in front of it, on the left, large and cut off by the edge, one dusty glass pane and the iron frame of one ordinary small six-sided iron hand lantern from <ref_image_1>, dark, unlit and empty, no flame. He looks at us through the empty glass: one eye is seen through the pane, the other beside it. His pale grey eyes look straight at us, patient, searching, merciless. Mouth closed. Behind him, black. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "3.3",
+  "model": "flux3",
+  "size": [
+   1024,
+   800
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "recoil",
+   "seeker-sincere",
+   "lantern"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Close view of the head and shoulders of the young man from <ref_image_0> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white coat with a gold collar, leopard hide on his left shoulder only, on the right of the picture), seen from the front, a little from below, on the right of the picture, with empty pale teal sky behind him. In the left foreground, cut off by the edge, the tip of a gigantic rust-brown barnacled crab claw is going down out of the picture, with one ordinary small six-sided iron hand lantern from <ref_image_2>, dark, unlit and empty, no flame hanging from it by its ring, now at the height of his chest. His face is the face in <ref_image_1>, but not smiling: his eyebrows are up, his eyes look straight past the lantern at somebody in front of him, and his lips are a little parted, caught without an answer. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "4.1",
+  "model": "flux3",
+  "size": [
+   1472,
+   976
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "pots",
+   "arms-wide",
+   "seeker-sincere"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth with long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; behind it a wall of knee-high copper-coloured grass, thick and glossy, rippling in the wind; and far away on the horizon a small shining white city on a round hill, with one thin straight thread of bright blue light standing up from the middle of it, under a pale bleached teal sky with one faint thin white ring arching across it. Low view from below, from the knees up. He stands in the right half of the picture; far behind him on the left the small white city and its thread of blue light stand on the horizon. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), in the pose of <ref_image_1>, throws both arms wide like an actor taking the stage. His right fist, on the left of the picture, holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it out away from him, and its top points back at the far city. His left hand, on the right of the picture, is open and empty, palm up. His cape swings out behind him. His face is the face in <ref_image_2>: head tilted, a proud lazy half smile with closed lips, one eyebrow raised. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "4.2",
+  "model": "flux3",
+  "size": [
+   1536,
+   432
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "old-face"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Close view, a wide strip, with the face on the left and empty pale teal sky on the whole right half. The head and one bony shoulder of the old man from <ref_image_0>, a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, in strict profile, facing right, leaning out past the curved rim of a terracotta jar at the left edge. He isn't looking at us: his pale eyes look far away to the right, at the horizon, tired, without hope and without anger. His mouth is a little open, speaking. The wind moves his beard. A thin cold blue light lies along the edge of his nose and brow. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ }
+]

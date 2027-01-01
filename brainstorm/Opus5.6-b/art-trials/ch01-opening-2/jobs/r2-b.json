@@ -1,0 +1,94 @@
+[
+ {
+  "name": "2.3",
+  "model": "flux3",
+  "size": [
+   1472,
+   1040
+  ],
+  "seeds": [
+   11,
+   12
+  ],
+  "refs": [
+   "jar",
+   "crab-rise",
+   "lantern",
+   "rough-2.3"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The staging is exactly that of the grey sketch in <ref_image_3>: the same steep camera from the ground, and the same position, size and pose of the legs, the claw, the lantern, the jar and the old man. The sketch is only a blurred layout without colours or details; those come only from the other reference pictures. Draw everything sharp. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Extreme low view from the ground between the tiny pots, looking up. The creature towers over us and fills the picture, black against the white noon sky. The giant hermit crab from <ref_image_1> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up) towers over us on its long jointed legs, in a new pose. All its legs come out of the jar's mouth, under the old man. In the near foreground on the left one huge leg stabs into the red earth beside us. The gigantic claw swings out over our heads at the top of the picture, and one ordinary small six-sided iron hand lantern from <ref_image_2>, dark, unlit and empty, no flame dangles from its tip. Red dust and clods rain down off the jar. Small pots stand round its feet, none of them broken. The old man leans out of the black mouth of the jar and looks down straight at us with pale wide eyes, mouth closed. Deep hatched shadow under the jar. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "3.4",
+  "model": "flux3",
+  "size": [
+   1472,
+   768
+  ],
+  "seeds": [
+   11,
+   12
+  ],
+  "refs": [
+   "jar",
+   "crab-bow",
+   "pheme-sit",
+   "lantern"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide side view from close to the ground. On the right the giant hermit crab from <ref_image_1> (its shell is one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side; out of the jar's wide round mouth come its dusty rust-brown barnacled crab legs and two claws, one small and one gigantic; and in the dark of the same mouth, above the legs, sits a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, a man of ordinary size, seen only from the waist up), in the pose of <ref_image_1>, has folded its front legs and bowed down, so that the rim of the jar nearly touches the earth. Its gigantic claw lies along the ground and holds one ordinary small six-sided iron hand lantern from <ref_image_3>, dark, unlit and empty, no flame up in front of the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail), who sits upright and still on the left, in side view, facing right. The old man leans low out of the jar with his head bowed deeply to her and one bony hand on his chest. She looks back at him calmly. She is an ordinary dog and the jar is as big as a hut: the jar towers over both of them, and the top of her head comes up only to the old man's bowed face. The lantern stands between them, small, six-sided and round-roofed, without a flame. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "4.3",
+  "model": "flux3",
+  "size": [
+   1472,
+   880
+  ],
+  "seeds": [
+   11,
+   12
+  ],
+  "refs": [
+   "jar",
+   "shoulder",
+   "pheme-sit",
+   "crab-side"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a wide clearing of bare red earth in a plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind; in the clearing one cracked old terracotta wine jar as big as a hut, with two round handles, lying on its side, its round mouth black and empty, and around it long straight rows of tiny lidded clay pots, ankle-high, no bigger than a loaf of bread, half buried; a pale bleached teal sky with one faint thin white ring arching across it. Wide view from behind the young man, who stands large in the left foreground, full length; the jar lies further back on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. From behind, the ragged patchwork cape of leopard hide, red, blue and black cloth covers only the left half of his back, on the left of the picture; the right half is plain white coat, with a boxy brown satchel at his right hip), in the pose of <ref_image_1>, stands with his back to us, one boot crossed over the other, his right hand on his hip, his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it over his left shoulder like a fishing rod. Beside him, on his right, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) sits and looks back up at him. Ahead of them the hut-sized jar from <ref_image_3> has sunk down on the earth again, and the last of the crab is being pulled in: only two rust-brown leg tips and the end of the gigantic claw still stick out of its black mouth, drawing a small dark six-sided unlit lantern in after it. We see only the edge of the young man's cheek. The old man is gone in the dark. Dust settles round the jar. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "3.3",
+  "model": "flux3",
+  "size": [
+   1024,
+   800
+  ],
+  "seeds": [
+   11,
+   12
+  ],
+  "refs": [
+   "seeker-angry",
+   "recoil",
+   "lantern"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Close view of the head and shoulders of the young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white coat with a gold collar, leopard hide on his left shoulder only, on the right of the picture), on the right of the picture, turned three-quarters to the left, with empty pale teal sky behind him. His head is upright, not tilted, and drawn back, the chin pulled in. In the left foreground, cut off by the edge, the tip of a gigantic rust-brown barnacled crab claw is going down out of the picture, with one ordinary small six-sided iron hand lantern from <ref_image_2>, dark, unlit and empty, no flame hanging from it by its ring, now at the height of his chest. His face is the face in <ref_image_0>, but he isn't angry yet: he is stung. Both eyebrows are raised high, his eyes are wide open and stare straight to the left at somebody in front of him, and his lips are a little parted, caught without an answer. Calm air, nothing flies around him. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "4.2",
+  "model": "flux3",
+  "size": [
+   1536,
+   432
+  ],
+  "seeds": [
+   11,
+   12
+  ],
+  "refs": [
+   "old-face",
+   "crab-side"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. A wide strip. His whole head, from the top of his hair to the end of his beard, is inside the picture, left of the middle, with air above it. The whole right half is empty pale teal sky. The head and one bony shoulder of the old man from <ref_image_0>, a starved, very old beggar with sunken cheeks, pale staring eyes, long tangled grey hair, a long ragged grey beard, visible ribs, thin bony arms and torn grey-brown rags, in strict profile, facing right, leaning out of the black mouth of his huge terracotta jar, the one in <ref_image_1>. The thick cracked rim of the jar stands behind his shoulder at the left edge, taller than the picture. He isn't looking at us: his pale eyes look far away to the right, at the horizon, tired, without hope and without anger. His mouth is a little open, speaking. The wind moves his beard. A thin cold blue light lies along the edge of his nose and brow. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ }
+]

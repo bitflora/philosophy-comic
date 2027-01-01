@@ -1,0 +1,72 @@
+[
+ {
+  "name": "0.4",
+  "model": "flux3",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "shade-grim",
+   "seeker",
+   "pheme-front"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Low view from in front, from the knees up, large, in the middle of the picture. Directly behind, a huge pitch-black cave mouth in a dark red cliff. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), whose face, hair and raised hand are those in <ref_image_0>, has just stepped out of the cave. He shades his eyes: his right hand is raised to his brow like the peak of a cap, palm down, fingers straight and together. His left arm is stretched out to the side and his left fist is closed tightly around the middle of his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it, planted upright on the right of the picture. On the left of the picture, at his hip, half still in the black shadow of the cave, stands the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail), her head as high as his belt, ears hanging, looking out past us. Blinded after the long dark, he squints, eyes almost shut under a hard dark band of shadow, brows drawn together, mouth closed with the corners turned down, no smile at all. There is only this one staff. The light is so strong that the ground and the rock at the edges of the picture bleach out to white paper. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "1.1",
+  "model": "flux3",
+  "size": [
+   1472,
+   896
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "cave",
+   "boot-up",
+   "pheme-side"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: a high dark red cliff on the left with one huge black cave mouth, and a wide open living plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind, running to the horizon, under a pale bleached teal sky with one faint thin white ring arching across it. Very wide view from the side. The figures are small against the high cliff, in the middle of the picture, with the whole open plain before them on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back), in the pose of <ref_image_1>, has his right boot planted high on a boulder that sticks out of the grass, and leans forward over the raised knee, facing right. He holds his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it upright in front of the boulder. The wind blows his cape and the skirt of his coat out behind him to the left. Behind him, up to her chest in the copper grass, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) stands facing right, nose lifted to the wind. His chin is lifted and he looks far out to the right. All the grass leans toward him. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "1.2",
+  "model": "flux3",
+  "size": [
+   1536,
+   576
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "shade-grim"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Extreme close-up, a very wide narrow strip: only the eyes, the brows and the bridge of the nose of the young man from <ref_image_0> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white coat with a gold collar, leopard hide on his left shoulder only, on the right of the picture), filling the whole width of the picture, seen from straight in front. Loose black curls blow across his forehead. His hands are not in the picture. Both dark brown eyes are wide open now after squinting, with small black pupils, hungry, fixed on something far away. In each iris there is the tiny sharp reflection of a white city with a thin upright line of bright blue light. Heavy black brows, level. Hard noon sun on his skin. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ },
+ {
+  "name": "1.3",
+  "model": "flux3",
+  "size": [
+   1472,
+   1088
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "refs": [
+   "city",
+   "back-hand",
+   "pheme-back"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. The place is exactly the one in <ref_image_0>: an endless open plain of knee-high copper-coloured grass, thick and glossy, rippling in the wind, and far away on the horizon a small shining white city on a round hill, with one thin straight thread of bright blue light standing up from the middle of it into the sky, under a pale bleached teal sky with one faint thin white ring arching across it. Wide view from behind and a little above. The two figures stand low in the left third of the picture, waist-deep in grass; the far city is on the right. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. From behind, the ragged patchwork cape of leopard hide, red, blue and black cloth covers only the left half of his back, on the left of the picture; the right half is plain white coat, with a boxy brown satchel at his right hip), in the pose of <ref_image_1>, stands with his back to us, his weight on his right leg, leaning on his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it, which he holds in his right hand. At his left side, on the left of the picture, the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail) stands with her back to us, her head as high as his belt, and his left hand rests on the top of her head. Both look at the city. No face is seen. The wind draws long waves through the grass toward the city. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ }
+]

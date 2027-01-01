@@ -1,0 +1,20 @@
+[
+ {
+  "name": "0.4",
+  "model": "flux3",
+  "size": [
+   1536,
+   1024
+  ],
+  "seeds": [
+   3,
+   4
+  ],
+  "refs": [
+   "shade-grim",
+   "seeker",
+   "pheme-front"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Low view from in front, from the knees up, large, in the middle of the picture. Directly behind, a huge pitch-black cave mouth in a dark red cliff. The young man from <ref_image_1> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots), whose face, hair and raised hand are those in <ref_image_0>, has just stepped out of the cave. He shades his eyes: his right hand is raised to his brow like the peak of a cap, palm down, fingers straight and together. His left arm is stretched out to the side and his left fist is closed tightly around the middle of his plain knotty wooden staff with a hooked top, taller than he is, with nothing hanging from it, planted upright on the right of the picture. On the left of the picture, a step behind him and half still in the black shadow of the cave, stands the tall slender waist-high sighthound from <ref_image_2> (long narrow head, deep chest, long legs, blue-black coat sprinkled with tiny pale stars, white throat and chest, four white paws, very long silky feathered ears hanging down past her jaw, two amber-orange eyes, a thin purple cord knotted at her throat, a short bobbed stump of a tail), small beside him: the top of her head is no higher than his belt buckle, in the lower half of the picture. Seen from the front, so no tail is visible. Her ears hang, and she looks out past us. Blinded after the long dark, he squints, eyes almost shut under a hard dark band of shadow, brows drawn together, mouth closed with the corners turned down, no smile at all. There is only this one staff. The light is so strong that the ground and the rock at the edges of the picture bleach out to white paper. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ }
+]
