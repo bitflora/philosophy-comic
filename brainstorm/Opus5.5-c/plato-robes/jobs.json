@@ -1,0 +1,40 @@
+[
+ {
+  "name": "A-raphael",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1536,
+   1024
+  ],
+  "mp": 1.5,
+  "refs": [
+   "brainstorm/Instinct/review/images/P3-R1.jpg"
+  ],
+  "prompt": "Edit <ref_image_0>. Change only the old wrestler's clothes, in both panels, to the robes Plato wears in Raphael's fresco The School of Athens. Underneath: a long violet tunic of soft mauve-purple cloth, with a round neck and long sleeves down to the wrists, falling to his ankles. Over it: a great rose-red mantle of heavy cloth, thrown over his left shoulder, hanging down his back, wrapped round his hips and legs in deep folds, with its end draped over his left forearm. The glowing white reins still loop round both wrists, over the ends of the violet sleeves. He is still barefoot. In the right-hand panel the same violet tunic and red mantle whip and billow as he is dragged. Keep everything else in the picture exactly as it is: his face, grey hair and beard, his huge build, the two winged horses, the glowing reins, the floating solids, the poses, the framing, the pale paper, and the same ink line and watercolour.",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "name": "B-raphael-bare-arm",
+  "kind": "flux3",
+  "variant": "int8",
+  "size": [
+   1536,
+   1024
+  ],
+  "mp": 1.5,
+  "refs": [
+   "brainstorm/Instinct/review/images/P3-R1.jpg"
+  ],
+  "prompt": "Edit <ref_image_0>. Change only the old wrestler's clothes, in both panels, to the colours and layers of Plato's robes in Raphael's fresco The School of Athens, cut so that his right shoulder, right arm and the right half of his chest stay bare as they are now. Underneath: a long violet tunic of soft mauve-purple cloth, pinned at his left shoulder, falling to his ankles. Over it: a great rose-red mantle of heavy cloth, thrown over his left shoulder, wrapped round his hips and legs in deep folds, with its end hanging over his left forearm. He is still barefoot. In the right-hand panel the same violet tunic and red mantle whip and billow as he is dragged. Keep everything else in the picture exactly as it is: his face, grey hair and beard, his huge muscular build, the two winged horses, the glowing reins round his wrists, the floating solids, the poses, the framing, the pale paper, and the same ink line and watercolour.",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ }
+]
