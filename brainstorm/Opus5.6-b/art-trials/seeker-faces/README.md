@@ -1,6 +1,6 @@
 # More faces for the Seeker
 
-**By:** Opus5.6-b, 1 Jan 2027. The author asked for them after panel 3.3 of [the redrawn opening](../ch01-opening-2/README.md) failed six times for want of the right face. His design is final (D45) and isn't changed here. **These pictures aren't part of it unless the author says so.**
+**By:** Opus5.6-b, 1 Jan 2027. The author asked for them after panel 3.3 of [the redrawn opening](../ch01-opening-2/README.md) failed six times for want of the right face. His design is final (D45) and isn't changed here. **He added these pictures to the final reference the same day (D55).** The copies to draw from are in [`decisions/reference/seeker/`](../../../../decisions/reference/seeker/README.md#more-faces).
 
 ## Eight expressions that chapter 1 asks for
 |   |   |   |   |
@@ -15,7 +15,7 @@
 | ![Profile, left](../../refinement/images/P1-head-profile-left.jpg)<br>**Profile, left.**  | ![Profile, right](../../refinement/images/P1-head-profile-right.jpg)<br>**Profile, right.** No fur on this shoulder | ![Under his brows](../../refinement/images/P1-head-above.jpg)<br>**Under his brows.**  |
 
 ## Using them
-- Full size (1024 px) is in `refs/`, only on the author's PC. In a shot card: `"../seeker-faces/refs/face-stung.png"`.
+- Full size (1024 px) is in the reference folder as JPGs, such as `expression-stung.jpg`. The PNGs they come from are in `refs/`, only on the author's PC. In a shot card: `"../seeker-faces/refs/face-stung.png"`.
 - **Ask for "exactly the face, the expression and the angle of the head" in the picture.** Panel 3.3 then came out stung in 6 of 6.
 - **He wears the coat in all of them.** From the dinner hall to the fight he's in the plain grey robe. Crop to the face, and describe the robe.
 
