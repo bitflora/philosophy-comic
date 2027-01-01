@@ -126,11 +126,11 @@
 | **Beat** | Nobody has ever told him no so fast. |
 | **Differs** | His face, seen past the lantern as it goes down. |
 | **Place** | none |
-| **Camera** | Close view of the head and shoulders of {S}, on the right of the picture, turned three-quarters to the left, with empty pale teal sky behind him. His head is upright, not tilted, and drawn back, the chin pulled in. |
-| **Body** | In the left foreground, cut off by the edge, the smooth orange-brown pincers of a gigantic crab claw come in from the left and lower {L}, which hangs from them by its ring, down to the height of his chest. |
-| **Face** | He holds his head as in <ref_image_0>, but his face is calm and young like the face in <ref_image_1>: heavy-lidded dark brown eyes, normal size, looking to the left past the lantern; one eyebrow is raised, the mouth is closed and has just stopped smiling. His pride is hurt and he hides it. Calm air, nothing flies around him. |
+| **Camera** | Close view of the head and shoulders of {S}, on the right of the picture, turned three-quarters to the left, with empty pale teal sky behind him. His head is upright and level, not tilted. |
+| **Body** | In the top left corner, cut off by the top edge, the tip of a gigantic dusty dark rust-brown crab claw reaches down into the picture from above, and {L} hangs from it by its ring, at the height of his chin. The claw belongs to somebody outside the picture. Under the lantern there is only empty sky. His own arms hang down, out of the picture. |
+| **Face** | Exactly the face, the expression and the angle of the head in <ref_image_0>: somebody has just told him no, and it has gone in. His eyes stare to the left, past the lantern, at somebody in front of him. No smile, no anger. Calm air, nothing flies around him. |
 | **Keep clear** | top left |
-| **References** | seeker-angry, seeker-sincere, lantern |
+| **References** | ../seeker-faces/refs/face-stung.png, lantern |
 
 ## 3.4
 | | |

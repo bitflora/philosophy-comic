@@ -1,0 +1,20 @@
+[
+ {
+  "name": "3.3",
+  "model": "flux3",
+  "size": [
+   1024,
+   800
+  ],
+  "seeds": [
+   31,
+   32,
+   33
+  ],
+  "refs": [
+   "../seeker-faces/refs/face-stung.png",
+   "lantern"
+  ],
+  "prompt": "Full-colour seinen manga illustration, scratchy brown-black ink lines of varied weight, dense fine hatching, spotted blacks, muted earthy watercolour tones, a little paper grain. High noon, hard white sun straight overhead, very short shadows. Close view of the head and shoulders of the young man from <ref_image_0> (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, white coat with a gold collar, leopard hide on his left shoulder only, on the right of the picture), on the right of the picture, turned three-quarters to the left, with empty pale teal sky behind him. His head is upright and level, not tilted. In the left foreground, cut off by the edge, the smooth orange-brown pincers of a gigantic crab claw come in from the left and lower one ordinary small six-sided iron hand lantern from <ref_image_1>, dark, unlit and empty, no flame, which hangs from them by its ring, down to the height of his chest. Exactly the face, the expression and the angle of the head in <ref_image_0>: somebody has just told him no, and it has gone in. His eyes stare to the left, past the lantern, at somebody in front of him. No smile, no anger. Calm air, nothing flies around him. Same faces, clothes, colours and ink line as in the reference pictures. Each person appears only once. Serious mood. No text, no lettering, no speech balloons, no border, no signature."
+ }
+]

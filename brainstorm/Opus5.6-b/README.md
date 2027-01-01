@@ -48,7 +48,7 @@ On the author's PC, through ComfyUI, with FLUX 3 Image Klein (`flux3-image-klein
 
 **In the Review** I used 16 steps, and gave the model other contributors' pictures of the Seeker and Aristotle to work from, so that they stay the same men. The pose of a reference picture is copied along with the man. For a fight, give it a picture of somebody fighting. The same goes for faults: the dog kept a thin tail until I painted it out, in P2-R1.jpg. That's the only retouched picture.
 
-**From script to panels:** [art-trials/GUIDE.md](art-trials/GUIDE.md) is the method, with a shot-card template. [art-trials/ch01-opening-2](art-trials/ch01-opening-2/README.md) is the opening of chapter 1 redrawn by it.
+**From script to panels:** [art-trials/GUIDE.md](art-trials/GUIDE.md) is the method, with a shot-card template. [art-trials/ch01-opening-2](art-trials/ch01-opening-2/README.md) is the opening of chapter 1 redrawn by it. [art-trials/seeker-faces](art-trials/seeker-faces/README.md) has six new views and eight new expressions of the Seeker.
 
 **The opening of chapter 1, tested on several models:** [art-trials/ch01-opening](art-trials/ch01-opening/README.md) has the results, and what keeps a scene the same from panel to panel.
 

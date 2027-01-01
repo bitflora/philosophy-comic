@@ -1,0 +1,18 @@
+"""Eight expressions that chapter 1 needs, each drawn on an upright head. Draw with: python ../ch01-opening-2/draw.py ../seeker-faces/faces.py ../seeker-faces/out/faces"""
+from words import STYLE
+R = "../seeker-faces/refs/"
+LOOK = "black curly hair tied at the nape with a purple cord, gold hoop earrings, faded purple scarf, white coat with a gold-trimmed collar, leopard hide on his left shoulder only, on the right of the picture"
+def F(name, ref, view, face):
+    return dict(name=name, model="flux3", seeds=[1, 2], size=[1024, 1024], refs=[R+ref+".png"],
+      prompt=STYLE + f"The same young man as in <ref_image_0>, with the same face shape, hair and clothes, in the same view ({view}), but with a completely different expression. {face} ({LOOK}.) Head and shoulders only, hands not visible. Plain white background, no scenery, no text, no lettering, no signature, no border.")
+L, FR, RI = "turned three-quarters to the left, head upright", "straight from the front, head upright", "turned three-quarters to the right, head upright"
+JOBS = [
+ F("listening", "head-right34", RI, "He is listening closely to somebody on the right, and has forgotten himself. His eyes are wide awake and fixed on the speaker, the lids raised, both eyebrows a little lifted and level, the lips just parted, the head pushed slightly forward. No smile."),
+ F("surprised", "head-front", FR, "He has been caught by surprise. His eyes are wide open and round, with white showing above the brown irises, both eyebrows shoot up high and wrinkle his forehead, and his mouth has dropped a little open. No smile, no anger."),
+ F("stung", "up-left", L, "Somebody has just told him no, to his face, and it has gone in. All the charm has dropped off his face. His eyes are open wide and wet, staring to the left at the speaker. The inner ends of his eyebrows are pulled up and together, with a small crease between them. His lips are slightly parted, as if he had been going to speak and lost the words; the jaw is slack, the cheeks flat. He looks suddenly very young. No smile, no anger, no sneer."),
+ F("uneasy", "head-front", FR, "He has seen something that he would rather not have seen, and is swallowing it. His face is turned to us, but his eyes have slid away to the lower left corner. One eyebrow is drawn down, the lips are pressed together in a thin line, pulled in at one corner, and the muscle of the jaw stands out. No smile."),
+ F("glad", "head-right34", RI, "He is happy, and has forgotten that anybody could be looking. A wide, open, crooked, boyish laugh: the cheeks push up and nearly close his eyes, with small wrinkles at their corners, and his normal even teeth show. The eyebrows are relaxed. Nothing proud or sly in it."),
+ F("expectant", "head-below", "seen a little from below, head upright, turned to the left", "He is sure that his own name will be called next. The chin is raised, the chest is full, the eyes shine and are fixed on somebody high up on the left, the eyebrows are lifted, and he holds back a proud closed-lipped smile that already pulls at both corners of his mouth."),
+ F("shouting", "up-left", L, "He shouts at the top of his voice, across a whole square, at somebody on the left. The mouth is wide open, upper and lower teeth and tongue visible, the jaw dropped far down, the cords of the neck standing out, the eyebrows slammed down and together, the eyes blazing, the nostrils wide. Curls fly back."),
+ F("straining", "head-front", FR, "He is being crushed, and doesn't give in. The teeth are clenched and bared, one eye is squeezed shut, the other glares straight at us, the nose is wrinkled, the veins stand out at his temple and neck, and sweat runs down his face, with wet curls stuck to the forehead."),
+]

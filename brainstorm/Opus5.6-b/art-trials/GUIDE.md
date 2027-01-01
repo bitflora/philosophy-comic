@@ -146,7 +146,7 @@ On 1 Jan 2027 it was used to redraw the opening of chapter 1: 14 panels on five 
 - **A pose picture for each beat.** The Seeker has a different stance in every panel that shows his body. Of the six poses asked for, the boot on the rock, the staff across the shoulders and the arms thrown wide came out in 3 of 3. The hardest was the staff over one shoulder, in 1 of 3.
 - **The empty places.** Grass, pots, city and light held in every panel that was given one.
 - **The state table** caught that Diogenes's lantern is lit in his design picture, though the last scene says that it never had any oil.
-- **Eight of the 14 panels were right in the first round.** Four more came right in the second, and the reveal in the third. 3.3 never quite did.
+- **Eight of the 14 panels were right in the first round.** Four more came right in the second, and the reveal in the third. 3.3 needed [a new face](../seeker-faces/README.md) first.
 
 **What went wrong, and what fixed it**
 | Fault | Fix |
@@ -157,4 +157,4 @@ On 1 Jan 2027 it was used to redraw the opening of chapter 1: 14 panels on five 
 | The arc in the sky was lost when the jar was changed (3 of 3) | Painted into the place picture by a small script. Every panel drawn from it has it |
 | Pheme as tall as his chest, when told "her head as high as his belt" (2 of 2) | "The top of her head is no higher than his belt buckle, in the lower half of the picture" (2 of 2) |
 
-**Not solved: his face.** Three of his four final expression pictures tilt the head the same way, with heavy lids, and every panel of him from the front copies that. The fourth, the angry one, gives an upright head and a glare. "Stung" came out as a sulk, a glare or a smirk in six tries. **He needs more face pictures before the next scene:** upright, from the front, from the other side, surprised, listening, hurt.
+**His face took a second go.** Three of his four final expression pictures tilt the head the same way, with heavy lids, and every panel of him from the front copied that. "Stung" came out as a sulk, a glare or a smirk in six tries. So he got [six new views and eight new expressions](../seeker-faces/README.md). With the right one as the reference, the same panel came out stung in 6 of 6. **If a face fails twice, draw the face by itself first.**

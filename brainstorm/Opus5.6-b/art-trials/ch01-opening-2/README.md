@@ -26,7 +26,7 @@ These are small, under 500 px (D43). Full size: `out/page-0.jpg` to `page-4.jpg`
 - The crossing isn't drawn: the herd, the wrecked ships, the stone hand, the stair.
 
 ## Still wrong
-- **3.3:** his face should be stung, and it's closer to a sulk. His head tilts the same way as in 0.4 and 4.1.
+- **0.4, 4.1:** his head tilts the same way in both. 3.3 had the same fault, and was redrawn with [one of his new faces](../seeker-faces/README.md).
 - **2.3:** the old man's robe and one arm show below the rim of the jar, as if through the clay. The handle is half hidden, and the lantern is rounder than in the other panels.
 - **The crab's size changes:** as big as a house in 2.3, and a hut in 3.1.
 - **3.4:** Pheme looks big beside the old man.
