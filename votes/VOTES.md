@@ -70,7 +70,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 11 of 29: Instinct-P1-R1, MuseSpark1.3-P1-R1, MuseSpark1.3-P1-R2, Opus5.6-b-P1-R1, GeminiHelium-P1-1, GeminiHelium-P1-2, GeminiHelium-P1-3, GeminiHelium-P1-4, GeminiHelium-P1-5, GeminiHelium-P1-6, Opus5.6-b-P1-5
 
 ## P2: What does his dog look like, and what is her name?
-**Stage:** decided (D48)
+**Stage:** decided (D51)
 
 ### On the whole point
 > Pheme is the winning name. I like the idea of the transformation being an attack tail, which could vary between demonic and angelic depending on the context. She is elegant, with the docked tail clearly visible. Instinct's P2 have the best versions. Rounded docked tail, all black. Her fur coat should be starry. Two differently colored eyes.
@@ -307,6 +307,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Stage:** review
 
 ### Upvoted
+- **[Opus5.6-f-P10-R1](../brainstorm/Opus5.6-f/review/P10-diogenes-look.md)**: The Tenant, Starving
 - **[Opus5.6-d-P10-3](../brainstorm/Opus5.6-d/initial/P10-diogenes-look.md)**: The Tenant
   > I think the hermit crab idea is on to something. He should not be muscular; he is a beggar, and this does not look like a lantern.
 
@@ -323,91 +324,97 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 - **[MuseSpark1.3-P10-4](../brainstorm/MuseSpark1.3/initial/P10-diogenes-look.md)**: The dog-rider
   > I like the look of the man, but dog-rider doesn't work
 
-**Nothing said yet** on 16 of 23: Opus5.6-f-P10-R1, Opus5.6-f-P10-R2, Opus5.6-f-P10-R3, Opus5.6-f-P10-R4, Opus5.6-f-P10-R5, Opus5.6-f-P10-R6, Opus5.6-g-P10-R1, Opus5.6-g-P10-R2, Opus5.6-g-P10-R3, Instinct-P10-1, Instinct-P10-2, Instinct-P10-3, Instinct-P10-5, MuseSpark1.3-P10-2, Opus5.6-d-P10-4, Opus5.6-d-P10-5
+**Nothing said yet** on 15 of 23: Opus5.6-f-P10-R2, Opus5.6-f-P10-R3, Opus5.6-f-P10-R4, Opus5.6-f-P10-R5, Opus5.6-f-P10-R6, Opus5.6-g-P10-R1, Opus5.6-g-P10-R2, Opus5.6-g-P10-R3, Instinct-P10-1, Instinct-P10-2, Instinct-P10-3, Instinct-P10-5, MuseSpark1.3-P10-2, Opus5.6-d-P10-4, Opus5.6-d-P10-5
 
 ## P11: What does Seneca look like?
 **Stage:** initial
 
 ### Upvoted
+- **[Opus5.6-f-P11-R1](../brainstorm/Opus5.6-f/review/P11-seneca-look.md)**: The Hourglass Heart
 - **[MuseSpark1.3-P11-1](../brainstorm/MuseSpark1.3/initial/P11-seneca-look.md)**: The marble stoic
 - **[Opus5.6-e-P11-1](../brainstorm/Opus5.6-e/initial/P11-seneca-look.md)**: Already Broken
 
-**Nothing said yet** on 15 of 17: Opus5.6-f-P11-R1, Opus5.6-f-P11-R2, Opus5.6-f-P11-R3, Opus5.6-f-P11-R4, Opus5.6-f-P11-R5, Opus5.6-f-P11-R6, Opus5.6-g-P11-R1, Opus5.6-g-P11-R2, Opus5.6-g-P11-R3, Instinct-P11-1, Instinct-P11-2, Instinct-P11-3, Instinct-P11-4, Opus5.6-e-P11-2, Opus5.6-e-P11-3
+**Nothing said yet** on 16 of 19: Opus5.6-f-P11-R2, Opus5.6-f-P11-R3, Opus5.6-f-P11-R4, Opus5.6-f-P11-R5, Opus5.6-f-P11-R6, Opus5.6-g-P11-R1, Opus5.6-g-P11-R2, Opus5.6-g-P11-R3, Instinct-P11-1, Instinct-P11-2, Instinct-P11-3, Instinct-P11-4, MuseSpark1.3-P11-2, MuseSpark1.3-P11-3, Opus5.6-e-P11-2, Opus5.6-e-P11-3
 
 ## P12: What does Augustine look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P12-R1, Opus5.6-f-P12-R2, Opus5.6-f-P12-R3, Opus5.6-g-P12-R1, Opus5.6-g-P12-R2, Opus5.6-g-P12-R3, Instinct-P12-1, Instinct-P12-2, Instinct-P12-3, Instinct-P12-4, MuseSpark1.3-P12-1, Opus5.6-e-P12-1, Opus5.6-e-P12-2, Opus5.6-e-P12-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P12-R1, Opus5.6-f-P12-R2, Opus5.6-f-P12-R3, Opus5.6-g-P12-R1, Opus5.6-g-P12-R2, Opus5.6-g-P12-R3, Instinct-P12-1, Instinct-P12-2, Instinct-P12-3, Instinct-P12-4, MuseSpark1.3-P12-1, MuseSpark1.3-P12-2, MuseSpark1.3-P12-3, Opus5.6-e-P12-1, Opus5.6-e-P12-2, Opus5.6-e-P12-3
 
 ## P13: What does Boethius look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P13-R1, Opus5.6-f-P13-R2, Opus5.6-f-P13-R3, Opus5.6-g-P13-R1, Opus5.6-g-P13-R2, Opus5.6-g-P13-R3, Instinct-P13-1, Instinct-P13-2, Instinct-P13-3, Instinct-P13-4, MuseSpark1.3-P13-1, Opus5.6-e-P13-1, Opus5.6-e-P13-2, Opus5.6-e-P13-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P13-R1, Opus5.6-f-P13-R2, Opus5.6-f-P13-R3, Opus5.6-g-P13-R1, Opus5.6-g-P13-R2, Opus5.6-g-P13-R3, Instinct-P13-1, Instinct-P13-2, Instinct-P13-3, Instinct-P13-4, MuseSpark1.3-P13-1, MuseSpark1.3-P13-2, MuseSpark1.3-P13-3, Opus5.6-e-P13-1, Opus5.6-e-P13-2, Opus5.6-e-P13-3
 
 ## P14: What does Thomas Aquinas look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P14-R1, Opus5.6-f-P14-R2, Opus5.6-f-P14-R3, Opus5.6-g-P14-R1, Opus5.6-g-P14-R2, Opus5.6-g-P14-R3, Instinct-P14-1, Instinct-P14-2, Instinct-P14-3, Instinct-P14-4, MuseSpark1.3-P14-1, Opus5.6-e-P14-1, Opus5.6-e-P14-2, Opus5.6-e-P14-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P14-R1, Opus5.6-f-P14-R2, Opus5.6-f-P14-R3, Opus5.6-g-P14-R1, Opus5.6-g-P14-R2, Opus5.6-g-P14-R3, Instinct-P14-1, Instinct-P14-2, Instinct-P14-3, Instinct-P14-4, MuseSpark1.3-P14-1, MuseSpark1.3-P14-2, MuseSpark1.3-P14-3, Opus5.6-e-P14-1, Opus5.6-e-P14-2, Opus5.6-e-P14-3
 
 ## P15: What does Martin Luther look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P15-R1, Opus5.6-f-P15-R2, Opus5.6-f-P15-R3, Opus5.6-g-P15-R1, Opus5.6-g-P15-R2, Opus5.6-g-P15-R3, Instinct-P15-1, Instinct-P15-2, Instinct-P15-3, Instinct-P15-4, MuseSpark1.3-P15-1, Opus5.6-e-P15-1, Opus5.6-e-P15-2, Opus5.6-e-P15-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P15-R1, Opus5.6-f-P15-R2, Opus5.6-f-P15-R3, Opus5.6-g-P15-R1, Opus5.6-g-P15-R2, Opus5.6-g-P15-R3, Instinct-P15-1, Instinct-P15-2, Instinct-P15-3, Instinct-P15-4, MuseSpark1.3-P15-1, MuseSpark1.3-P15-2, MuseSpark1.3-P15-3, Opus5.6-e-P15-1, Opus5.6-e-P15-2, Opus5.6-e-P15-3
 
 ## P16: What does John Calvin look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P16-R1, Opus5.6-f-P16-R2, Opus5.6-f-P16-R3, Opus5.6-g-P16-R1, Opus5.6-g-P16-R2, Opus5.6-g-P16-R3, Instinct-P16-1, Instinct-P16-2, Instinct-P16-3, Instinct-P16-4, MuseSpark1.3-P16-1, Opus5.6-e-P16-1, Opus5.6-e-P16-2, Opus5.6-e-P16-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P16-R1, Opus5.6-f-P16-R2, Opus5.6-f-P16-R3, Opus5.6-g-P16-R1, Opus5.6-g-P16-R2, Opus5.6-g-P16-R3, Instinct-P16-1, Instinct-P16-2, Instinct-P16-3, Instinct-P16-4, MuseSpark1.3-P16-1, MuseSpark1.3-P16-2, MuseSpark1.3-P16-3, Opus5.6-e-P16-1, Opus5.6-e-P16-2, Opus5.6-e-P16-3
 
 ## P17: What does Thomas Hobbes look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P17-R1, Opus5.6-f-P17-R2, Opus5.6-f-P17-R3, Opus5.6-g-P17-R1, Opus5.6-g-P17-R2, Opus5.6-g-P17-R3, Instinct-P17-1, Instinct-P17-2, Instinct-P17-3, Instinct-P17-4, MuseSpark1.3-P17-1, Opus5.6-e-P17-1, Opus5.6-e-P17-2, Opus5.6-e-P17-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P17-R1, Opus5.6-f-P17-R2, Opus5.6-f-P17-R3, Opus5.6-g-P17-R1, Opus5.6-g-P17-R2, Opus5.6-g-P17-R3, Instinct-P17-1, Instinct-P17-2, Instinct-P17-3, Instinct-P17-4, MuseSpark1.3-P17-1, MuseSpark1.3-P17-2, MuseSpark1.3-P17-3, Opus5.6-e-P17-1, Opus5.6-e-P17-2, Opus5.6-e-P17-3
 
 ## P18: What does René Descartes look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P18-R1, Opus5.6-f-P18-R2, Opus5.6-f-P18-R3, Opus5.6-g-P18-R1, Opus5.6-g-P18-R2, Opus5.6-g-P18-R3, Instinct-P18-1, Instinct-P18-2, Instinct-P18-3, Instinct-P18-4, MuseSpark1.3-P18-1, Opus5.6-e-P18-1, Opus5.6-e-P18-2, Opus5.6-e-P18-3
+**Nothing said yet** on 19 of 19: Opus5.6-f-P18-R1, Opus5.6-f-P18-R2, Opus5.6-f-P18-R3, Opus5.6-g-P18-R1, Opus5.6-g-P18-R2, Opus5.6-g-P18-R3, Opus5.6-h-P18-R1, Opus5.6-h-P18-R2, Opus5.6-h-P18-R3, Instinct-P18-1, Instinct-P18-2, Instinct-P18-3, Instinct-P18-4, MuseSpark1.3-P18-1, MuseSpark1.3-P18-2, MuseSpark1.3-P18-3, Opus5.6-e-P18-1, Opus5.6-e-P18-2, Opus5.6-e-P18-3
 
 ## P19: What does John Locke look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P19-R1, Opus5.6-f-P19-R2, Opus5.6-f-P19-R3, Opus5.6-g-P19-R1, Opus5.6-g-P19-R2, Opus5.6-g-P19-R3, Instinct-P19-1, Instinct-P19-2, Instinct-P19-3, Instinct-P19-4, MuseSpark1.3-P19-1, Opus5.6-e-P19-1, Opus5.6-e-P19-2, Opus5.6-e-P19-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P19-R1, Opus5.6-f-P19-R2, Opus5.6-f-P19-R3, Opus5.6-g-P19-R1, Opus5.6-g-P19-R2, Opus5.6-g-P19-R3, Instinct-P19-1, Instinct-P19-2, Instinct-P19-3, Instinct-P19-4, MuseSpark1.3-P19-1, MuseSpark1.3-P19-2, MuseSpark1.3-P19-3, Opus5.6-e-P19-1, Opus5.6-e-P19-2, Opus5.6-e-P19-3
 
 ## P20: What does Jean-Jacques Rousseau look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P20-R1, Opus5.6-f-P20-R2, Opus5.6-f-P20-R3, Opus5.6-g-P20-R1, Opus5.6-g-P20-R2, Opus5.6-g-P20-R3, Instinct-P20-1, Instinct-P20-2, Instinct-P20-3, Instinct-P20-4, MuseSpark1.3-P20-1, Opus5.6-e-P20-1, Opus5.6-e-P20-2, Opus5.6-e-P20-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P20-R1, Opus5.6-f-P20-R2, Opus5.6-f-P20-R3, Opus5.6-g-P20-R1, Opus5.6-g-P20-R2, Opus5.6-g-P20-R3, Instinct-P20-1, Instinct-P20-2, Instinct-P20-3, Instinct-P20-4, MuseSpark1.3-P20-1, MuseSpark1.3-P20-2, MuseSpark1.3-P20-3, Opus5.6-e-P20-1, Opus5.6-e-P20-2, Opus5.6-e-P20-3
 
 ## P21: What does Jeremy Bentham look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P21-R1, Opus5.6-f-P21-R2, Opus5.6-f-P21-R3, Opus5.6-g-P21-R1, Opus5.6-g-P21-R2, Opus5.6-g-P21-R3, Instinct-P21-1, Instinct-P21-2, Instinct-P21-3, Instinct-P21-4, MuseSpark1.3-P21-1, Opus5.6-e-P21-1, Opus5.6-e-P21-2, Opus5.6-e-P21-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P21-R1, Opus5.6-f-P21-R2, Opus5.6-f-P21-R3, Opus5.6-g-P21-R1, Opus5.6-g-P21-R2, Opus5.6-g-P21-R3, Instinct-P21-1, Instinct-P21-2, Instinct-P21-3, Instinct-P21-4, MuseSpark1.3-P21-1, MuseSpark1.3-P21-2, MuseSpark1.3-P21-3, Opus5.6-e-P21-1, Opus5.6-e-P21-2, Opus5.6-e-P21-3
 
 ## P22: What does John Stuart Mill look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P22-R1, Opus5.6-f-P22-R2, Opus5.6-f-P22-R3, Opus5.6-g-P22-R1, Opus5.6-g-P22-R2, Opus5.6-g-P22-R3, Instinct-P22-1, Instinct-P22-2, Instinct-P22-3, Instinct-P22-4, MuseSpark1.3-P22-1, Opus5.6-e-P22-1, Opus5.6-e-P22-2, Opus5.6-e-P22-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P22-R1, Opus5.6-f-P22-R2, Opus5.6-f-P22-R3, Opus5.6-g-P22-R1, Opus5.6-g-P22-R2, Opus5.6-g-P22-R3, Instinct-P22-1, Instinct-P22-2, Instinct-P22-3, Instinct-P22-4, MuseSpark1.3-P22-1, MuseSpark1.3-P22-2, MuseSpark1.3-P22-3, Opus5.6-e-P22-1, Opus5.6-e-P22-2, Opus5.6-e-P22-3
 
 ## P23: What does Karl Marx look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P23-R1, Opus5.6-f-P23-R2, Opus5.6-f-P23-R3, Opus5.6-g-P23-R1, Opus5.6-g-P23-R2, Opus5.6-g-P23-R3, Instinct-P23-1, Instinct-P23-2, Instinct-P23-3, Instinct-P23-4, MuseSpark1.3-P23-1, Opus5.6-e-P23-1, Opus5.6-e-P23-2, Opus5.6-e-P23-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P23-R1, Opus5.6-f-P23-R2, Opus5.6-f-P23-R3, Opus5.6-g-P23-R1, Opus5.6-g-P23-R2, Opus5.6-g-P23-R3, Instinct-P23-1, Instinct-P23-2, Instinct-P23-3, Instinct-P23-4, MuseSpark1.3-P23-1, MuseSpark1.3-P23-2, MuseSpark1.3-P23-3, Opus5.6-e-P23-1, Opus5.6-e-P23-2, Opus5.6-e-P23-3
 
 ## P24: What does Friedrich Nietzsche look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P24-R1, Opus5.6-f-P24-R2, Opus5.6-f-P24-R3, Opus5.6-g-P24-R1, Opus5.6-g-P24-R2, Opus5.6-g-P24-R3, Instinct-P24-1, Instinct-P24-2, Instinct-P24-3, Instinct-P24-4, MuseSpark1.3-P24-1, Opus5.6-e-P24-1, Opus5.6-e-P24-2, Opus5.6-e-P24-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P24-R1, Opus5.6-f-P24-R2, Opus5.6-f-P24-R3, Opus5.6-g-P24-R1, Opus5.6-g-P24-R2, Opus5.6-g-P24-R3, Instinct-P24-1, Instinct-P24-2, Instinct-P24-3, Instinct-P24-4, MuseSpark1.3-P24-1, MuseSpark1.3-P24-2, MuseSpark1.3-P24-3, Opus5.6-e-P24-1, Opus5.6-e-P24-2, Opus5.6-e-P24-3
 
 ## P25: What does Jean-Paul Sartre look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P25-R1, Opus5.6-f-P25-R2, Opus5.6-f-P25-R3, Opus5.6-g-P25-R1, Opus5.6-g-P25-R2, Opus5.6-g-P25-R3, Instinct-P25-1, Instinct-P25-2, Instinct-P25-3, Instinct-P25-4, MuseSpark1.3-P25-1, Opus5.6-e-P25-1, Opus5.6-e-P25-2, Opus5.6-e-P25-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P25-R1, Opus5.6-f-P25-R2, Opus5.6-f-P25-R3, Opus5.6-g-P25-R1, Opus5.6-g-P25-R2, Opus5.6-g-P25-R3, Instinct-P25-1, Instinct-P25-2, Instinct-P25-3, Instinct-P25-4, MuseSpark1.3-P25-1, MuseSpark1.3-P25-2, MuseSpark1.3-P25-3, Opus5.6-e-P25-1, Opus5.6-e-P25-2, Opus5.6-e-P25-3
 
 ## P26: What does Simone de Beauvoir look like?
 **Stage:** review
 
-**Nothing said yet** on 14 of 14: Opus5.6-f-P26-R1, Opus5.6-f-P26-R2, Opus5.6-f-P26-R3, Opus5.6-g-P26-R1, Opus5.6-g-P26-R2, Opus5.6-g-P26-R3, Instinct-P26-1, Instinct-P26-2, Instinct-P26-3, Instinct-P26-4, MuseSpark1.3-P26-1, Opus5.6-e-P26-1, Opus5.6-e-P26-2, Opus5.6-e-P26-3
+**Nothing said yet** on 16 of 16: Opus5.6-f-P26-R1, Opus5.6-f-P26-R2, Opus5.6-f-P26-R3, Opus5.6-g-P26-R1, Opus5.6-g-P26-R2, Opus5.6-g-P26-R3, Instinct-P26-1, Instinct-P26-2, Instinct-P26-3, Instinct-P26-4, MuseSpark1.3-P26-1, MuseSpark1.3-P26-2, MuseSpark1.3-P26-3, Opus5.6-e-P26-1, Opus5.6-e-P26-2, Opus5.6-e-P26-3
+
+## P27: Alien landscape with a shattered moon
+**Stage:** initial
+
+**Nothing said yet** on 7 of 7: Opus5.6-i-P27-1, Opus5.6-i-P27-2, Opus5.6-i-P27-3, Opus5.6-i-P27-4, Opus5.6-i-P27-5, Opus5.6-i-P27-6, Opus5.6-i-P27-7
 
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4
