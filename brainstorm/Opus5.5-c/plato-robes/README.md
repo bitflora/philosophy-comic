@@ -29,6 +29,6 @@ The author picked A: "As painted (A)". So I redrew the four views in [`decisions
 | Back | `turn-back_s2` | Mantle falls from his left shoulder down his back; reins glow at both wrists |
 
 - **Held in 12 of 12:** face, hair and beard, pose, both horses and their halters, the white ground, the ink.
-- **The mantle lies on the wrong shoulder in the side view (3 of 3).** That view shows his right side, where the fresco has only the violet sleeve; the red should be mostly hidden behind him. From the front, three-quarter and back it is on his left, as asked.
+- I thought the mantle lay on the wrong shoulder in the side view. **The author: "The side view is correct".**
 - **He is a big old man now, not a huge wrestler,** as in round 1. His hands and neck are still thick, but the robes hide the body the old sheet was built on. If that matters, the fix is a broader build in words ("enormous barrel chest and shoulders under the tunic"), not bare skin.
-- The reference sheet itself is unchanged. Replacing it is the author's call.
+- **The author replaced the reference sheet with the four picks (D56):** "replace them". They are in [`decisions/reference/plato/`](../../../decisions/reference/plato/README.md), resized to the old 1448×1086.
