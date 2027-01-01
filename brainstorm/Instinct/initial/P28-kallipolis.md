@@ -61,3 +61,51 @@ Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a share
 **How it pulls apart.** One cut thread at the bowl and the rest slacken. Districts slide off the loom with a spark on each loose end.
 
 Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared wide manga, white-margin vignette style line): a vast round white city seen from a high angle built like a giant weaving loom, thousands of bridges stretched as taut gold silver and bronze threads between towers, an enormous shuttle-shaped tower sweeping across, tiny citizens on the threads. Then edited to put a large blue flame at the centre.
+
+## Part B: different from what's here
+**Read for this:** `Opus5.5/initial/P28-kallipolis.md` and my Part A. Overlaps found: my loom `Instinct-P28-3` is close to `Opus5.5-P28-3` (the Spindle: rigged luck, turning threads), and my fragments each taking a coal is the same idea as `Opus5.5-P28-4`. I had drafted the two below before I could read that file.
+
+### Instinct-P28-4: The city with its own sun
+**In one sentence:** Kallipolis has roofed itself against the broken sky with a painted dome, and hung inside it a perfect sun of its own, around a large blue flame.
+
+**Differs from:** `Opus5.5-P28-2` makes the flame the sun of an open crater. This city shuts the real sky out and makes its own, so it's the cave again. My Part A is a giant, a ship and a loom, all open.
+
+![Instinct-P28-4](images/P28-4.jpg)
+
+**The flame.** It is the city's sun. The guardians bank it to make night, and say it is the Good itself.
+
+**Layout.** Circles under the dome: the school beneath the flame, barracks around it, workshops against the wall in the longest shadows.
+
+**Why.** The Sun stands for the Good, and the cave is where people take shadows for things *(documented, Republic 508 and 514)*. To shut out a flawed heaven, he has built a better cave.
+
+**Life in it.** No night unless the guardians call it. Children have never seen the moon and are taught it is whole.
+
+**In the comic.** The Seeker, who came out of a cave, walks back into one. The fight ends with a hole in the dome.
+
+**How it pulls apart.** The first hole in the dome lets in wind. The flame gutters, each quarter steals some to keep its own daylight, and the quarters wall each other off.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared wide manga, white-margin vignette style line): interior of a vast domed white city, the dome painted with a perfect starry heaven and one whole round moon, a huge artificial golden sun hung on chains at the centre, orderly streets and citizens in plain robes, one jagged hole in the dome showing a shattered moon outside. Then edited to put a large blue flame at the centre.
+
+### Instinct-P28-5: The sown city
+**In one sentence:** Kallipolis is a walled garden-city where citizens are lifted out of the furrows full grown, each with a crust of gold, silver or bronze still on them, around a large blue flame.
+
+**Differs from:** `Opus5.5-P28-1` carries children into the fire to bring out their metal. Here nobody is born at all, as far as they know: grown people come out of the ground.
+
+![Instinct-P28-5](images/P28-5.jpg)
+
+**The flame.** The warmth that ripens the furrows. Nothing comes up where its light does not reach.
+
+**Layout.** The flame in the middle, the guardians' houses next to it, the soldiers' ring, then the makers' fields out to the wall.
+
+**Why.** The noble lie says citizens were formed in the earth, their mother, with metals mixed into them *(documented, Republic 414 to 415)*.
+
+**Life in it.** Everyone is everyone's sibling. The night gardeners are the only ones who know whether anything is really planted.
+
+**In the comic.** Pheme digs. What she turns up under the furrow, a tunnel or a root, starts the city's fall.
+
+**How it pulls apart.** A bad harvest year: people come up with no metal on them. The rows argue over who gets the light, and dig up embers to plant elsewhere.
+
+Model: Instinct's image generator, shrunk to under 500 px. Prompt (after a shared wide manga, white-margin vignette style line): a walled white city built around vast ploughed furrows where grown adults are rising out of the rich earth, crusted with gold, silver and bronze, robed guardians helping them to their feet, lantern-carrying gardeners, a small dog digging in the foreground. Then edited to put a large blue flame at the centre.
+
+## My favourite
+`Instinct-P28-1`. The city as one giant soul with the flame for its heart is Plato's own argument, and the break-up has something to watch.
