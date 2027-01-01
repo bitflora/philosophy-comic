@@ -1,0 +1,310 @@
+# Chapter 1
+
+## Out of the cave
+- tunnel-silhouette
+- cave-mouth-rays
+- into-the-light
+- shading-his-eyes
+---
+- boot-on-the-rock
+- his-eyes
+- city-on-the-horizon
+---
+- trudging-through-grass
+- stilt-herd
+- ship-ribs
+- ship-on-its-nose
+- stone-hand
+- stair-to-nothing
+---
+- past-the-jars
+- pheme-sniffs-pot
+- jar-stands-up
+---
+- lantern-at-noon
+- diogenes-looks
+- he-says-no
+- one-dog-to-another
+---
+- arms-wide
+- no-men-there
+- back-into-the-jar
+
+## The gate
+---
+- spears-at-the-gate
+- just-a-seeker
+- plato-on-the-wall
+- will-i-find-it
+- not-entirely
+---
+- guard-advances
+- fighting-stance
+- pheme-growls
+- fine-guard-dog
+- plato-says-nothing
+- accompany-her
+
+## The dinner hall
+---
+- long-tables
+- only-bright-thing
+- aristotle-honey
+- more-spartan
+- robe-glimmers
+- robe-turns-grey
+- aristotle-notices
+---
+- every-grain
+- wipes-the-bowl
+- how-they-hold-it
+- find-him-in-the-row
+- crack-behind-aristotle
+
+## The great stair
+---
+- the-great-stair
+- four-wrists
+- thirty-children
+- cup-through-dogs
+- honey-cake
+- wrong-answer
+- warm-drink
+---
+- holding-hands
+- wrists-side-by-side
+- captain-and-potter
+- she-counts-the-steps
+- the-captains-son
+---
+- the-needle
+- tray-of-spools
+- not-proven-yet
+- names-rubbed-off
+
+## The yard and the school
+---
+- dawn-drill
+- riders-shoot
+- sleeps-on-reeds
+- ice-river
+- black-broth
+- throws-phylax
+- helps-him-up
+- nearly
+---
+- the-school
+- his-proof
+- one-question
+- one-panel-longer
+- stays-behind
+---
+- the-same-training
+- the-way-out
+- bald-cobblers
+- a-gift-is-a-gift
+- on-the-whole
+- half-a-city
+- through-the-window
+- the-chalk
+- whole-doorstep
+
+## The makers' ring
+---
+- makers-splash
+- feeding-the-hauler
+- carrying-her-home
+- look-different
+---
+- the-litter
+- better-than-the-last
+- lead-tag
+- tags-on-sleeves
+- tick-ring
+
+## The children's house
+---
+- bright-house
+- father-father
+- fig-tree-fall
+---
+- forty-women-running
+---
+- first-by-ten-paces
+- hands-him-on
+- stands-at-the-back
+- cousin
+- low-door-jars
+- tick-house
+
+## The beast
+---
+- horns
+- ring-of-heads
+- guardians-ride-out
+- children-on-ponies
+- shield-covers-phylax
+---
+- the-opening
+- looks-at-phylax
+- he-goes
+---
+- up-the-bulls-neck
+- head-to-head
+- spear-through-the-lion
+- the-hill-falls
+- wolf-on-phylax
+---
+- silence
+- child-claps
+- helmet-off
+- plato-looks-at-the-gap
+
+## The wall, at night
+---
+- lens-at-the-crack
+- whatever-has-a-beginning
+- a-man-at-larger-scale
+- eternal-city
+---
+- cutting-up-supper
+- not-doing-it
+- you-let-him-in
+- that-it-was-luck
+
+## The lots
+---
+- festival
+- front-row
+- tile-up-sleeve
+- he-smiles
+- axiothea-called
+- phylax-called
+- name-after-name
+- of-the-hounds
+- close-on-the-seeker
+---
+- up-the-steps
+- lottery-is-fixed
+- every-head-turns
+- lower-your-voice
+- ask-him
+- whispers-and-stump
+- mantle-folded
+- mask-goes-on
+- eyes-open-in-the-mask
+- he-straightens-up
+---
+- robe-burns-away
+
+## Three falls
+---
+- passengers-steer
+- the-wrist
+- the-elbow
+- the-shoulder
+---
+- feet-off-the-ground
+- through-the-marble
+- crater-from-above
+- he-gets-up
+---
+- two-horses
+- three-parts
+- white-horse-pulls
+- where-was-your-post
+- doesnt-want-to-say
+- whom-did-your-shield-cover
+- phylax-kneeling
+- did-you-know
+- silent-panel
+- yes
+- which-of-the-three
+- best-seed-worst-weed
+---
+- dragged-round-the-ring
+- dust-crowd-on-feet
+- hand-over-marble
+---
+- now-you-answer
+- that-is-fair
+- is-it-just
+- same-grip
+- is-the-lottery-honest
+- no-lottery
+- the-tail-says-no
+- metal-in-them
+- potter-looks-at-wrist
+- know-his-mother
+- hands-over-mouth
+---
+- guardians-charge
+- wings-and-teeth
+- how-many-lies
+- breaks-the-grip
+- anyone-hungry
+- axiothea-in-the-crowd
+- instead
+- arm-round-the-neck
+- what-does-a-philosopher-hate
+---
+- down-on-one-knee
+- what-kind-of-city
+- it-was-democracy
+- arm-comes-loose
+- hemlock
+- mask-to-the-sky
+- the-sun-comes-down
+---
+- what-was-the-charge
+- they-look-at-him
+- he-starts-to-get-up
+- how-old-to-argue
+- old-man-at-the-gate
+- eyes-to-the-wall
+- on-what-charge
+- how-long-here
+---
+- up-the-tail
+- platos-own-hold
+- they-come-down
+---
+- every-strip-goes
+- bowl-splits
+
+## The city comes apart
+---
+- cracks-from-above
+- pieces-tear-loose
+- flame-tears
+- aristotle-notebook
+---
+- hauler-and-weaver
+- thirty-nine-women
+- running-with-fire
+- hooded-hand
+- now-i-know-you
+- spear-between-feet
+- over-the-horizon
+---
+- one-round-floor
+- plato-was-ill
+- axiothea-stands
+- abashed
+- fire-in-his-eyes
+- you-always-wavered
+- digs-out-the-staff
+- leaves-the-spear
+
+## The man with the lantern
+---
+- next-evening
+- stump-again
+- jar-again
+- full-panel-lantern
+- why-did-you-say-it
+- lantern-stays
+- something-to-say
+- deserve-this
+- it-fits
+- new-cities
