@@ -160,7 +160,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 6 of 19: MuseSpark1.3-P3-R1, GeminiHelium-P3-1, GeminiHelium-P3-2, Instinct-P3-2, MuseSpark1.3-P3-2, Opus5.6-b-P3-2
 
 ## P7: What does Plato look like in his luchador form?
-**Stage:** review
+**Stage:** decided (D54)
 
 ### On the whole point
 > Base his look on Plato's Republic 588c statement about man as a "many-headed beast, a lion and a man, joined together"
@@ -174,6 +174,8 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
   > If we do the belt, we will need to be careful to actually render the solids correctly in each panel. But Opus is right: what else about this says Plato?
 
 - **[MuseSpark1.3-P3-R4](../brainstorm/MuseSpark1.3/review/P3-plato-look.md)**: The soul of Republic 588c
+  > The top half of the first, golden picture is best. The legs that are also animals from the second picture are best for the bottom half.
+
   > "Base his look on Plato's Republic 588c statement about man as a "many-headed beast, a lion and a man, joined together""
 
   > "1 and 4 are the best. No varied forms"
@@ -194,7 +196,7 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 **Nothing said yet** on 5 of 9: Instinct-P7-R1, Instinct-P7-R2, Instinct-P7-R3, Opus5.6-b-P3-R1, Opus5.6-P3-7
 
 ## P4: What does Aristotle look like?
-**Stage:** refinement
+**Stage:** decided (D52)
 
 ### On the whole point
 > "Our Aristotle is a sort of steampunk doctor character, with robot arms coming out his back. Draw a few possible looks for him." *(in Instinct's file)*
@@ -414,7 +416,12 @@ If you're doing part A of Initial Brainstorming, stop here: this page gives away
 ## P27: Alien landscape with a shattered moon
 **Stage:** initial
 
-**Nothing said yet** on 7 of 7: Opus5.6-i-P27-1, Opus5.6-i-P27-2, Opus5.6-i-P27-3, Opus5.6-i-P27-4, Opus5.6-i-P27-5, Opus5.6-i-P27-6, Opus5.6-i-P27-7
+**Nothing said yet** on 16 of 16: Instinct-P27-1, Instinct-P27-2, Instinct-P27-3, Instinct-P27-4, Instinct-P27-5, MuseSpark1.3-P27-1, MuseSpark1.3-P27-2, MuseSpark1.3-P27-3, MuseSpark1.3-P27-4, Opus5.6-i-P27-1, Opus5.6-i-P27-2, Opus5.6-i-P27-3, Opus5.6-i-P27-4, Opus5.6-i-P27-5, Opus5.6-i-P27-6, Opus5.6-i-P27-7
+
+## P28: Kallipolis. It should have a large blue flame at the center of it. Be creative about the rest.
+**Stage:** initial
+
+**Nothing said yet** on 13 of 13: Instinct-P28-1, Instinct-P28-2, Instinct-P28-3, Instinct-P28-4, Instinct-P28-5, MuseSpark1.3-P28-1, MuseSpark1.3-P28-2, MuseSpark1.3-P28-3, MuseSpark1.3-P28-4, Opus5.5-P28-1, Opus5.5-P28-2, Opus5.5-P28-3, Opus5.5-P28-4
 
 ## Votes on ideas that are gone
 Their tags are no longer in any file: GeminiHelium-P3-3, GeminiHelium-P3-4

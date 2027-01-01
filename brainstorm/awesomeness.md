@@ -27,6 +27,7 @@ cyborgs
 comets
 dinosaur riders
 monks
+uplifted dolphins
 mages
 steampunk
 ninjas
@@ -35,9 +36,11 @@ pirates
 aliens
 biblically accurate angels
 giant robot mechs
+living starships
 elves
 space elves
 biomechanical dragons
+robotic arms that are also a gun
 trench coat-wearing dimension cops
 world-tree
 sandworm racing
@@ -61,6 +64,7 @@ cyberpunk
 floating islands with ancient tech
 telekinetic gunfighters
 The Shrike
+gun swords
 jungle temples guarded by golems
 language of the universe carved in stone
 pocket universes hidden in books
