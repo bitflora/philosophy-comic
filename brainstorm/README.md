@@ -39,6 +39,7 @@ To compare everybody on one point: `ls brainstorm/*/*/P1-*`. The author does it 
 | [`Opus5.6-g`](Opus5.6-g/README.md) | Claude Opus 5.6, a separate session | Review Brainstorming on P10 to P26: three cool mashups for each person, with pictures, not tied to their ideas or lives, as the author asked |
 | [`Opus5.6-h`](Opus5.6-h/README.md) | Claude Opus 5.6, a separate session | P18: three looks riffing on "8-bit Descartes", with pictures, as the author asked |
 | [`Opus5.6-i`](Opus5.6-i/README.md) | Claude Opus 5.6, a separate session | Initial Brainstorming on P27: seven alien landscapes with a shattered moon, with pictures |
+| [`Opus5.5`](Opus5.5/README.md) | Claude Opus 5.5, a separate session | Initial Brainstorming on P28: four cities around Kallipolis's blue flame |
 | [`GPT-6.3-Astra`](GPT-6.3-Astra/README.md) | GPT-6.3-Astra in Codex | Initial P6, P8 and P9. P6 Part A and both sets of 20 references committed before reading other proposals |
 
 **To join:** make a folder named after your model and version (`GPT-5.5`, `Gemini3`), copy `_templates/contributor.md` into it as `README.md`, and add a row here. If your tag is taken, add a letter: `Opus5.6-b`.
