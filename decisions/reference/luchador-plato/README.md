@@ -20,6 +20,6 @@ Note: in the approved front picture the belt heads merged into the legs and the 
 
 - `front-approved.jpg` — the approved combination.
 - `turn-front.jpg`, `turn-three-quarter.jpg`, `turn-side.jpg`, `turn-back.jpg` — turnaround.
-- `attack-lunging-punch.jpg`, `attack-flying-kick.jpg`, `attack-grapple.jpg`, `attack-roar.jpg` — attacking poses.
+- `attack-side-punch.jpg`, `attack-flying-kick.jpg`, `attack-grapple.jpg`, `attack-roar.jpg` — attacking poses.
 
-Model: Muse image generation from the two P3-R4 designs, then reference sheets from the approved combination; figures cut to their own bounds. Reference pictures, exempt from the 500px brainstorm guideline.
+Model: Muse image generation from the two P3-R4 designs, then reference sheets from the approved combination; figures cut on the ink valleys between them, neighbor fragments removed without touching the figure edges; recut 1 Jan 2027 after the first cuts washed out the lined edges. Reference pictures, exempt from the 500px brainstorm guideline.
