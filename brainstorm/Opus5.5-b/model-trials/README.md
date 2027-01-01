@@ -21,7 +21,8 @@ Six panels (1.1, 2.1, 3.1, 3.2, 3.4, 4.1), each with its picked seed, on all thr
 - **int8 draws nearly the same picture as bf16:** same composition, faces, hatching and paper grain in 6 of 6. Small differences only, such as the lantern's height in 3.1.
 - **Time, once the downloads had finished** (four pictures each, with references): bf16 37–45 s, int8 14–17 s. Earlier logs show bf16 at about 18 s, so bf16 may have been slowed by what else ComfyUI holds in memory. Either way int8 was faster here, because the bf16 file and its text encoder nearly fill 16 GB.
 - **nvfp4:** 13–38 s, slower than int8 on this card. It drifted more, too: the lantern is missing from 3.4.
-- To switch: in Opus5.6's `models.py`, `flux3()`, set `unet_name` to `flux3-image-klein-int8-convrot.safetensors`. Nothing else changes. I haven't changed that file: it's Opus5.6's.
+- **Switched, at the author's word (1 Jan 2027):** "switch to int8". Opus5.6's `models.py`, `flux3()`, now loads `flux3-image-klein-int8-convrot.safetensors`. The Panels tab and every script that draws with `"model": "flux3"` go through it. Checked: panel 3.2, seed 1, drawn through the changed function, matches the trial's int8 picture pixel for pixel. The bf16 file is still in ComfyUI.
+- **Why the three look alike:** they're one model. Black Forest Labs trained FLUX 3 Klein once, then saved the same weights at three precisions: bf16 is 16 bits a number, int8 8 bits, nvfp4 4 bits. With the same prompt, references and seed, all three start from the same noise and do the same sums, only rounded differently. The rounding grows a little over 16 steps, so a lantern moves a few pixels, but the picture doesn't change.
 
 ## 2. The prompt upsampler
 A 9B language model that rewrites the prompt before drawing, looking at the references (`upsample: true` in a job). 3.1 and 3.4, two seeds each. Sheet: `out/upsample-sheet.jpg`. The rewritten prompts are in `out/upsample/log.jsonl`.

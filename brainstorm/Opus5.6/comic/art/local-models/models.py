@@ -78,7 +78,9 @@ def flux3(prompt, seed, w, h, name, images=()):
     """FLUX 3 Image Klein with up to 10 reference pictures, called <ref_image_0>, <ref_image_1>... in the prompt.
     Wants a full scene caption, not a short order. Outputs may be sold after review, but not used to train other models."""
     g = krea2(prompt, seed, w, h, name)
-    g["unet"]["inputs"]["unet_name"] = "flux3-image-klein-bf16.safetensors"
+    # int8 since 1 Jan 2027, at the author's word: the same pictures as bf16, about 2.5 times as fast
+    # (brainstorm/Opus5.5-b/model-trials). The bf16 file is still in ComfyUI if it's ever wanted again.
+    g["unet"]["inputs"]["unet_name"] = "flux3-image-klein-int8-convrot.safetensors"
     g["clip"]["inputs"]["type"] = "flux3"
     g["vae"]["inputs"]["vae_name"] = "flux2-vae.safetensors"
     g["lat"]["class_type"] = "EmptyFlux2LatentImage"
