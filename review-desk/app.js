@@ -388,6 +388,9 @@ function decide(idea) {
 
 // ---- Start ----
 
+// The list of points scrolls by itself, so the current one can be out of sight.
+const showCurrent = () => $('#points [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+
 $('#commit').addEventListener('click', () => change('commit', {}));
 addEventListener('hashchange', async () => {
   await flush();
@@ -396,7 +399,8 @@ addEventListener('hashchange', async () => {
   filter.vote = 'all';
   draw();
   scrollTo(0, 0);
+  showCurrent();
 });
-call('state').then(answer => { S = answer; draw(); }, e => {
+call('state').then(answer => { S = answer; draw(); showCurrent(); }, e => {
   $('#main').replaceChildren(el('p', { className: 'warn' }, e.message));
 });
