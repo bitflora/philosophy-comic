@@ -5,6 +5,7 @@ Every person, place, prop and light that the panels name, one entry for each sta
 - In a card, `{Name}` is an entry: its **Description** the first time in a prompt, its **Short** name after that.
 - **Picture** is its reference picture: `kit/name` (in `comic/refs/`, not in git), `design/seeker/turn-front.jpg` (in `decisions/reference/`), or `panel/ch01/name` (another panel's favourite). A card can give it another one for a single panel: `{Seeker: side}[kit/boot-up]`.
 - In a Description, `{ref}` becomes " from <ref_image_N>", and `{ref_image}` becomes "<ref_image_N>". With no picture, both vanish.
+- **The Seeker has no lantern** until the last page of chapter 1, so front, side and back use kit pictures with an empty hook, drawn from the final design. The `lantern` entries use the final design itself.
 - **Not decided yet,** so these are stand-ins: Aristotle (P4), Plato in the mask (P7), Diogenes (P10, the crab is Opus5.6-f-P10-R1), the city (P28) and the sky (P27). The first descriptions come from Opus5.6-b's trials in `brainstorm/Opus5.6-b/art-trials/`.
 
 ## Style
@@ -134,18 +135,33 @@ Description: The place: a white city on a round hill seen from very high above, 
 Short: the city
 
 ## Seeker: front
-Picture: design/seeker/turn-front.jpg
+Picture: kit/seeker-front-empty-hook
 Description: the young man{ref} (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, black chest panel with two columns of gold buttons, white belt with a silver buckle, ragged patchwork cape of leopard hide, red, blue and black cloth on his left shoulder only, on the right of the picture, boxy brown satchel at his right hip, one thick brown book on a dark metal chain at his left hip, brown boots)
 Short: the young man
 
 ## Seeker: side
-Picture: design/seeker/turn-side.jpg
+Picture: kit/seeker-side-empty-hook
 Description: the young man{ref} (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. We see his right side: a plain white sleeve and bare white right shoulder, and a boxy brown satchel at his right hip; the ragged patchwork cape of leopard hide, red, blue and black cloth lies on his far shoulder and shows only as torn strips behind his back)
 Short: the young man
 
 ## Seeker: back
-Picture: design/seeker/turn-back.jpg
+Picture: kit/seeker-back-empty-hook
 Description: the young man{ref} (black curly hair tied at the nape with a purple cord, gold hoop earring, faded purple scarf, ankle-length white pleated coat with gold trim and a gold patterned hem, white belt, brown boots. From behind, the ragged patchwork cape of leopard hide, red, blue and black cloth covers only the left half of his back, on the left of the picture; the right half is plain white coat, with a boxy brown satchel at his right hip)
+Short: the young man
+
+## Seeker: front, lantern
+Picture: design/seeker/turn-front.jpg
+Description: the young man{ref}, as in the final design, with the dark lantern hanging from the hook of his staff
+Short: the young man
+
+## Seeker: side, lantern
+Picture: design/seeker/turn-side.jpg
+Description: the young man{ref}, as in the final design, with the dark lantern hanging from the hook of his staff
+Short: the young man
+
+## Seeker: back, lantern
+Picture: design/seeker/turn-back.jpg
+Description: the young man{ref}, as in the final design, with the dark lantern hanging from the hook of his staff
 Short: the young man
 
 ## Seeker: close
@@ -154,8 +170,8 @@ Description: the young man{ref} (black curly hair tied at the nape with a purple
 Short: the young man
 
 ## Seeker: grey robe
-Picture: kit/seeker-head-front
-Description: the young man{ref} (black curly hair tied at the nape with a purple cord, gold hoop earring, the same face, but dressed in a plain undyed grey wool robe to the knee, belted with a cord, exactly like everyone else's, plain sandals; no scarf, no cape, no gold)
+Picture: kit/seeker-grey-robe
+Description: the young man{ref} (black curly hair tied at the nape with a purple cord, gold hoop earring, the same face, but dressed in a plain undyed grey wool tunic to the knee, pinned at each shoulder, round neck, short loose sleeves, belted with a cord, exactly like everyone else's, plain leather sandals; no scarf, no cape, no gold)
 Short: the young man
 
 ## Seeker: armed
